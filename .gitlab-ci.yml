@@ -1,27 +1,19 @@
 default:
-  image: node:18.18.0
+  image: node:latest
+  cache: # Cache modules using lock file
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  before_script:
+    - npm ci --cache .npm --prefer-offline
 
 stages:
-  - install
   - style
   - lint
   - build
   - deploy
-
-cache:
-  key: ${CI_COMMIT_REF_SLUG}
-  paths:
-    - node_modules/
-    - generated/
-
-install_dependencies:
-  stage: install
-  script:
-    - npm ci
-  artifacts:
-    paths:
-      - node_modules/
-      - generated/
 
 style:
   stage: style
