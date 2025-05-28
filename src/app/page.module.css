@@ -166,3 +166,8 @@ a.secondary {
     filter: invert();
   }
 }
+
+.form {
+  display: flex;
+  gap: 16px;
+}
