@@ -1,15 +1,23 @@
 ## Running the Project
 
-Generate the Prisma client:
+Install the packages:
 
 ```shell
-npx prisma generate
+npm install
 ```
+
+Duplicate the `.env.template` file and rename it to `.env`, then fill in the required environment variables (if any).
 
 Start the database using Docker Compose:
 
 ```shell
 docker compose up
+```
+
+Generate the Prisma client:
+
+```shell
+npx prisma generate
 ```
 
 Start the project:
