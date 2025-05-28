@@ -1,6 +1,7 @@
-## Running the Project 
+## Running the Project
 
 Generate the Prisma client:
+
 ```shell
 npx prisma generate
 ```
