@@ -11,12 +11,13 @@ Duplicate the `.env.template` file and rename it to `.env`, then fill in the req
 Start the database using Docker Compose:
 
 ```shell
-docker compose up
+docker compose up -d
 ```
 
 Generate the Prisma client:
 
 ```shell
+npx prisma migrate dev
 npx prisma generate
 ```
 
