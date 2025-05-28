@@ -1,0 +1,49 @@
+default:
+  image: node:18.18.0
+
+stages:
+  - install
+  - style
+  - lint
+  - build
+  - deploy
+
+cache:
+  key: ${CI_COMMIT_REF_SLUG}
+  paths:
+    - node_modules/
+    - generated/
+
+install_dependencies:
+  stage: install
+  script:
+    - npm ci
+  artifacts:
+    paths:
+      - node_modules/
+      - generated/
+
+# style:
+#   stage: style
+#   script:
+#     - npx prettier --check .
+
+# lint:
+#   stage: lint
+#   script:
+#     - npm run lint
+
+build:
+  stage: build
+  script:
+    - npm run build
+
+deploy-production:
+  stage: deploy
+  only:
+    - master
+  script:
+    - npm install --global vercel
+    - vercel pull --yes --environment=production --token=$VERCEL_TOKEN
+    - vercel build --prod --token=$VERCEL_TOKEN
+    - vercel deploy --prebuilt --prod --token=$VERCEL_TOKEN
