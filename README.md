@@ -1,58 +1,79 @@
-## Running the Project
+## About the Project
 
-Install the packages:
+This is DRP Group 24's project (2024-2025 cohort). The app uses:
 
-```shell
-npm install
-```
+- Next.js
+- TypeScript
+- Prisma ORM
+- PostgreSQL
+- Docker
+- Prettier
 
-Duplicate the `.env.template` file and rename it to `.env`, then fill in the required environment variables (if any).
+The live version of the app can be found at: [https://drp-24.vercel.app](https://drp-24.vercel.app).
 
-Start the database using Docker Compose:
+## Getting Started
 
-```shell
-docker compose up -d
-```
+1. Ensure you have the following installed:
 
-Generate the Prisma client:
+   - [Node.js](https://nodejs.org/en/download)
+   - [Docker](https://www.docker.com/products/docker-desktop)
+   - Conventional Commit extension for your IDE (for commit message formatting)
 
-```shell
-npx prisma migrate dev
-npx prisma generate
-```
+2. Clone the repository:
 
-Start the project:
+   ```shell
+   git clone git@gitlab.doc.ic.ac.uk:ab1223/drp-24.git
+   ```
 
-```shell
-npm run dev
-```
+3. Install the packages:
 
-## Commands:
+   ```shell
+   npm install
+   ```
+
+4. Duplicate the `.env.template` file and rename it to `.env`, then fill in the required environment variables as directed (if applicable).
+
+5. Start the local PostgreSQL database using Docker:
+
+   ```shell
+   docker compose up -d
+   ```
+
+6. Generate the Prisma client and apply migrations:
+
+   ```shell
+   npx prisma migrate dev
+   ```
+
+7. Start the development server:
+   ```shell
+   npm run dev
+   ```
+
+## Useful Commands:
 
 ### Prisma
 
-Seed the database with example data:
+- Seed the database with example data:
 
-```shell
-npx prisma db seed
-```
+  ```shell
+  npx prisma db seed
+  ```
 
-View the Prisma Studio:
+- View the Prisma Studio:
 
-```shell
-npx prisma studio
-```
+  ```shell
+  npx prisma studio
+  ```
 
-Apply migrations to the database (run this after making changes to the Prisma schema):
-
-```shell
-npx prisma migrate dev
-```
+- Apply migrations to the database (run this after making changes to the Prisma schema):
+  ```shell
+  npx prisma migrate dev
+  ```
 
 ### Prettier
 
-Format the codebase:
-
-```shell
-npx prettier --write .
-```
+- Format the codebase:
+  ```shell
+  npm run format
+  ```
