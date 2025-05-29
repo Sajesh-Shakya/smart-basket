@@ -30,7 +30,15 @@ build:
   script:
     - npm run build
 
-deploy-production:
+apply-migrations:
+  stage: deploy
+  only:
+    - master
+  script:
+    - npx prisma migrate deploy
+    - npx prisma migrate reset --force
+
+vercel-deploy:
   stage: deploy
   only:
     - master
