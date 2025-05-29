@@ -1,4 +1,3 @@
-// import "./globals.css"
 // import type { Metadata } from "next"
 // import { Geist, Geist_Mono } from "next/font/google"
 // const geistSans = Geist({
@@ -25,6 +24,8 @@
 //   )
 // }
 import { Provider } from "@/components/ui/provider"
+
+import "./globals.css"
 
 export default function RootLayout(props: { children: React.ReactNode }) {
   const { children } = props
