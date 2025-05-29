@@ -8,6 +8,7 @@ import ProductOption from "./productOption"
 
 import { Alert, Button, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useSearchParams } from "next/navigation"
+import { useRouter } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 
 export type ProductWithStore = Product & {
@@ -21,6 +22,9 @@ export type SelectedProducts = {
 export default function ShoppingList() {
   const searchParams = useSearchParams()
   const productNames = useMemo(() => searchParams.get("products")?.split(",") || [], [searchParams])
+  const router = useRouter()
+
+  const [saving, setSaving] = useState(false)
 
   const [products, setProducts] = useState<ProductWithStore[][]>()
 
@@ -49,6 +53,20 @@ export default function ShoppingList() {
 
   const selectProduct = (name: string, id: number) => {
     setSelectedProducts(prev => ({ ...prev, [name]: id }))
+  }
+
+  const saveBasket = () => {
+    setSaving(true)
+    const selectedProductIds = Object.values(selectedProducts)
+    writeBasket(selectedProductIds)
+      .then(() => {
+        router.push("/list-view")
+      })
+      .catch(error => {
+        setSaving(false)
+        console.error("Error generating shopping list:", error)
+        alert("Failed to generate shopping list, check the console for details.")
+      })
   }
 
   return (
@@ -85,20 +103,7 @@ export default function ShoppingList() {
                 />
               ))}
           </Stack>
-          <Button
-            size={"2xl"}
-            onClick={() => {
-              const selectedProductIds = Object.values(selectedProducts)
-              writeBasket(selectedProductIds)
-                .then(() => {
-                  alert("Shopping list generated successfully!")
-                })
-                .catch(error => {
-                  console.error("Error generating shopping list:", error)
-                  alert("Failed to generate shopping list.")
-                })
-            }}
-          >
+          <Button loading={saving} loadingText="Saving..." size={"2xl"} onClick={saveBasket}>
             Generate Journey
           </Button>
         </>
