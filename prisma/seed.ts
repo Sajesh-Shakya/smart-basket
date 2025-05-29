@@ -1,6 +1,6 @@
 import { PrismaClient } from "../generated/prisma"
 
-const prisma = new PrismaClient()
+export const prisma = new PrismaClient()
 async function main() {
   await prisma.store.create({
     data: {
@@ -41,6 +41,32 @@ async function main() {
       },
     },
   })
+
+  // model Basket {
+  //   id        Int      @id @default(autoincrement())
+  //   createdAt DateTime @default(now())
+
+  //   productId Int
+  //   products  ProductBasket[]
+  // }
+  // write a seed script to create a basket
+  await prisma.basket.create({
+    data: {
+      productId: 1, // Required field for the Basket model
+      products: {
+        create: [
+          {
+            productId: 1, // Assuming the product ID for apples is 1
+          },
+          {
+            productId: 2, // Assuming the product ID for bread is 2
+          },
+        ],
+      },
+    },
+  })
+
+  console.log("Database seeded successfully.")
 }
 
 main()

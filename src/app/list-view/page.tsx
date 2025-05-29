@@ -2,22 +2,35 @@
 
 import Direction from "./direction"
 
+import { Product } from "../../../generated/prisma"
+import { getCart } from "../../actions/getCart"
 import { Box, Checkbox, Flex, Heading, Text, VStack } from "@chakra-ui/react"
 import React from "react"
-import { useState } from "react"
+import { useEffect, useState } from "react"
 
-export default function ShoppingList() {
+export default function ListView() {
   // const items = getCart();
-  const items = [
-    { name: "Apples", quantity: 2, price: 1.5 },
-    { name: "Bananas", quantity: 5, price: 2.0 },
-  ]
+
+  const [items, setItems] = useState<Product[]>([])
+  // const items = [
+  //   { name: "Apples", quantity: 2, price: 1.5 },
+  //   { name: "Bananas", quantity: 5, price: 2.0 },
+  // ]
+  useEffect(() => {
+    // This is where you would fetch the cart items from your backend
+    // For now, we are using a static array of items
+    const fetchProducts = async () => {
+      const products = await getCart()
+      setItems(products)
+    }
+    fetchProducts()
+  }, []) // changed dependency array from [items] to []
   const [checkedItems, setCheckedItems] = useState(new Array(items.length).fill(false))
 
   const calculateTotal = () => {
     return items.reduce((total, item, index) => {
       if (checkedItems[index]) {
-        return total + item.price * item.quantity
+        return total + item.price
       }
       return total
     }, 0)
@@ -45,7 +58,7 @@ export default function ShoppingList() {
               </Checkbox.Control>
               <Checkbox.Label />
               <Text as={checkedItems[index] ? "s" : "span"} color={checkedItems[index] ? "gray.500" : "black"}>
-                {item.name} - {item.quantity}x ${item.price.toFixed(2)}
+                {item.name} - ${item.price.toFixed(2)}
               </Text>
             </Checkbox.Root>
           </Flex>

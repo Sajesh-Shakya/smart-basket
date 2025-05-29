@@ -1,21 +1,22 @@
-export default function getCart() {
-  // This function retrieves the shopping cart items from local storage
-  // and returns them as an array of objects.
-  return []
-  //   if (typeof window === "undefined") {
-  //     return [];
-  //   }
+"use server"
 
-  //   const cart = localStorage.getItem("cart");
-  //   if (!cart) {
-  //     return [];
-  //   }
+import { PrismaClient } from "@/../generated/prisma"
 
-  //   try {
-  //     const items = JSON.parse(cart);
-  //     return Array.isArray(items) ? items : [];
-  //   } catch (error) {
-  //     console.error("Error parsing cart data:", error);
-  //     return [];
-  //   }
+const prisma = new PrismaClient()
+
+export async function getCart() {
+  const basket = await prisma.basket.findUnique({
+    where: { id: 1 },
+    include: {
+      products: {
+        // products = rows in ProductBasket
+        include: {
+          product: true, // pull the actual Product row
+        },
+      },
+    },
+  })
+
+  // Flatten ProductBasket[] → Product[]
+  return basket?.products.map(pb => pb.product) ?? []
 }
