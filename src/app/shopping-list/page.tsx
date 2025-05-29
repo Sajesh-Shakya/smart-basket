@@ -2,10 +2,11 @@
 
 import { Product, Store } from "@/../generated/prisma"
 import getProducts from "@/app/actions/getProducts"
+import writeBasket from "@/app/actions/writeBasket"
 
 import ProductOption from "./productOption"
 
-import { Alert, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
+import { Alert, Button, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 
@@ -84,6 +85,22 @@ export default function ShoppingList() {
                 />
               ))}
           </Stack>
+          <Button
+            size={"2xl"}
+            onClick={() => {
+              const selectedProductIds = Object.values(selectedProducts)
+              writeBasket(selectedProductIds)
+                .then(() => {
+                  alert("Shopping list generated successfully!")
+                })
+                .catch(error => {
+                  console.error("Error generating shopping list:", error)
+                  alert("Failed to generate shopping list.")
+                })
+            }}
+          >
+            Generate Journey
+          </Button>
         </>
       )}
     </VStack>

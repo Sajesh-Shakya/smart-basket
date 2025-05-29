@@ -14,12 +14,12 @@ export default function ProductCard({
 }) {
   return (
     <Card.Root
-      display={"inline-block"}
-      width={"fit-content"}
       flexShrink={"0"}
       onClick={onClick}
       filter={selected ? "invert(0.1)" : "none"}
       cursor={selected ? "default" : "pointer"}
+      size="sm"
+      aspectRatio="square"
     >
       <Card.Header>
         <Card.Title>{product.name}</Card.Title>
