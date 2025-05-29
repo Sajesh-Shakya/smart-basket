@@ -17,3 +17,7 @@
   width: min(100vw, calc(100vh * 0.5625)); /* 16:9 aspect ratio */
   background: white;
 }
+
+body {
+  max-width: 100vw;
+}

@@ -1,17 +1,29 @@
 "use client"
 
-import { Product } from "@/../generated/prisma"
+import { Product, Store } from "@/../generated/prisma"
 import getProducts from "@/app/actions/getProducts"
 
-import { Box } from "@chakra-ui/react"
+import ProductOption from "./productOption"
+
+import { Alert, Heading, Stack, VStack } from "@chakra-ui/react"
 import { useSearchParams } from "next/navigation"
-import { useEffect, useMemo, useState } from "react"
+import React, { useEffect, useMemo, useState } from "react"
+
+export type ProductWithStore = Product & {
+  store: Store
+}
+
+export type SelectedProducts = {
+  [key: string]: number
+}
 
 export default function ShoppingList() {
   const searchParams = useSearchParams()
   const productNames = useMemo(() => searchParams.get("products")?.split(",") || [], [searchParams])
 
-  const [products, setProducts] = useState<(Product | null)[]>()
+  const [products, setProducts] = useState<ProductWithStore[][]>()
+
+  const [selectedProducts, setSelectedProducts] = useState<SelectedProducts>({})
 
   useEffect(() => {
     const fetchProducts = async () => {
@@ -21,13 +33,51 @@ export default function ShoppingList() {
     fetchProducts()
   }, [productNames])
 
+  useEffect(() => {
+    // select the first item in each product group by default
+    if (products && products.length > 0) {
+      const initialSelection: SelectedProducts = {}
+      products.forEach(productGroup => {
+        if (productGroup.length > 0) {
+          initialSelection[productGroup[0].name] = productGroup[0].id
+        }
+      })
+      setSelectedProducts(initialSelection)
+    }
+  }, [products])
+
+  const selectProduct = (name: string, id: number) => {
+    setSelectedProducts(prev => ({ ...prev, [name]: id }))
+  }
+
   return (
-    <Box>
-      {products
-        ?.map(product => {
-          return product === null ? "no product found" : product.storeId
-        })
-        .join(", ")}
-    </Box>
+    <VStack maxWidth={"100%"}>
+      <Heading size="2xl">Your Optimal Shopping List</Heading>
+      <Alert.Root status="error">
+        <Alert.Indicator />
+        <Alert.Content>
+          <Alert.Title>Some items could not be found</Alert.Title>
+          <Alert.Description>
+            The following products were not found in any store:{" "}
+            {productNames
+              .filter((name, i) => !products || products[i].length === 0)
+              .map(name => `"${name}"`)
+              .join(", ")}
+          </Alert.Description>
+        </Alert.Content>
+      </Alert.Root>
+      <Stack direction={"column"} maxWidth={"100%"}>
+        {products
+          ?.filter(products => products.length > 0)
+          .map((products, index) => (
+            <ProductOption
+              key={index}
+              products={products}
+              selectedProducts={selectedProducts}
+              selectProduct={selectProduct}
+            />
+          ))}
+      </Stack>
+    </VStack>
   )
 }

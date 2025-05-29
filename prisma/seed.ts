@@ -11,11 +11,11 @@ async function main() {
         create: [
           {
             name: "apples",
-            price: 1.2,
+            price: 120,
           },
           {
             name: "bread",
-            price: 1.5,
+            price: 150,
           },
         ],
       },
@@ -31,11 +31,31 @@ async function main() {
         create: [
           {
             name: "bananas",
-            price: 1.1,
+            price: 110,
           },
           {
             name: "bread",
-            price: 1,
+            price: 100,
+          },
+        ],
+      },
+    },
+  })
+
+  await prisma.store.create({
+    data: {
+      name: "Sainsbury's",
+      latitude: 51.5074,
+      longitude: -0.1278,
+      products: {
+        create: [
+          {
+            name: "oranges",
+            price: 140,
+          },
+          {
+            name: "bread",
+            price: 105,
           },
         ],
       },
