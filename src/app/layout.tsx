@@ -10,7 +10,7 @@ export default function RootLayout(props: { children: React.ReactNode }) {
     <html suppressHydrationWarning>
       <body>
         <Provider>
-          <Flex align="center" justify="center" p="5" maxWidth="max">
+          <Flex align="center" justify="center" p="5" width="100%">
             {children}
           </Flex>
         </Provider>

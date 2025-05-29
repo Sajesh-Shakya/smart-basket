@@ -5,7 +5,7 @@ import getProducts from "@/app/actions/getProducts"
 
 import ProductOption from "./productOption"
 
-import { Alert, Heading, Stack, VStack } from "@chakra-ui/react"
+import { Alert, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 
@@ -51,33 +51,41 @@ export default function ShoppingList() {
   }
 
   return (
-    <VStack maxWidth={"100%"}>
+    <VStack width={"100%"}>
       <Heading size="2xl">Your Optimal Shopping List</Heading>
-      <Alert.Root status="error">
-        <Alert.Indicator />
-        <Alert.Content>
-          <Alert.Title>Some items could not be found</Alert.Title>
-          <Alert.Description>
-            The following products were not found in any store:{" "}
-            {productNames
-              .filter((name, i) => !products || products[i].length === 0)
-              .map(name => `"${name}"`)
-              .join(", ")}
-          </Alert.Description>
-        </Alert.Content>
-      </Alert.Root>
-      <Stack direction={"column"} width={"100%"}>
-        {products
-          ?.filter(products => products.length > 0)
-          .map((products, index) => (
-            <ProductOption
-              key={index}
-              products={products}
-              selectedProducts={selectedProducts}
-              selectProduct={selectProduct}
-            />
-          ))}
-      </Stack>
+      {!products ? (
+        <Spinner />
+      ) : (
+        <>
+          {products.some(productGroup => productGroup.length === 0) && (
+            <Alert.Root status="error">
+              <Alert.Indicator />
+              <Alert.Content>
+                <Alert.Title>Some items could not be found</Alert.Title>
+                <Alert.Description>
+                  The following products were not found in any store:{" "}
+                  {productNames
+                    .filter((name, i) => !products || products[i].length === 0)
+                    .map(name => `"${name}"`)
+                    .join(", ")}
+                </Alert.Description>
+              </Alert.Content>
+            </Alert.Root>
+          )}
+          <Stack direction={"column"} width={"100%"}>
+            {products
+              ?.filter(products => products.length > 0)
+              .map((products, index) => (
+                <ProductOption
+                  key={index}
+                  products={products}
+                  selectedProducts={selectedProducts}
+                  selectProduct={selectProduct}
+                />
+              ))}
+          </Stack>
+        </>
+      )}
     </VStack>
   )
 }
