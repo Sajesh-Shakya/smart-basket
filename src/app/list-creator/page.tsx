@@ -1,8 +1,9 @@
 "use client"
 
+import { validateItemExists } from "@/actions/check-item"
+
 import styles from "./list-creator.module.css"
 
-import { validateItemExists } from "../../actions/check-item"
 import HomeIcon from "@mui/icons-material/Home"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
@@ -54,7 +55,6 @@ export default function ListCreator() {
 
   const handleFinalSubmit = () => {
     if (items.length > 0) {
-      // Here you would typically save to a database
       const productsParam = items.map(item => `${encodeURIComponent(item)}`).join(",")
 
       router.push(`/shopping-list?products=${productsParam}`)
