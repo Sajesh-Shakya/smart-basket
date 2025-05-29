@@ -1,14 +1,7 @@
 import { PrismaClient } from "../generated/prisma"
 
 const prisma = new PrismaClient()
-async function main() {
-  const milk = await prisma.item.create({
-    data: {
-      name: "Milk",
-      price: 2.5,
-    },
-  })
-}
+async function main() {}
 
 main()
   .then(async () => {
