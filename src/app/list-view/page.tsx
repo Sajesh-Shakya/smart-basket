@@ -3,7 +3,7 @@
 import Direction from "./direction"
 
 import { Product } from "../../../generated/prisma"
-import { getCart } from "../../actions/getCart"
+import { getCart } from "../actions/getCart"
 import { Box, Checkbox, Flex, Heading, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
