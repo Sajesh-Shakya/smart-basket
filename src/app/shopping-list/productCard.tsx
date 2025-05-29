@@ -19,7 +19,7 @@ export default function ProductCard({
       flexShrink={"0"}
       onClick={onClick}
       filter={selected ? "invert(0.1)" : "none"}
-      cursor={"pointer"}
+      cursor={selected ? "default" : "pointer"}
     >
       <Card.Header>
         <Card.Title>{product.name}</Card.Title>

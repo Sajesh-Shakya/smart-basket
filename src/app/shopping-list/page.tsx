@@ -66,7 +66,7 @@ export default function ShoppingList() {
           </Alert.Description>
         </Alert.Content>
       </Alert.Root>
-      <Stack direction={"column"} maxWidth={"100%"}>
+      <Stack direction={"column"} width={"100%"}>
         {products
           ?.filter(products => products.length > 0)
           .map((products, index) => (
