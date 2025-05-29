@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
     if (isServer) config.plugins = [...config.plugins, new PrismaPlugin()]
     return config
   },
+  experimental: {
+    optimizePackageImports: ["@chakra-ui/react"],
+  },
 }
 
 export default nextConfig
