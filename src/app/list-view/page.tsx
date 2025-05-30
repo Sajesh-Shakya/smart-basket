@@ -37,7 +37,7 @@ export default function ListView() {
   }
 
   return (
-    <Box p={5}>
+    <Box p={5} maxWidth={"100%"}>
       <h1>Google Map to {}</h1>
       <Direction></Direction>
       <Heading mb={4}>Shopping List</Heading>
@@ -57,8 +57,8 @@ export default function ListView() {
                 <Checkbox.Indicator />
               </Checkbox.Control>
               <Checkbox.Label />
-              <Text as={checkedItems[index] ? "s" : "span"} color={checkedItems[index] ? "gray.500" : "black"}>
-                {item.name} - ${item.price.toFixed(2)}
+              <Text as={checkedItems[index] ? "s" : "span"} color={checkedItems[index] ? "gray.500" : "default"}>
+                {item.name} - £{(item.price / 100).toFixed(2)}
               </Text>
             </Checkbox.Root>
           </Flex>
@@ -66,7 +66,7 @@ export default function ListView() {
       </VStack>
 
       <Box borderTop="1px" borderColor="gray.200" pt={3}>
-        <Text fontWeight="bold">Total of checked items: ${calculateTotal().toFixed(2)}</Text>
+        <Text fontWeight="bold">Total of checked items: £{(calculateTotal() / 100).toFixed(2)}</Text>
       </Box>
     </Box>
   )

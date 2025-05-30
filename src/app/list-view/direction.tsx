@@ -5,7 +5,7 @@ import { FaMapMarkedAlt } from "react-icons/fa"
 
 export default function Direction() {
   return (
-    <Card.Root maxW="lg" overflow="hidden">
+    <Card.Root maxW="100%" overflow="hidden">
       <Image src="waitrose.jpeg" alt="This location to waitrose and partners no"></Image>
       <Card.Body gap="2">
         <Card.Title>This is a map to Waitrose</Card.Title>
