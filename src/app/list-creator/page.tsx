@@ -2,8 +2,7 @@
 
 import { validateItemExists } from "@/actions/check-item"
 
-import styles from "./list-creator.module.css"
-
+import { Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
 import HomeIcon from "@mui/icons-material/Home"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
@@ -62,57 +61,46 @@ export default function ListCreator() {
   }
 
   return (
-    <div className={styles.container}>
-      <h1 className={styles.title}>Shopping List</h1>
+    <VStack width={"100%"}>
+      <Heading size="2xl">Create Shopping List</Heading>
 
-      <div className={styles.card}>
-        <form onSubmit={handleSubmit}>
-          <div className={styles.formGroup}>
-            <input
-              type="text"
-              placeholder="Enter item name"
-              value={newItem}
-              onChange={e => setNewItem(e.target.value)}
-              onKeyDown={handleKeyDown}
-              className={styles.input}
-            />
-            <button type="submit" className={styles.button} disabled={isValidating}>
-              {isValidating ? "Checking..." : "+"}
-            </button>
-          </div>
-          {error && <div className={styles.errorMessage}>{error}</div>}
-        </form>
-      </div>
+      <Card.Root p={"4"} width={"100%"}>
+        <Group>
+          <Input
+            type="text"
+            placeholder="Enter item name"
+            value={newItem}
+            onChange={e => setNewItem(e.target.value)}
+            onKeyDown={handleKeyDown}
+          />
+          <Button onClick={handleSubmit}>{isValidating ? "Checking..." : "+"}</Button>
+        </Group>
+        {error && <Text>{error}</Text>}
+      </Card.Root>
 
-      <div className={styles.card}>
-        <h2 className={styles.subtitle}>Your Items ({items.length})</h2>
+      <Card.Root width={"100%"} p={"4"}>
+        <Card.Title>Your Items ({items.length})</Card.Title>
 
-        {items.length === 0 ? (
-          <p className={styles.placeholder}>No items yet. Add some above!</p>
-        ) : (
-          <ul className={styles.list}>
-            {items.map((item, index) => (
-              <li key={index} className={styles.listItem}>
-                {item}
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
+        <Card.Body>
+          {items.length === 0 ? (
+            <Text>No items yet. Add some above!</Text>
+          ) : (
+            <List.Root>
+              {items.map((item, index) => (
+                <List.Item key={index}>{item}</List.Item>
+              ))}
+            </List.Root>
+          )}
+        </Card.Body>
+      </Card.Root>
 
-      <div className={styles.buttonContainer}>
-        <button
-          onClick={handleFinalSubmit}
-          disabled={items.length === 0}
-          className={`${styles.button} ${styles.primary}`}
-        >
-          Submit Shopping List
-        </button>
-      </div>
+      <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
+        Submit Shopping List
+      </Button>
 
-      <Link href="/" className={styles.homeLink}>
+      <Link href="/">
         <HomeIcon fontSize="large" />
       </Link>
-    </div>
+    </VStack>
   )
 }
