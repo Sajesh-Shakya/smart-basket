@@ -2,8 +2,6 @@
 
 import { validateItemExists } from "@/actions/check-item"
 
-import styles from "./list-creator.module.css"
-
 import { Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
 import HomeIcon from "@mui/icons-material/Home"
 import Link from "next/link"
@@ -77,7 +75,7 @@ export default function ListCreator() {
           />
           <Button onClick={handleSubmit}>{isValidating ? "Checking..." : "+"}</Button>
         </Group>
-        {error && <div className={styles.errorMessage}>{error}</div>}
+        {error && <Text>{error}</Text>}
       </Card.Root>
 
       <Card.Root width={"100%"} p={"4"}>
@@ -100,7 +98,7 @@ export default function ListCreator() {
         Submit Shopping List
       </Button>
 
-      <Link href="/" className={styles.homeLink}>
+      <Link href="/">
         <HomeIcon fontSize="large" />
       </Link>
     </VStack>
