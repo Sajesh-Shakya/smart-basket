@@ -19,6 +19,20 @@ a {
   text-decoration: none;
 }
 
+.phone-view-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.phone-view {
+  height: 100vh;
+  width: min(100vw, calc(100vh * 9 / 16));
+}
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
