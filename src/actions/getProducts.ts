@@ -1,6 +1,6 @@
 "use server"
 
-import { PrismaClient } from "prisma-client-05cc585fe1da6a978a6cfa030b5dca6fea2e4f3bfbced101c19f0948b97a945f"
+import { PrismaClient } from "@/../generated/prisma"
 
 export default async function getProducts(products: string[]) {
   const prisma = new PrismaClient()
