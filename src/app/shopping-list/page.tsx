@@ -20,7 +20,14 @@ export type SelectedProducts = {
 
 export default function ShoppingList() {
   const searchParams = useSearchParams()
-  const productNames = useMemo(() => searchParams.get("products")?.split(",") || [], [searchParams])
+  const productNames = useMemo(
+    () =>
+      searchParams
+        .get("products")
+        ?.split(",")
+        .map(item => item.trim().toLowerCase()) || [],
+    [searchParams],
+  )
   const router = useRouter()
 
   const [saving, setSaving] = useState(false)
