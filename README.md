@@ -70,6 +70,10 @@ The live version of the app can be found at: [https://drp-24.vercel.app](https:/
   ```shell
   npx prisma migrate dev
   ```
+- Reset the database:
+  ```shell
+  npx prisma migrate reset
+  ```
 
 ### Prettier
 

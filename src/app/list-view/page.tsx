@@ -1,9 +1,10 @@
 "use client"
 
+import { getCart } from "@/actions/getCart"
+
 import Direction from "./direction"
 
 import { Product } from "../../../generated/prisma"
-import { getCart } from "../actions/getCart"
 import { Box, Checkbox, Flex, Heading, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
@@ -20,7 +21,7 @@ export default function ListView() {
     // This is where you would fetch the cart items from your backend
     // For now, we are using a static array of items
     const fetchProducts = async () => {
-      const products = await getCart()
+      const products = await getCart(Number(localStorage.uid!))
       setItems(products)
     }
     fetchProducts()

@@ -1,8 +1,8 @@
 "use client"
 
 import { Product, Store } from "@/../generated/prisma"
-import getProducts from "@/app/actions/getProducts"
-import writeBasket from "@/app/actions/writeBasket"
+import getProducts from "@/actions/getProducts"
+import writeBasket from "@/actions/writeBasket"
 
 import ProductOption from "./productOption"
 
@@ -20,7 +20,14 @@ export type SelectedProducts = {
 
 export default function ShoppingList() {
   const searchParams = useSearchParams()
-  const productNames = useMemo(() => searchParams.get("products")?.split(",") || [], [searchParams])
+  const productNames = useMemo(
+    () =>
+      searchParams
+        .get("products")
+        ?.split(",")
+        .map(item => item.trim().toLowerCase()) || [],
+    [searchParams],
+  )
   const router = useRouter()
 
   const [saving, setSaving] = useState(false)
@@ -57,7 +64,7 @@ export default function ShoppingList() {
   const saveBasket = () => {
     setSaving(true)
     const selectedProductIds = Object.values(selectedProducts)
-    writeBasket(selectedProductIds)
+    writeBasket(selectedProductIds, Number(localStorage.uid!))
       .then(() => {
         router.push("/list-view")
       })
