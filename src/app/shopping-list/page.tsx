@@ -57,7 +57,7 @@ export default function ShoppingList() {
   const saveBasket = () => {
     setSaving(true)
     const selectedProductIds = Object.values(selectedProducts)
-    writeBasket(selectedProductIds)
+    writeBasket(selectedProductIds, Number(localStorage.uid!))
       .then(() => {
         router.push("/list-view")
       })

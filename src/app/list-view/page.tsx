@@ -20,7 +20,7 @@ export default function ListView() {
     // This is where you would fetch the cart items from your backend
     // For now, we are using a static array of items
     const fetchProducts = async () => {
-      const products = await getCart()
+      const products = await getCart(Number(localStorage.uid!))
       setItems(products)
     }
     fetchProducts()

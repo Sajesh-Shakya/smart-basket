@@ -6,8 +6,13 @@ import { Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra
 import HomeIcon from "@mui/icons-material/Home"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
-import React from "react"
-import { useState } from "react"
+import React, { useEffect, useState } from "react"
+
+const createUID = () => {
+  if (!localStorage.uid) {
+    localStorage.uid = Math.round(Math.random() * 1000000)
+  }
+}
 
 export default function ListCreator() {
   const [items, setItems] = useState<string[]>([])
@@ -15,6 +20,8 @@ export default function ListCreator() {
   const [error, setError] = useState<string | null>(null)
   const [isValidating, setIsValidating] = useState(false)
   const router = useRouter()
+
+  useEffect(createUID, [])
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()

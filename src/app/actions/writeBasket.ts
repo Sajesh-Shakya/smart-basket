@@ -2,13 +2,15 @@
 
 import { PrismaClient } from "@/../generated/prisma"
 
-export default async function writeBasket(productIds: number[]) {
+export default async function writeBasket(productIds: number[], uid: number) {
   const prisma = new PrismaClient()
 
   await prisma.$transaction(async tx => {
     // Create the basket first
     const basket = await tx.basket.create({
-      data: {},
+      data: {
+        id: uid,
+      },
     })
 
     // Create the productBasket entries using the basket id
