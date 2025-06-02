@@ -1,6 +1,6 @@
 "use client"
 
-import { validateItemExists } from "@/actions/check-item"
+import { validateItemExists } from "@/actions/checkItem"
 
 import { Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
 import HomeIcon from "@mui/icons-material/Home"

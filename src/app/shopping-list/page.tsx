@@ -1,8 +1,8 @@
 "use client"
 
 import { Product, Store } from "@/../generated/prisma"
-import getProducts from "@/app/actions/getProducts"
-import writeBasket from "@/app/actions/writeBasket"
+import getProducts from "@/actions/getProducts"
+import writeBasket from "@/actions/writeBasket"
 
 import ProductOption from "./productOption"
 
