@@ -136,7 +136,12 @@ export default function ListView() {
                               <Checkbox.Indicator />
                             </Checkbox.Control>
                             <Checkbox.Label>
-                              {product.name} - £{(product.price / 100).toFixed(2)}
+                              <Text
+                                as={checkedItems[storeId]?.[productId] ? "s" : "span"}
+                                color={checkedItems[storeId]?.[productId] ? "gray.500" : "default"}
+                              >
+                                {product.name} - £{(product.price / 100).toFixed(2)}
+                              </Text>
                             </Checkbox.Label>
                           </Checkbox.Root>
                         )
