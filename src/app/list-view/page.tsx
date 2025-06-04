@@ -1,35 +1,79 @@
 "use client"
 
-import { getCart } from "@/actions/getCart"
+import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 
 import Direction from "./direction"
 
-import { Product } from "../../../generated/prisma"
-import { Box, Checkbox, Flex, Heading, Text, VStack } from "@chakra-ui/react"
+import { Accordion, Box, Checkbox, Heading, Span, Stack, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 
 export default function ListView() {
-  const [items, setItems] = useState<Product[]>([])
+  const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
+  const [expandedStore, setExpandedStore] = useState<string | null>(null)
+  const [checkedItems, setCheckedItems] = useState<{
+    [storeId: string]: {
+      [productId: string]: boolean
+    }
+  }>({})
 
   useEffect(() => {
-    // This is where you would fetch the cart items from your backend
-    // For now, we are using a static array of items
     const fetchProducts = async () => {
-      const products = await getCart(Number(localStorage.uid!))
-      setItems(products)
+      try {
+        // will return localStorage uid or 0 if not set
+        const uid = localStorage.getItem("uid") ? Number(localStorage.getItem("uid")) : 0
+
+        const products = await getCartByStore(uid)
+        setStoreItems(products)
+
+        // Set the first store as expanded by default( if any stores exist)
+        if (products.length > 0) {
+          setExpandedStore(`store-${products[0].store.id}`)
+        }
+
+        // Initialize checkedItems state
+        const initialCheckedItems: { [storeId: string]: { [productId: string]: boolean } } = {}
+        products.forEach(storeItem => {
+          initialCheckedItems[`store-${storeItem.store.id}`] = {}
+          storeItem.products.forEach(product => {
+            initialCheckedItems[`store-${storeItem.store.id}`][`product-${product.id}`] = false
+          })
+        })
+        setCheckedItems(initialCheckedItems)
+      } catch (error) {
+        console.error("Error fetching products:", error)
+      }
     }
     fetchProducts()
-  }, []) // changed dependency array from [items] to []
-  const [checkedItems, setCheckedItems] = useState(new Array(items.length).fill(false))
+  }, [])
+
+  // Handle inidividual product checkbox change
+  const handleCheckboxChange = (storeId: string, productId: string, checked: boolean) => {
+    setCheckedItems(prev => {
+      const updatedStoreItems = { ...prev }
+      // if the storeId does not exist, create it
+      if (!updatedStoreItems[storeId]) {
+        updatedStoreItems[storeId] = {}
+      }
+      updatedStoreItems[storeId][productId] = checked
+      return updatedStoreItems
+    })
+  }
 
   const calculateTotal = () => {
-    return items.reduce((total, item, index) => {
-      if (checkedItems[index]) {
-        return total + item.price
-      }
-      return total
-    }, 0)
+    let total = 0
+
+    storeItems.forEach(storeItem => {
+      const storeId = `store-${storeItem.store.id}`
+
+      storeItem.products.forEach(product => {
+        const productId = `product-${product.id}`
+        if (checkedItems[storeId]?.[productId]) {
+          total += product.price
+        }
+      })
+    })
+    return total
   }
 
   return (
@@ -39,26 +83,46 @@ export default function ListView() {
       <Heading mb={4}>Shopping List</Heading>
 
       <VStack align="start" mb={4}>
-        {items.map((item, index) => (
-          <Flex key={index} width="100%" justify="space-between">
-            <Checkbox.Root
-              onChange={e => {
-                const newCheckedItems = [...checkedItems]
-                newCheckedItems[index] = (e.target as HTMLInputElement).checked
-                setCheckedItems(newCheckedItems)
-              }}
-            >
-              <Checkbox.HiddenInput />
-              <Checkbox.Control>
-                <Checkbox.Indicator />
-              </Checkbox.Control>
-              <Checkbox.Label />
-              <Text as={checkedItems[index] ? "s" : "span"} color={checkedItems[index] ? "gray.500" : "default"}>
-                {item.name} - £{(item.price / 100).toFixed(2)}
-              </Text>
-            </Checkbox.Root>
-          </Flex>
-        ))}
+        <Accordion.Root
+          value={expandedStore ? [expandedStore] : []}
+          onValueChange={e => setExpandedStore(e.value.length > 0 ? e.value[0] : null)}
+        >
+          {storeItems.map(storeItem => {
+            const storeId = `store-${storeItem.store.id}`
+            return (
+              <Accordion.Item key={storeId} value={storeId}>
+                <Accordion.ItemTrigger>
+                  <Span flex="1">{storeItem.store.name}</Span>
+                  <Accordion.ItemIndicator />
+                </Accordion.ItemTrigger>
+                <Accordion.ItemContent>
+                  <Accordion.ItemBody>
+                    <Stack align="flex-start">
+                      {storeItem.products.map(product => {
+                        const productId = `product-${product.id}`
+                        return (
+                          <Checkbox.Root
+                            key={productId}
+                            checked={checkedItems[storeId]?.[productId] || false}
+                            onCheckedChange={e => handleCheckboxChange(storeId, productId, !!e.checked)}
+                          >
+                            <Checkbox.HiddenInput />
+                            <Checkbox.Control>
+                              <Checkbox.Indicator />
+                            </Checkbox.Control>
+                            <Checkbox.Label>
+                              {product.name} - £{(product.price / 100).toFixed(2)}
+                            </Checkbox.Label>
+                          </Checkbox.Root>
+                        )
+                      })}
+                    </Stack>
+                  </Accordion.ItemBody>
+                </Accordion.ItemContent>
+              </Accordion.Item>
+            )
+          })}
+        </Accordion.Root>
       </VStack>
 
       <Box borderTop="1px" borderColor="gray.200" pt={3}>
