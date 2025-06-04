@@ -11,10 +11,10 @@ import { useEffect, useState } from "react"
 
 export default function ListView() {
   const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
-  const [expandedStore, setExpandedStore] = useState<string | null>(null)
+  const [expandedStore, setExpandedStore] = useState<number | null>(null)
   const [checkedItems, setCheckedItems] = useState<{
-    [storeId: string]: {
-      [productId: string]: boolean
+    [storeId: number]: {
+      [productId: number]: boolean
     }
   }>({})
 
@@ -29,15 +29,15 @@ export default function ListView() {
 
         // Set the first store as expanded by default( if any stores exist)
         if (products.length > 0) {
-          setExpandedStore(`store-${products[0].store.id}`)
+          setExpandedStore(products[0].store.id)
         }
 
         // Initialize checkedItems state
-        const initialCheckedItems: { [storeId: string]: { [productId: string]: boolean } } = {}
+        const initialCheckedItems: { [storeId: number]: { [productId: number]: boolean } } = {}
         products.forEach(storeItem => {
-          initialCheckedItems[`store-${storeItem.store.id}`] = {}
+          initialCheckedItems[storeItem.store.id] = {}
           storeItem.products.forEach(product => {
-            initialCheckedItems[`store-${storeItem.store.id}`][`product-${product.id}`] = false
+            initialCheckedItems[storeItem.store.id][product.id] = false
           })
         })
         setCheckedItems(initialCheckedItems)
@@ -49,14 +49,14 @@ export default function ListView() {
   }, [])
 
   // Calculate if all products in a store are checked
-  const areAllStoreProductsChecked = (storeId: string, products: Product[]) => {
+  const areAllStoreProductsChecked = (storeId: number, products: Product[]) => {
     if (!checkedItems[storeId]) return false
 
-    return products.every(product => checkedItems[storeId][`product-${product.id}`] === true)
+    return products.every(product => checkedItems[storeId][product.id] === true)
   }
 
   // Handle inidividual product checkbox change
-  const handleCheckboxChange = (storeId: string, productId: string, checked: boolean) => {
+  const handleCheckboxChange = (storeId: number, productId: number, checked: boolean) => {
     setCheckedItems(prev => {
       const updatedStoreItems = { ...prev }
       // if the storeId does not exist, create it
@@ -69,15 +69,14 @@ export default function ListView() {
 
     // If all products in the store are checked, expand the next that has not been expanded
     // Check if all products in the store are checked
-    const storeItem = storeItems.find(item => `store-${item.store.id}` === storeId)
+    const storeItem = storeItems.find(item => item.store.id === storeId)
     if (storeItem && areAllStoreProductsChecked(storeId, storeItem.products)) {
       // Find the next store that is has not had all its products checked
       const nextStore = storeItems.find(
-        item =>
-          `store-${item.store.id}` !== storeId && !areAllStoreProductsChecked(`store-${item.store.id}`, item.products),
+        item => item.store.id !== storeId && !areAllStoreProductsChecked(item.store.id, item.products),
       )
       if (nextStore) {
-        setExpandedStore(`store-${nextStore.store.id}`)
+        setExpandedStore(nextStore.store.id)
       } else {
         // If all stores have been checked, collapse the accordion
         setExpandedStore(null)
@@ -89,10 +88,10 @@ export default function ListView() {
     let total = 0
 
     storeItems.forEach(storeItem => {
-      const storeId = `store-${storeItem.store.id}`
+      const storeId = storeItem.store.id
 
       storeItem.products.forEach(product => {
-        const productId = `product-${product.id}`
+        const productId = product.id
         if (checkedItems[storeId]?.[productId]) {
           total += product.price
         }
@@ -109,13 +108,12 @@ export default function ListView() {
 
       <VStack align="start" mb={4}>
         <Accordion.Root
-          value={expandedStore ? [expandedStore] : []}
-          onValueChange={e => setExpandedStore(e.value.length > 0 ? e.value[0] : null)}
+          value={expandedStore ? [expandedStore.toString()] : []}
+          onValueChange={e => setExpandedStore(e.value.length > 0 ? parseInt(e.value[0]) : null)}
         >
           {storeItems.map(storeItem => {
-            const storeId = `store-${storeItem.store.id}`
             return (
-              <Accordion.Item key={storeId} value={storeId}>
+              <Accordion.Item key={storeItem.store.id} value={storeItem.store.id.toString()}>
                 <Accordion.ItemTrigger>
                   <Span flex="1">{storeItem.store.name}</Span>
                   <Accordion.ItemIndicator />
@@ -123,29 +121,26 @@ export default function ListView() {
                 <Accordion.ItemContent>
                   <Accordion.ItemBody>
                     <Stack align="flex-start">
-                      {storeItem.products.map(product => {
-                        const productId = `product-${product.id}`
-                        return (
-                          <Checkbox.Root
-                            key={productId}
-                            checked={checkedItems[storeId]?.[productId] || false}
-                            onCheckedChange={e => handleCheckboxChange(storeId, productId, !!e.checked)}
-                          >
-                            <Checkbox.HiddenInput />
-                            <Checkbox.Control>
-                              <Checkbox.Indicator />
-                            </Checkbox.Control>
-                            <Checkbox.Label>
-                              <Text
-                                as={checkedItems[storeId]?.[productId] ? "s" : "span"}
-                                color={checkedItems[storeId]?.[productId] ? "gray.500" : "default"}
-                              >
-                                {product.name} - £{(product.price / 100).toFixed(2)}
-                              </Text>
-                            </Checkbox.Label>
-                          </Checkbox.Root>
-                        )
-                      })}
+                      {storeItem.products.map(product => (
+                        <Checkbox.Root
+                          key={product.id}
+                          checked={checkedItems[storeItem.store.id]?.[product.id] || false}
+                          onCheckedChange={e => handleCheckboxChange(storeItem.store.id, product.id, !!e.checked)}
+                        >
+                          <Checkbox.HiddenInput />
+                          <Checkbox.Control>
+                            <Checkbox.Indicator />
+                          </Checkbox.Control>
+                          <Checkbox.Label>
+                            <Text
+                              as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
+                              color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "default"}
+                            >
+                              {product.name} - £{(product.price / 100).toFixed(2)}
+                            </Text>
+                          </Checkbox.Label>
+                        </Checkbox.Root>
+                      ))}
                     </Stack>
                   </Accordion.ItemBody>
                 </Accordion.ItemContent>
