@@ -1,26 +1,33 @@
 "use client"
 
-import { Product, Store } from "@/../generated/prisma"
+import { Product } from "@/../generated/prisma"
 import getProducts from "@/actions/getProducts"
 import writeBasket from "@/actions/writeBasket"
 
 import ProductOption from "./productOption"
 
-import { Alert, Button, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
+import { Button, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 
-export type ProductWithStore = Product & {
-  store: Store
+export type ProductWithStoreName = Product & {
+  store: {
+    name: string
+  }
 }
 
-export type SelectedProducts = {
+type CategoryProducts = {
+  category: string
+  products: ProductWithStoreName[]
+}
+
+type SelectedProducts = {
   [key: string]: number
 }
 
 export default function ShoppingList() {
   const searchParams = useSearchParams()
-  const productNames = useMemo(
+  const categories = useMemo(
     () =>
       searchParams
         .get("products")
@@ -32,33 +39,35 @@ export default function ShoppingList() {
 
   const [saving, setSaving] = useState(false)
 
-  const [products, setProducts] = useState<ProductWithStore[][]>()
+  // List of categories and their products
+  const [categoryProducts, setCategoryProducts] = useState<CategoryProducts[]>()
 
+  // Selected product ID for each category
   const [selectedProducts, setSelectedProducts] = useState<SelectedProducts>({})
 
+  // Fetch products for the selected categories
   useEffect(() => {
     const fetchProducts = async () => {
-      const products = await getProducts(productNames)
-      setProducts(products)
+      setCategoryProducts(await getProducts(categories))
     }
     fetchProducts()
-  }, [productNames])
+  }, [categories])
 
   useEffect(() => {
     // select the first item in each product group by default
-    if (products && products.length > 0) {
+    if (categoryProducts && categoryProducts.length > 0) {
       const initialSelection: SelectedProducts = {}
-      products.forEach(productGroup => {
-        if (productGroup.length > 0) {
-          initialSelection[productGroup[0].name] = productGroup[0].id
+      categoryProducts.forEach(({ category, products }) => {
+        if (products.length > 0) {
+          initialSelection[category] = products[0].id
         }
       })
       setSelectedProducts(initialSelection)
     }
-  }, [products])
+  }, [categoryProducts])
 
-  const selectProduct = (name: string, id: number) => {
-    setSelectedProducts(prev => ({ ...prev, [name]: id }))
+  const selectProduct = (category: string, id: number) => {
+    setSelectedProducts(prev => ({ ...prev, [category]: id }))
   }
 
   const saveBasket = () => {
@@ -78,34 +87,20 @@ export default function ShoppingList() {
   return (
     <VStack width={"100%"}>
       <Heading size="2xl">Your Optimal Shopping List</Heading>
-      {!products ? (
+      {!categoryProducts ? (
         <Spinner />
       ) : (
         <>
-          {products.some(productGroup => productGroup.length === 0) && (
-            <Alert.Root status="error">
-              <Alert.Indicator />
-              <Alert.Content>
-                <Alert.Title>Some items could not be found</Alert.Title>
-                <Alert.Description>
-                  The following products were not found in any store:{" "}
-                  {productNames
-                    .filter((name, i) => !products || products[i].length === 0)
-                    .map(name => `"${name}"`)
-                    .join(", ")}
-                </Alert.Description>
-              </Alert.Content>
-            </Alert.Root>
-          )}
           <Stack direction={"column"} width={"100%"}>
-            {products
-              ?.filter(products => products.length > 0)
-              .map((products, index) => (
+            {categoryProducts
+              ?.filter(({ products }) => products.length > 0)
+              .map(({ category, products }, index) => (
                 <ProductOption
                   key={index}
+                  category={category}
                   products={products}
-                  selectedProducts={selectedProducts}
-                  selectProduct={selectProduct}
+                  handleSelect={id => selectProduct(category, id)}
+                  selectedProductID={selectedProducts[category]}
                 />
               ))}
           </Stack>

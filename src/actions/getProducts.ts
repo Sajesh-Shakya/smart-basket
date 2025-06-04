@@ -2,22 +2,37 @@
 
 import { PrismaClient } from "@/../generated/prisma"
 
-export default async function getProducts(products: string[]) {
+export default async function getProducts(categories: string[]) {
   const prisma = new PrismaClient()
 
   return Promise.all(
-    products.map(async product => {
-      return prisma.product.findMany({
-        where: {
-          name: product,
-        },
-        orderBy: {
-          price: "asc",
-        },
-        include: {
-          store: true,
-        },
-      })
+    categories.map(async category => {
+      return {
+        category,
+        products: await prisma.product.findMany({
+          where: {
+            categories: {
+              some: {
+                category: {
+                  name: {
+                    equals: category,
+                  },
+                },
+              },
+            },
+          },
+          orderBy: {
+            price: "asc",
+          },
+          include: {
+            store: {
+              select: {
+                name: true,
+              },
+            },
+          },
+        }),
+      }
     }),
   )
 }

@@ -9,11 +9,10 @@ const prisma = new PrismaClient()
  * @returns {Promise<Array<string>>} A promise that resolves to an array of items.
  */
 export async function getAvailableItems(): Promise<Array<string>> {
-  const items = await prisma.product.findMany({
+  const items = await prisma.category.findMany({
     select: {
       name: true,
     },
-    distinct: ["name"],
     orderBy: {
       name: "asc",
     },
