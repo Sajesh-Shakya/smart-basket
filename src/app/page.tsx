@@ -2,11 +2,13 @@
 
 import { validateItemExists } from "@/actions/checkItem"
 
-import { Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
+import { Box, Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
+import { Icon } from "@chakra-ui/react"
 import HomeIcon from "@mui/icons-material/Home"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
+import { ImCross } from "react-icons/im"
 
 const createUID = () => {
   if (!localStorage.uid) {
@@ -93,8 +95,22 @@ export default function ListCreator() {
             <Text>No items yet. Add some above!</Text>
           ) : (
             <List.Root>
-              {items.map((item, index) => (
-                <List.Item key={index}>{item}</List.Item>
+              {items.map(item => (
+                <List.Item key={item} display="flex" alignItems="center">
+                  <Box flex="1" mr="4">
+                    {item}
+                  </Box>
+                  <Box
+                    cursor="pointer"
+                    onClick={() => {
+                      setItems(items.filter(i => i !== item))
+                    }}
+                  >
+                    <Icon>
+                      <ImCross />
+                    </Icon>
+                  </Box>
+                </List.Item>
               ))}
             </List.Root>
           )}

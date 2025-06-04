@@ -10,13 +10,8 @@ import React from "react"
 import { useEffect, useState } from "react"
 
 export default function ListView() {
-  // const items = getCart();
-
   const [items, setItems] = useState<Product[]>([])
-  // const items = [
-  //   { name: "Apples", quantity: 2, price: 1.5 },
-  //   { name: "Bananas", quantity: 5, price: 2.0 },
-  // ]
+
   useEffect(() => {
     // This is where you would fetch the cart items from your backend
     // For now, we are using a static array of items
