@@ -30,14 +30,21 @@ model Basket {
 }
 
 model Product {
-  id        Int             @id @default(autoincrement())
-  createdAt DateTime        @default(now())
-  name      String
-  price     Int
-  baskets   ProductBasket[]
+  id         Int               @id @default(autoincrement())
+  createdAt  DateTime          @default(now())
+  name       String
+  price      Int
+  baskets    ProductBasket[]
+  categories ProductCategory[]
 
   storeId Int
   store   Store @relation(fields: [storeId], references: [id])
+}
+
+model Category {
+  id       Int               @id @default(autoincrement())
+  name     String            @unique
+  products ProductCategory[]
 }
 
 model ProductBasket {
@@ -48,4 +55,14 @@ model ProductBasket {
   product   Product @relation(fields: [productId], references: [id])
   basketId  Int
   basket    Basket  @relation(fields: [basketId], references: [id])
+}
+
+model ProductCategory {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+
+  productId  Int
+  product    Product  @relation(fields: [productId], references: [id])
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
 }
