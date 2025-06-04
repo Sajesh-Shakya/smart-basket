@@ -23,10 +23,20 @@ model Store {
   products  Product[]
 }
 
+model MyBaskets {
+  id Int @id @default(autoincrement())
+  baskets Basket[]
+}
+
 model Basket {
   id        Int             @id @default(autoincrement())
   createdAt DateTime        @default(now())
+  name      String?
+  description String?
   products  ProductBasket[]
+
+  myBasketsId Int?
+  myBaskets    MyBaskets? @relation(fields: [myBasketsId], references: [id])
 }
 
 model Product {

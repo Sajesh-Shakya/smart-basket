@@ -2,17 +2,23 @@
 
 import { validateItemExists } from "@/actions/checkItem"
 
-import { Box, Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
+import { Box, Button, Card, Flex, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
 import { Icon } from "@chakra-ui/react"
 import HomeIcon from "@mui/icons-material/Home"
+import ShoppingCartIcon from "@mui/icons-material/ShoppingCart"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
 import { ImCross } from "react-icons/im"
 
 const createUID = () => {
+  if (typeof window === "undefined") return
+
   if (!localStorage.uid) {
-    localStorage.uid = Math.round(Math.random() * 1000000)
+    const newUid = Math.round(Math.random() * 1000000).toString()
+    localStorage.uid = newUid
+    // Set cookie that expires in 30 days
+    document.cookie = `mybasket=${newUid}; path=/; max-age=${60 * 60 * 24 * 30}; SameSite=Strict`
   }
 }
 
@@ -69,9 +75,26 @@ export default function ListCreator() {
     }
   }
 
+  const handleCreateBasket = () => {
+    if (items.length === 0) return
+
+    // Create a comma-separated list of product names
+    const productsParam = items.map(item => encodeURIComponent(item)).join(",")
+    router.push(`/create-basket?products=${productsParam}`)
+  }
+
   return (
     <VStack width={"100%"}>
-      <Heading size="2xl">Create Shopping List</Heading>
+      <Flex justify="space-between" align="center" width="100%" mb="4">
+        <Heading size="2xl">Create Shopping List</Heading>
+        <Icon
+          as={ShoppingCartIcon}
+          boxSize={6}
+          color="gray.600"
+          onClick={() => router.push("/my-baskets")}
+          cursor="pointer"
+        />
+      </Flex>
 
       <Card.Root p={"4"} width={"100%"}>
         <Group>
@@ -100,16 +123,12 @@ export default function ListCreator() {
                   <Box flex="1" mr="4">
                     {item}
                   </Box>
-                  <Box
-                    cursor="pointer"
+                  <Icon
+                    as={ImCross}
                     onClick={() => {
                       setItems(items.filter(i => i !== item))
                     }}
-                  >
-                    <Icon>
-                      <ImCross />
-                    </Icon>
-                  </Box>
+                  />
                 </List.Item>
               ))}
             </List.Root>
@@ -117,8 +136,11 @@ export default function ListCreator() {
         </Card.Body>
       </Card.Root>
 
-      <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
+      <Button colorScheme="green" onClick={handleFinalSubmit} width="100%" mb={4} disabled={items.length === 0}>
         Submit Shopping List
+      </Button>
+      <Button colorScheme="blue" onClick={handleCreateBasket} width="100%">
+        Create Basket
       </Button>
 
       <Link href="/">
