@@ -1,6 +1,6 @@
 "use server"
 
-import { PrismaClient, Store } from "@/../generated/prisma"
+import { PrismaClient, Product, Store } from "@/../generated/prisma"
 
 const prisma = new PrismaClient()
 
@@ -10,13 +10,7 @@ const prisma = new PrismaClient()
  */
 export type ProductsByStore = {
   store: Store
-  products: Array<{
-    id: number
-    name: string
-    price: number
-    createdAt: Date
-    storeId: number
-  }>
+  products: Product[]
 }
 
 /** * Fetches the cart for a given user ID and groups products by store.
