@@ -24,7 +24,6 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
   const { collection, filter } = useListCollection({
     initialItems: availableItems,
     filter: contains,
-    limit: 10,
   })
 
   return (
@@ -53,12 +52,14 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
         <Combobox.Positioner>
           <Combobox.Content>
             <Combobox.Empty>No items found</Combobox.Empty>
-            {collection.items.map((item, key) => (
-              <Combobox.Item item={item} key={key}>
-                {item}
-                <Combobox.ItemIndicator />
-              </Combobox.Item>
-            ))}
+            {collection.items
+              .sort((a, b) => a.length - b.length)
+              .map((item, key) => (
+                <Combobox.Item item={item} key={key}>
+                  {item}
+                  <Combobox.ItemIndicator />
+                </Combobox.Item>
+              ))}
           </Combobox.Content>
         </Combobox.Positioner>
       </Portal>
