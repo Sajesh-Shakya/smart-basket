@@ -16,12 +16,12 @@ export type ProductWithStoreName = Product & {
   }
 }
 
-export type CategoryProducts = {
+type CategoryProducts = {
   category: string
   products: ProductWithStoreName[]
 }
 
-export type SelectedProducts = {
+type SelectedProducts = {
   [key: string]: number
 }
 
@@ -45,6 +45,7 @@ export default function ShoppingList() {
   // Selected product ID for each category
   const [selectedProducts, setSelectedProducts] = useState<SelectedProducts>({})
 
+  // Fetch products for the selected categories
   useEffect(() => {
     const fetchProducts = async () => {
       setCategoryProducts(await getProducts(categories))
@@ -96,6 +97,7 @@ export default function ShoppingList() {
               .map(({ category, products }, index) => (
                 <ProductOption
                   key={index}
+                  category={category}
                   products={products}
                   handleSelect={id => selectProduct(category, id)}
                   selectedProductID={selectedProducts[category]}
