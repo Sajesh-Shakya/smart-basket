@@ -6,9 +6,9 @@ const prisma = new PrismaClient()
 
 /**
  * Fetches all items that can be entered into the shopping list.
- * @returns {Promise<Array<{ name: string }>>} A promise that resolves to an array of items.
+ * @returns {Promise<Array<string>>} A promise that resolves to an array of items.
  */
-export async function getAvailableItems() {
+export async function getAvailableItems(): Promise<Array<string>> {
   const items = await prisma.product.findMany({
     select: {
       name: true,
