@@ -2,7 +2,19 @@
 
 import { useAvailableItems } from "@/hooks/useAvailableItems"
 
-import { Box, Button, Card, Heading, List, Portal, Text, VStack, useFilter, useListCollection } from "@chakra-ui/react"
+import {
+  Box,
+  Button,
+  Card,
+  HStack,
+  Heading,
+  List,
+  Portal,
+  Text,
+  VStack,
+  useFilter,
+  useListCollection,
+} from "@chakra-ui/react"
 import { Combobox, Icon } from "@chakra-ui/react"
 import HomeIcon from "@mui/icons-material/Home"
 import Link from "next/link"
@@ -23,6 +35,8 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
 
   const { collection, filter } = useListCollection({
     initialItems: availableItems,
+    itemToString: item => item.name,
+    itemToValue: item => item.name,
     filter: contains,
   })
 
@@ -53,10 +67,15 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
           <Combobox.Content>
             <Combobox.Empty>No items found</Combobox.Empty>
             {collection.items
-              .sort((a, b) => a.length - b.length)
+              .sort((a, b) => a.name.length - b.name.length)
               .map((item, key) => (
                 <Combobox.Item item={item} key={key}>
-                  {item}
+                  <HStack width="100%" justifyContent="space-between">
+                    <Combobox.ItemText>{item.name}</Combobox.ItemText>
+                    <Box color="gray.500" fontSize="sm">
+                      £{(item.pricePerUnit / 100).toFixed(2)} per {item.unit}
+                    </Box>
+                  </HStack>
                   <Combobox.ItemIndicator />
                 </Combobox.Item>
               ))}
