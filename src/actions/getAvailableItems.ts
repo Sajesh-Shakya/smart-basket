@@ -13,7 +13,7 @@ export async function getAvailableItems() {
     select: {
       name: true,
     },
-    distinct: ["name"], // Ensures each name is selected only once
+    distinct: ["name"],
     orderBy: {
       name: "asc",
     },
