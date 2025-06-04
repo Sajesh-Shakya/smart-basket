@@ -15,14 +15,38 @@ const storesRange: [string, number, number][] = [
   ["lidl", 1_80, 5_80],
 ]
 
+type ProductsObject = {
+  [key: string]: string[] | ProductsObject
+}
+
+const objectPaths = (object: ProductsObject, path: string[] = []): string[][] => {
+  return Object.entries(object).flatMap(([key, value]) => {
+    const newPath = [...path, key]
+    if (Array.isArray(value)) {
+      return value.map(item => [...newPath, item])
+    } else if (typeof value === "object" && value !== null) {
+      return objectPaths(value, newPath)
+    }
+    return []
+  })
+}
+
 export const prisma = new PrismaClient()
 async function main() {
+  console.log("Seeding database...")
+
+  const nameCategories: { name: string; categories: string[] }[] = objectPaths(products).map(path => ({
+    name: path.at(-1)!,
+    categories: path,
+  }))
+
   for (const [storeName, minPrice, maxPrice] of storesRange) {
     const storeProducts = faker.helpers
-      .arrayElements(products, Math.round(products.length * 0.8)) // each shop has 80% of the products
-      .map(product => ({
-        name: product,
+      .arrayElements(nameCategories, Math.round(nameCategories.length * 0.8)) // each shop has 80% of the products
+      .map(({ name, categories }) => ({
+        name,
         price: faker.number.int({ min: minPrice, max: maxPrice }),
+        categories: categories,
       }))
 
     await prisma.store.create({
@@ -31,19 +55,24 @@ async function main() {
         latitude: faker.location.latitude(),
         longitude: faker.location.longitude(),
         products: {
-          create: storeProducts,
+          create: storeProducts.map(product => ({
+            name: `${faker.company.buzzAdjective()} ${product.name}`,
+            price: product.price,
+            categories: {
+              create: product.categories.map(categoryName => ({
+                category: {
+                  connectOrCreate: {
+                    where: { name: categoryName },
+                    create: { name: categoryName },
+                  },
+                },
+              })),
+            },
+          })),
         },
       },
     })
   }
-
-  // model Basket {
-  //   id        Int      @id @default(autoincrement())
-  //   createdAt DateTime @default(now())
-
-  //   productId Int
-  //   products  ProductBasket[]
-  // }
 
   console.log("Database seeded successfully.")
 }
