@@ -16,9 +16,7 @@ import {
   useListCollection,
 } from "@chakra-ui/react"
 import { Combobox, Icon } from "@chakra-ui/react"
-import HomeIcon from "@mui/icons-material/Home"
 import { useVirtualizer } from "@tanstack/react-virtual"
-import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
@@ -188,10 +186,6 @@ export default function ListCreator() {
       <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
         Submit Shopping List
       </Button>
-
-      <Link href="/">
-        <HomeIcon fontSize="large" />
-      </Link>
     </VStack>
   )
 }
