@@ -7,25 +7,32 @@ export default async function getProducts(categories: string[]) {
 
   return Promise.all(
     categories.map(async category => {
-      return prisma.product.findMany({
-        where: {
-          categories: {
-            some: {
-              category: {
-                name: {
-                  equals: category,
+      return {
+        category,
+        products: await prisma.product.findMany({
+          where: {
+            categories: {
+              some: {
+                category: {
+                  name: {
+                    equals: category,
+                  },
                 },
               },
             },
           },
-        },
-        orderBy: {
-          price: "asc",
-        },
-        include: {
-          store: true,
-        },
-      })
+          orderBy: {
+            price: "asc",
+          },
+          include: {
+            store: {
+              select: {
+                name: true,
+              },
+            },
+          },
+        }),
+      }
     }),
   )
 }

@@ -1,4 +1,4 @@
-import { ProductWithStore, SelectedProducts } from "./page"
+import { ProductWithStoreName } from "./page"
 import ProductCard from "./productCard"
 
 import { Button, Card, Stack } from "@chakra-ui/react"
@@ -6,12 +6,12 @@ import React, { Fragment, useState } from "react"
 
 export default function ProductOption({
   products,
-  selectedProducts,
-  selectProduct,
+  handleSelect,
+  selectedProductID,
 }: {
-  products: ProductWithStore[]
-  selectedProducts: SelectedProducts
-  selectProduct: (name: string, id: number) => void
+  products: ProductWithStoreName[]
+  handleSelect: (id: number) => void
+  selectedProductID: number
 }) {
   const [expanded, setExpanded] = useState(false)
 
@@ -23,8 +23,8 @@ export default function ProductOption({
               <ProductCard
                 product={product}
                 key={index}
-                onClick={() => selectProduct(product.name, product.id)}
-                selected={selectedProducts[product.name] === product.id}
+                onClick={() => handleSelect(product.id)}
+                selected={product.id === selectedProductID}
               />
             ))
           : products.slice(0, 1).map((product, index) => (

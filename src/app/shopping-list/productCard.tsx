@@ -1,4 +1,4 @@
-import { ProductWithStore } from "./page"
+import { ProductWithStoreName } from "./page"
 
 import { Card, List } from "@chakra-ui/react"
 import { MouseEventHandler } from "react"
@@ -8,7 +8,7 @@ export default function ProductCard({
   onClick,
   selected,
 }: {
-  product: ProductWithStore
+  product: ProductWithStoreName
   onClick: MouseEventHandler
   selected: boolean
 }) {
