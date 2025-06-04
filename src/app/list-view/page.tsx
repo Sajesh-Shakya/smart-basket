@@ -22,7 +22,7 @@ export default function ListView() {
     const fetchProducts = async () => {
       try {
         // will return localStorage uid or 0 if not set
-        const uid = localStorage.getItem("uid") ? Number(localStorage.getItem("uid")) : 0
+        const uid = Number(localStorage.getItem("uid") || "0")
 
         const products = await getCartByStore(uid)
         setStoreItems(products)
