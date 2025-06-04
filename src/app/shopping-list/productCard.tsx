@@ -19,7 +19,8 @@ export default function ProductCard({
       filter={selected ? "invert(0.1)" : "none"}
       cursor={selected ? "default" : "pointer"}
       size="sm"
-      aspectRatio="square"
+      p={"4"}
+      scrollSnapAlign={"start"}
     >
       <Card.Header>
         <Card.Title>{product.name}</Card.Title>

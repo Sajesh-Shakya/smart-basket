@@ -17,7 +17,7 @@ export default function ProductOption({
 
   return (
     <Card.Root p={"2"} width={"100%"}>
-      <Stack direction={"row"} overflowX={"auto"} align={"center"}>
+      <Stack direction={"row"} overflowX={"auto"} scrollSnapType="x" scrollSnapStrictness="proximity">
         {expanded
           ? products.map((product, index) => (
               <ProductCard
