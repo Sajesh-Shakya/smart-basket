@@ -30,12 +30,14 @@ model Basket {
 }
 
 model Product {
-  id         Int               @id @default(autoincrement())
-  createdAt  DateTime          @default(now())
-  name       String
-  price      Int
-  baskets    ProductBasket[]
-  categories ProductCategory[]
+  id           Int               @id @default(autoincrement())
+  createdAt    DateTime          @default(now())
+  name         String
+  price        Int
+  unit         String
+  pricePerUnit Float
+  baskets      ProductBasket[]
+  categories   ProductCategory[]
 
   storeId Int
   store   Store @relation(fields: [storeId], references: [id])

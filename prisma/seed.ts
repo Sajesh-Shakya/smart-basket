@@ -46,6 +46,8 @@ async function main() {
       .map(({ name, categories }) => ({
         name,
         price: faker.number.int({ min: minPrice, max: maxPrice }),
+        unit: "100g",
+        pricePerUnit: faker.number.int({ min: minPrice / 5, max: maxPrice / 5 }),
         categories: categories,
       }))
 
@@ -58,6 +60,8 @@ async function main() {
           create: storeProducts.map(product => ({
             name: `${faker.company.buzzAdjective()} ${product.name}`,
             price: product.price,
+            unit: product.unit,
+            pricePerUnit: product.pricePerUnit,
             categories: {
               create: product.categories.map(categoryName => ({
                 category: {
