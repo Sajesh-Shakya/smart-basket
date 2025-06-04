@@ -52,7 +52,7 @@ export default function ListView() {
   const areAllStoreProductsChecked = (storeId: number, products: Product[]) => {
     if (!checkedItems[storeId]) return false
 
-    return products.every(product => checkedItems[storeId][product.id] === true)
+    return products.every(product => checkedItems[storeId][product.id])
   }
 
   // Handle inidividual product checkbox change
