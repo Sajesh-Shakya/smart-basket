@@ -1,5 +1,6 @@
 "use client"
 
+import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 
 import Direction from "./direction"
@@ -47,6 +48,13 @@ export default function ListView() {
     fetchProducts()
   }, [])
 
+  // Calculate if all products in a store are checked
+  const areAllStoreProductsChecked = (storeId: string, products: Product[]) => {
+    if (!checkedItems[storeId]) return false
+
+    return products.every(product => checkedItems[storeId][`product-${product.id}`] === true)
+  }
+
   // Handle inidividual product checkbox change
   const handleCheckboxChange = (storeId: string, productId: string, checked: boolean) => {
     setCheckedItems(prev => {
@@ -58,6 +66,23 @@ export default function ListView() {
       updatedStoreItems[storeId][productId] = checked
       return updatedStoreItems
     })
+
+    // If all products in the store are checked, expand the next that has not been expanded
+    // Check if all products in the store are checked
+    const storeItem = storeItems.find(item => `store-${item.store.id}` === storeId)
+    if (storeItem && areAllStoreProductsChecked(storeId, storeItem.products)) {
+      // Find the next store that is has not had all its products checked
+      const nextStore = storeItems.find(
+        item =>
+          `store-${item.store.id}` !== storeId && !areAllStoreProductsChecked(`store-${item.store.id}`, item.products),
+      )
+      if (nextStore) {
+        setExpandedStore(`store-${nextStore.store.id}`)
+      } else {
+        // If all stores have been checked, collapse the accordion
+        setExpandedStore(null)
+      }
+    }
   }
 
   const calculateTotal = () => {
