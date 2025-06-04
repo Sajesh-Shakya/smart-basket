@@ -1,6 +1,7 @@
 "use client"
 
 import { validateItemExists } from "@/actions/checkItem"
+import { useAvailableItems } from "@/hooks/useAvailableItems"
 
 import { Box, Button, Card, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
 import { Icon } from "@chakra-ui/react"
@@ -21,6 +22,8 @@ export default function ListCreator() {
   const [newItem, setNewItem] = useState("")
   const [error, setError] = useState<string | null>(null)
   const [isValidating, setIsValidating] = useState(false)
+  const availableItems = useAvailableItems()
+  console.log("Available items:", availableItems)
   const router = useRouter()
 
   useEffect(createUID, [])
