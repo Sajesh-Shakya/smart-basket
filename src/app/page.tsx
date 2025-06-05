@@ -6,6 +6,7 @@ import {
   Box,
   Button,
   Card,
+  Flex,
   HStack,
   Heading,
   Icon,
@@ -22,8 +23,7 @@ import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
-import { FiList } from "react-icons/fi"
-import { ImCross } from "react-icons/im"
+import { FaEdit, FaList, FaSave, FaTrash } from "react-icons/fa"
 
 const createUID = () => {
   if (!localStorage.uid) {
@@ -172,7 +172,7 @@ export default function ListCreator() {
         <Link href="saved-lists">
           <Button colorPalette={"blue"} variant={"outline"}>
             <Icon>
-              <FiList />
+              <FaList />
             </Icon>
             Saved Lists
           </Button>
@@ -203,7 +203,7 @@ export default function ListCreator() {
                     }}
                   >
                     <Icon>
-                      <ImCross />
+                      <FaTrash />
                     </Icon>
                   </Box>
                 </List.Item>
@@ -213,9 +213,18 @@ export default function ListCreator() {
         </Card.Body>
       </Card.Root>
 
-      <HStack>
-        <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
-          Submit Shopping List
+      <Flex wrap={"wrap"} width={"100%"}>
+        <Button
+          onClick={handleFinalSubmit}
+          disabled={items.length === 0}
+          size={"2xl"}
+          flex="1 1 0"
+          minWidth="min-content"
+        >
+          <Icon>
+            <FaEdit />
+          </Icon>
+          Customise List
         </Button>
         <Button
           onClick={() => {
@@ -226,11 +235,16 @@ export default function ListCreator() {
           }}
           disabled={items.length === 0}
           size={"2xl"}
+          flex="1 1 0"
+          minWidth="min-content"
           variant="outline"
         >
-          Save Shopping List
+          <Icon>
+            <FaSave />
+          </Icon>
+          Save List
         </Button>
-      </HStack>
+      </Flex>
     </VStack>
   )
 }
