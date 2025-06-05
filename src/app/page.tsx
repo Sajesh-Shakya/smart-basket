@@ -18,6 +18,7 @@ import {
 } from "@chakra-ui/react"
 import { Combobox } from "@chakra-ui/react"
 import { useVirtualizer } from "@tanstack/react-virtual"
+import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
@@ -168,26 +169,14 @@ export default function ListCreator() {
     <VStack width={"100%"}>
       <HStack width="100%" justifyContent="space-between" mb={4}>
         <Heading size="2xl">Create Shopping List</Heading>
-        <a
-          href="/saved-lists"
-          style={{
-            display: "inline-flex",
-            alignItems: "center",
-            padding: "8px 16px",
-            border: "1px solid #3182ce",
-            borderRadius: "6px",
-            color: "#3182ce",
-            textDecoration: "none",
-            transition: "all 0.2s",
-          }}
-          onMouseOver={e => (e.currentTarget.style.opacity = "0.8")}
-          onMouseOut={e => (e.currentTarget.style.opacity = "1")}
-        >
-          <span style={{ marginRight: "8px" }}>
-            <FiList />
-          </span>
-          Saved Lists
-        </a>
+        <Link href="saved-lists">
+          <Button colorPalette={"blue"} variant={"outline"}>
+            <Icon>
+              <FiList />
+            </Icon>
+            Saved Lists
+          </Button>
+        </Link>
       </HStack>
 
       <Card.Root p={"4"} width={"100%"}>
