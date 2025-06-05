@@ -1,7 +1,7 @@
 import { ProductWithStoreName } from "./page"
 import ProductCard from "./productCard"
 
-import { Button, Card, Stack } from "@chakra-ui/react"
+import { Button, Card, Flex, Stack } from "@chakra-ui/react"
 import React, { Fragment, useState } from "react"
 
 export default function ProductOption({
@@ -20,7 +20,14 @@ export default function ProductOption({
   return (
     <Card.Root p={"2"} width={"100%"} size={"sm"}>
       <Card.Header>
-        <Card.Title>{category}</Card.Title>
+        <Flex justifyContent={"space-between"} alignItems={"center"}>
+          <Card.Title>{category}</Card.Title>
+          {!expanded && products.length > 1 && (
+            <Button variant={"outline"} onClick={() => setExpanded(true)} ml={"2"} size={"md"}>
+              🔎 Alternatives
+            </Button>
+          )}
+        </Flex>
       </Card.Header>
       <Card.Body>
         <Stack
@@ -42,11 +49,6 @@ export default function ProductOption({
             : products.slice(0, 1).map((product, index) => (
                 <Fragment key={index}>
                   <ProductCard product={product} selected={true} onClick={() => {}} />
-                  {products.length > 1 && (
-                    <Button variant={"outline"} onClick={() => setExpanded(true)} ml={"2"} size={"lg"}>
-                      🔎 See alternatives
-                    </Button>
-                  )}
                 </Fragment>
               ))}
         </Stack>

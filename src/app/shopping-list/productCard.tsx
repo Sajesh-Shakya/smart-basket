@@ -37,7 +37,7 @@ export default function ProductCard({
               £{(product.price / 100).toFixed(2)}
             </Text>
             <Text fontSize="sm" color="gray.500">
-              £{(product.pricePerUnit / 100).toFixed(2)} per {product.unit}
+              £{(product.pricePerUnit / 100).toFixed(2)}/{product.unit}
             </Text>
           </Flex>
         </Box>

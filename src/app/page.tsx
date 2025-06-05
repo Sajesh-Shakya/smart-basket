@@ -111,7 +111,7 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
                     <HStack width="100%" justifyContent="space-between">
                       <Combobox.ItemText>{item.name}</Combobox.ItemText>
                       <Box color="gray.500" fontSize="sm">
-                        £{(item.pricePerUnit / 100).toFixed(2)} per {item.unit}
+                        £{(item.pricePerUnit / 100).toFixed(2)}/{item.unit}
                       </Box>
                     </HStack>
                     <Combobox.ItemIndicator />
