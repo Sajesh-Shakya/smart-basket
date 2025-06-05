@@ -2,12 +2,24 @@
 
 import { useAvailableItems } from "@/hooks/useAvailableItems"
 
-import { Box, Button, Card, Heading, List, Portal, Text, VStack, useFilter, useListCollection } from "@chakra-ui/react"
+import {
+  Box,
+  Button,
+  Card,
+  HStack,
+  Heading,
+  List,
+  Portal,
+  Text,
+  VStack,
+  useFilter,
+  useListCollection,
+} from "@chakra-ui/react"
 import { Combobox, Icon } from "@chakra-ui/react"
-import HomeIcon from "@mui/icons-material/Home"
-import Link from "next/link"
+import { useVirtualizer } from "@tanstack/react-virtual"
 import { useRouter } from "next/navigation"
-import React, { useEffect, useState } from "react"
+import React, { useEffect, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ImCross } from "react-icons/im"
 
 const createUID = () => {
@@ -17,20 +29,45 @@ const createUID = () => {
 }
 
 const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
-  const availableItems = useAvailableItems()
+  const availableItems = useAvailableItems().sort((a, b) => a.name.length - b.name.length)
   const [item, setItem] = useState<string[]>([])
+
+  const contentRef = useRef<HTMLDivElement>(null)
+
   const { contains } = useFilter({ sensitivity: "base" })
 
   const { collection, filter } = useListCollection({
     initialItems: availableItems,
+    itemToString: item => item.name,
+    itemToValue: item => item.name,
     filter: contains,
   })
+
+  // Use tanstack virtualizer to handle large lists efficiently
+  // See https://chakra-ui.com/docs/components/combobox#virtualization
+  const virtualizer = useVirtualizer({
+    count: collection.size,
+    getScrollElement: () => contentRef.current,
+    estimateSize: () => 40,
+    overscan: 10,
+    measureElement: el => el.getBoundingClientRect().height, // Measure actual height
+  })
+
+  const handleScrollToIndexFn = (details: { index: number }) => {
+    flushSync(() => {
+      virtualizer.scrollToIndex(details.index, {
+        align: "center",
+        behavior: "auto",
+      })
+    })
+  }
 
   return (
     <Combobox.Root
       size="lg"
       collection={collection}
       onInputValueChange={e => filter(e.inputValue)}
+      scrollToIndexFn={handleScrollToIndexFn}
       value={item}
       onValueChange={e => {
         if (e.value[0]) {
@@ -50,16 +87,38 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
       </Combobox.Control>
       <Portal>
         <Combobox.Positioner>
-          <Combobox.Content>
-            <Combobox.Empty>No items found</Combobox.Empty>
-            {collection.items
-              .sort((a, b) => a.length - b.length)
-              .map((item, key) => (
-                <Combobox.Item item={item} key={key}>
-                  {item}
-                  <Combobox.ItemIndicator />
-                </Combobox.Item>
-              ))}
+          <Combobox.Content ref={contentRef}>
+            <div
+              style={{
+                height: `${virtualizer.getTotalSize()}px`,
+                width: "100%",
+                position: "relative",
+              }}
+            >
+              {virtualizer.getVirtualItems().map(virtualItem => {
+                const item = collection.items[virtualItem.index]
+                return (
+                  <Combobox.Item
+                    item={item}
+                    key={virtualItem.key}
+                    ref={el => virtualizer.measureElement(el)}
+                    style={{
+                      position: "absolute",
+                      top: `${virtualItem.start}px`,
+                      width: "100%",
+                    }}
+                  >
+                    <HStack width="100%" justifyContent="space-between">
+                      <Combobox.ItemText>{item.name}</Combobox.ItemText>
+                      <Box color="gray.500" fontSize="sm">
+                        £{(item.pricePerUnit / 100).toFixed(2)} per {item.unit}
+                      </Box>
+                    </HStack>
+                    <Combobox.ItemIndicator />
+                  </Combobox.Item>
+                )
+              })}
+            </div>
           </Combobox.Content>
         </Combobox.Positioner>
       </Portal>
@@ -127,10 +186,6 @@ export default function ListCreator() {
       <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
         Submit Shopping List
       </Button>
-
-      <Link href="/">
-        <HomeIcon fontSize="large" />
-      </Link>
     </VStack>
   )
 }
