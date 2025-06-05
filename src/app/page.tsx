@@ -30,7 +30,6 @@ const createUID = () => {
 
 const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
   const availableItems = useAvailableItems().sort((a, b) => a.name.length - b.name.length)
-  const [item, setItem] = useState<string[]>([])
 
   const contentRef = useRef<HTMLDivElement>(null)
 
@@ -68,11 +67,9 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
       collection={collection}
       onInputValueChange={e => filter(e.inputValue)}
       scrollToIndexFn={handleScrollToIndexFn}
-      value={item}
       onValueChange={e => {
         if (e.value[0]) {
           onEnter(e.value[0])
-          setItem([])
         }
       }}
       inputBehavior="autocomplete"
@@ -80,7 +77,19 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
       variant="flushed"
     >
       <Combobox.Control>
-        <Combobox.Input placeholder="Type to search" />
+        <Combobox.Input
+          placeholder="Type to search"
+          onKeyDown={e => {
+            if (e.key === "Enter") {
+              const value = e.currentTarget.value
+              if (value && availableItems.some(item => item.name.toLowerCase() === value.toLowerCase())) {
+                onEnter(value)
+              } else {
+                e.preventDefault()
+              }
+            }
+          }}
+        />
         <Combobox.IndicatorGroup>
           <Combobox.Trigger />
         </Combobox.IndicatorGroup>
@@ -101,6 +110,7 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
                   <Combobox.Item
                     item={item}
                     key={virtualItem.key}
+                    data-index={virtualItem.index}
                     ref={el => virtualizer.measureElement(el)}
                     style={{
                       position: "absolute",
