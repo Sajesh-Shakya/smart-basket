@@ -28,8 +28,12 @@ const createUID = () => {
   }
 }
 
-const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
-  const availableItems = useAvailableItems().sort((a, b) => a.name.length - b.name.length)
+const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void; items: string[] }) => {
+  const availableItemsInitial = useAvailableItems()
+  const availableItemsInitialSet = new Set(availableItemsInitial.map(item => item.name))
+  const availableItems = availableItemsInitial
+    .filter(item => !items.includes(item.name))
+    .sort((a, b) => a.name.length - b.name.length)
 
   const contentRef = useRef<HTMLDivElement>(null)
 
@@ -81,10 +85,13 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
           placeholder="Type to search"
           onKeyDown={e => {
             if (e.key === "Enter") {
-              const value = e.currentTarget.value
-              if (value && availableItems.some(item => item.name.toLowerCase() === value.toLowerCase())) {
-                onEnter(value)
+              const value = e.currentTarget.value.trim()
+              if (availableItemsInitialSet.has(value)) {
+                if (!items.includes(value)) {
+                  onEnter(value)
+                }
               } else {
+                // Prevent closing the combobox if the item is not in the list
                 e.preventDefault()
               }
             }
@@ -160,7 +167,7 @@ export default function ListCreator() {
       <Heading size="2xl">Create Shopping List</Heading>
 
       <Card.Root p={"4"} width={"100%"}>
-        <InputBox onEnter={handleSubmit} />
+        <InputBox onEnter={handleSubmit} items={items} />
       </Card.Root>
 
       <Card.Root width={"100%"} p={"4"}>
