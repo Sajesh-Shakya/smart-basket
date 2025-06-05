@@ -18,12 +18,12 @@ export default async function getShoppingLists(userId: number) {
                 shoppingListId: true,
               },
               orderBy: {
-                name: 'asc',
+                name: "asc",
               },
             },
           },
           orderBy: {
-            createdAt: 'desc',
+            createdAt: "desc",
           },
         },
       },
@@ -31,7 +31,7 @@ export default async function getShoppingLists(userId: number) {
 
     return userLists?.shoppingLists || []
   } catch (error) {
-    console.error('Error fetching shopping lists:', error)
-    throw new Error('Failed to fetch shopping lists')
+    console.error("Error fetching shopping lists:", error)
+    throw new Error("Failed to fetch shopping lists")
   }
 }

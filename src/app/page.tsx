@@ -1,29 +1,27 @@
 "use client"
 
 import { useAvailableItems } from "@/hooks/useAvailableItems"
-import { 
+
+import {
   Box,
   Button,
   Card,
   HStack,
   Heading,
+  Icon,
   List,
   Portal,
   Text,
   VStack,
   useFilter,
   useListCollection,
-  Icon,
-  IconButton,
-  Tooltip
 } from "@chakra-ui/react"
 import { Combobox } from "@chakra-ui/react"
-import { FiList } from 'react-icons/fi'
-
 import { useVirtualizer } from "@tanstack/react-virtual"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
+import { FiList } from "react-icons/fi"
 import { ImCross } from "react-icons/im"
 
 const createUID = () => {
@@ -170,22 +168,22 @@ export default function ListCreator() {
     <VStack width={"100%"}>
       <HStack width="100%" justifyContent="space-between" mb={4}>
         <Heading size="2xl">Create Shopping List</Heading>
-        <a 
+        <a
           href="/saved-lists"
           style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            padding: '8px 16px',
-            border: '1px solid #3182ce',
-            borderRadius: '6px',
-            color: '#3182ce',
-            textDecoration: 'none',
-            transition: 'all 0.2s',
+            display: "inline-flex",
+            alignItems: "center",
+            padding: "8px 16px",
+            border: "1px solid #3182ce",
+            borderRadius: "6px",
+            color: "#3182ce",
+            textDecoration: "none",
+            transition: "all 0.2s",
           }}
-          onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
-          onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
+          onMouseOver={e => (e.currentTarget.style.opacity = "0.8")}
+          onMouseOut={e => (e.currentTarget.style.opacity = "1")}
         >
-          <span style={{ marginRight: '8px' }}>
+          <span style={{ marginRight: "8px" }}>
             <FiList />
           </span>
           Saved Lists

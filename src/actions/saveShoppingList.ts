@@ -9,15 +9,10 @@ interface SaveShoppingListParams {
   userId: number
 }
 
-export default async function saveShoppingList({
-  name,
-  description,
-  products,
-  userId,
-}: SaveShoppingListParams) {
+export default async function saveShoppingList({ name, description, products, userId }: SaveShoppingListParams) {
   const prisma = new PrismaClient()
 
-  return prisma.$transaction(async (tx) => {
+  return prisma.$transaction(async tx => {
     // Find or create MyShoppingLists for the user
     let myShoppingLists = await tx.myShoppingLists.findUnique({
       where: { id: userId },
@@ -30,7 +25,7 @@ export default async function saveShoppingList({
         },
       })
     }
-    
+
     // Create the shopping list
     const shoppingList = await tx.shoppingList.create({
       data: {
@@ -46,8 +41,8 @@ export default async function saveShoppingList({
     // Create categories for each product with unique names
     for (const productName of products) {
       // Create a unique name by appending a timestamp
-      const uniqueName = `${productName}_${Date.now()}`;
-      
+      const uniqueName = `${productName}_${Date.now()}`
+
       await tx.category.create({
         data: {
           name: uniqueName,
@@ -55,9 +50,8 @@ export default async function saveShoppingList({
             connect: { id: shoppingList.id },
           },
         },
-      });
+      })
     }
-
 
     return shoppingList
   })
