@@ -28,9 +28,12 @@ const createUID = () => {
   }
 }
 
-const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
-  const availableItems = useAvailableItems().sort((a, b) => a.name.length - b.name.length)
-  const [item, setItem] = useState<string[]>([])
+const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void; items: string[] }) => {
+  const availableItemsInitial = useAvailableItems()
+  const availableItemsInitialSet = new Set(availableItemsInitial.map(item => item.name))
+  const availableItems = availableItemsInitial
+    .filter(item => !items.includes(item.name))
+    .sort((a, b) => a.name.length - b.name.length)
 
   const contentRef = useRef<HTMLDivElement>(null)
 
@@ -68,11 +71,9 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
       collection={collection}
       onInputValueChange={e => filter(e.inputValue)}
       scrollToIndexFn={handleScrollToIndexFn}
-      value={item}
       onValueChange={e => {
         if (e.value[0]) {
           onEnter(e.value[0])
-          setItem([])
         }
       }}
       inputBehavior="autocomplete"
@@ -80,7 +81,22 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
       variant="flushed"
     >
       <Combobox.Control>
-        <Combobox.Input placeholder="Type to search" />
+        <Combobox.Input
+          placeholder="Type to search"
+          onKeyDown={e => {
+            if (e.key === "Enter") {
+              const value = e.currentTarget.value.trim()
+              if (availableItemsInitialSet.has(value)) {
+                if (!items.includes(value)) {
+                  onEnter(value)
+                }
+              } else {
+                // Prevent closing the combobox if the item is not in the list
+                e.preventDefault()
+              }
+            }
+          }}
+        />
         <Combobox.IndicatorGroup>
           <Combobox.Trigger />
         </Combobox.IndicatorGroup>
@@ -101,6 +117,7 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
                   <Combobox.Item
                     item={item}
                     key={virtualItem.key}
+                    data-index={virtualItem.index}
                     ref={el => virtualizer.measureElement(el)}
                     style={{
                       position: "absolute",
@@ -111,7 +128,7 @@ const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
                     <HStack width="100%" justifyContent="space-between">
                       <Combobox.ItemText>{item.name}</Combobox.ItemText>
                       <Box color="gray.500" fontSize="sm">
-                        £{(item.pricePerUnit / 100).toFixed(2)} per {item.unit}
+                        £{(item.pricePerUnit / 100).toFixed(2)}/{item.unit}
                       </Box>
                     </HStack>
                     <Combobox.ItemIndicator />
@@ -150,7 +167,7 @@ export default function ListCreator() {
       <Heading size="2xl">Create Shopping List</Heading>
 
       <Card.Root p={"4"} width={"100%"}>
-        <InputBox onEnter={handleSubmit} />
+        <InputBox onEnter={handleSubmit} items={items} />
       </Card.Root>
 
       <Card.Root width={"100%"} p={"4"}>

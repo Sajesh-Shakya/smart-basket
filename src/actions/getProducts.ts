@@ -22,7 +22,7 @@ export default async function getProducts(categories: string[]) {
             },
           },
           orderBy: {
-            price: "asc",
+            pricePerUnit: "asc",
           },
           include: {
             store: {
