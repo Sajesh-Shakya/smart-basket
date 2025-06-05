@@ -8,6 +8,7 @@ import {
   Card,
   HStack,
   Heading,
+  Icon,
   List,
   Portal,
   Text,
@@ -15,11 +16,12 @@ import {
   useFilter,
   useListCollection,
 } from "@chakra-ui/react"
-import { Combobox, Icon } from "@chakra-ui/react"
+import { Combobox } from "@chakra-ui/react"
 import { useVirtualizer } from "@tanstack/react-virtual"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
+import { FiList } from "react-icons/fi"
 import { ImCross } from "react-icons/im"
 
 const createUID = () => {
@@ -164,7 +166,29 @@ export default function ListCreator() {
 
   return (
     <VStack width={"100%"}>
-      <Heading size="2xl">Create Shopping List</Heading>
+      <HStack width="100%" justifyContent="space-between" mb={4}>
+        <Heading size="2xl">Create Shopping List</Heading>
+        <a
+          href="/saved-lists"
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            padding: "8px 16px",
+            border: "1px solid #3182ce",
+            borderRadius: "6px",
+            color: "#3182ce",
+            textDecoration: "none",
+            transition: "all 0.2s",
+          }}
+          onMouseOver={e => (e.currentTarget.style.opacity = "0.8")}
+          onMouseOut={e => (e.currentTarget.style.opacity = "1")}
+        >
+          <span style={{ marginRight: "8px" }}>
+            <FiList />
+          </span>
+          Saved Lists
+        </a>
+      </HStack>
 
       <Card.Root p={"4"} width={"100%"}>
         <InputBox onEnter={handleSubmit} items={items} />
@@ -200,9 +224,24 @@ export default function ListCreator() {
         </Card.Body>
       </Card.Root>
 
-      <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
-        Submit Shopping List
-      </Button>
+      <HStack>
+        <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
+          Submit Shopping List
+        </Button>
+        <Button
+          onClick={() => {
+            if (items.length > 0) {
+              const productsParam = items.map(item => `${encodeURIComponent(item)}`).join(",")
+              router.push(`/create-list?products=${productsParam}`)
+            }
+          }}
+          disabled={items.length === 0}
+          size={"2xl"}
+          variant="outline"
+        >
+          Save Shopping List
+        </Button>
+      </HStack>
     </VStack>
   )
 }
