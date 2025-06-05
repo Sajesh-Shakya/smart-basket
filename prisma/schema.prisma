@@ -23,31 +23,50 @@ model Store {
   products  Product[]
 }
 
-model MyBaskets {
-  id Int @id @default(autoincrement())
-  baskets Basket[]
+model MyShoppingLists {
+  id            Int            @id @default(autoincrement())
+  shoppingLists ShoppingList[]
+}
+
+model ShoppingList {
+  id          Int        @id @default(autoincrement())
+  createdAt   DateTime   @default(now())
+  name        String?
+  description String?
+  categories  Category[]
+
+  myShoppingListsId Int?
+  myShoppingLists   MyShoppingLists? @relation(fields: [myShoppingListsId], references: [id])
 }
 
 model Basket {
-  id        Int             @id @default(autoincrement())
-  createdAt DateTime        @default(now())
-  name      String?
+  id          Int             @id @default(autoincrement())
+  createdAt   DateTime        @default(now())
+  name        String?
   description String?
-  products  ProductBasket[]
-
-  myBasketsId Int?
-  myBaskets    MyBaskets? @relation(fields: [myBasketsId], references: [id])
+  products    ProductBasket[]
 }
 
 model Product {
-  id        Int             @id @default(autoincrement())
-  createdAt DateTime        @default(now())
-  name      String
-  price     Int
-  baskets   ProductBasket[]
+  id           Int               @id @default(autoincrement())
+  createdAt    DateTime          @default(now())
+  name         String
+  price        Int
+  unit         String
+  pricePerUnit Float
+  baskets      ProductBasket[]
+  categories   ProductCategory[]
 
   storeId Int
   store   Store @relation(fields: [storeId], references: [id])
+}
+
+model Category {
+  id             Int               @id @default(autoincrement())
+  name           String            @unique
+  products       ProductCategory[]
+  ShoppingList   ShoppingList?     @relation(fields: [shoppingListId], references: [id])
+  shoppingListId Int?
 }
 
 model ProductBasket {
@@ -58,4 +77,14 @@ model ProductBasket {
   product   Product @relation(fields: [productId], references: [id])
   basketId  Int
   basket    Basket  @relation(fields: [basketId], references: [id])
+}
+
+model ProductCategory {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+
+  productId  Int
+  product    Product  @relation(fields: [productId], references: [id])
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
 }

@@ -1,14 +1,29 @@
 "use client"
 
-import { validateItemExists } from "@/actions/checkItem"
+import { useAvailableItems } from "@/hooks/useAvailableItems"
 
-import { Box, Button, Card, Flex, Group, Heading, Input, List, Text, VStack } from "@chakra-ui/react"
-import { Icon } from "@chakra-ui/react"
+import {
+  Box,
+  Button,
+  Card,
+  HStack,
+  Heading,
+  List,
+  Portal,
+  Text,
+  VStack,
+  useFilter,
+  useListCollection,
+  Flex,
+} from "@chakra-ui/react"
+import { Combobox, Icon } from "@chakra-ui/react"
+import { useVirtualizer } from "@tanstack/react-virtual"
 import HomeIcon from "@mui/icons-material/Home"
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
-import React, { useEffect, useState } from "react"
+import React, { useEffect, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ImCross } from "react-icons/im"
 
 const createUID = () => {
@@ -22,49 +37,113 @@ const createUID = () => {
   }
 }
 
+const InputBox = ({ onEnter }: { onEnter: (value: string) => void }) => {
+  const availableItems = useAvailableItems().sort((a, b) => a.name.length - b.name.length)
+  const [item, setItem] = useState<string[]>([])
+
+  const contentRef = useRef<HTMLDivElement>(null)
+
+  const { contains } = useFilter({ sensitivity: "base" })
+
+  const { collection, filter } = useListCollection({
+    initialItems: availableItems,
+    itemToString: item => item.name,
+    itemToValue: item => item.name,
+    filter: contains,
+  })
+
+  // Use tanstack virtualizer to handle large lists efficiently
+  // See https://chakra-ui.com/docs/components/combobox#virtualization
+  const virtualizer = useVirtualizer({
+    count: collection.size,
+    getScrollElement: () => contentRef.current,
+    estimateSize: () => 40,
+    overscan: 10,
+    measureElement: el => el.getBoundingClientRect().height, // Measure actual height
+  })
+
+  const handleScrollToIndexFn = (details: { index: number }) => {
+    flushSync(() => {
+      virtualizer.scrollToIndex(details.index, {
+        align: "center",
+        behavior: "auto",
+      })
+    })
+  }
+
+  return (
+    <Combobox.Root
+      size="lg"
+      collection={collection}
+      onInputValueChange={e => filter(e.inputValue)}
+      scrollToIndexFn={handleScrollToIndexFn}
+      value={item}
+      onValueChange={e => {
+        if (e.value[0]) {
+          onEnter(e.value[0])
+          setItem([])
+        }
+      }}
+      inputBehavior="autocomplete"
+      selectionBehavior="clear"
+      variant="flushed"
+    >
+      <Combobox.Control>
+        <Combobox.Input placeholder="Type to search" />
+        <Combobox.IndicatorGroup>
+          <Combobox.Trigger />
+        </Combobox.IndicatorGroup>
+      </Combobox.Control>
+      <Portal>
+        <Combobox.Positioner>
+          <Combobox.Content ref={contentRef}>
+            <div
+              style={{
+                height: `${virtualizer.getTotalSize()}px`,
+                width: "100%",
+                position: "relative",
+              }}
+            >
+              {virtualizer.getVirtualItems().map(virtualItem => {
+                const item = collection.items[virtualItem.index]
+                return (
+                  <Combobox.Item
+                    item={item}
+                    key={virtualItem.key}
+                    ref={el => virtualizer.measureElement(el)}
+                    style={{
+                      position: "absolute",
+                      top: `${virtualItem.start}px`,
+                      width: "100%",
+                    }}
+                  >
+                    <HStack width="100%" justifyContent="space-between">
+                      <Combobox.ItemText>{item.name}</Combobox.ItemText>
+                      <Box color="gray.500" fontSize="sm">
+                        £{(item.pricePerUnit / 100).toFixed(2)} per {item.unit}
+                      </Box>
+                    </HStack>
+                    <Combobox.ItemIndicator />
+                  </Combobox.Item>
+                )
+              })}
+            </div>
+          </Combobox.Content>
+        </Combobox.Positioner>
+      </Portal>
+    </Combobox.Root>
+  )
+}
+
 export default function ListCreator() {
   const [items, setItems] = useState<string[]>([])
-  const [newItem, setNewItem] = useState("")
-  const [error, setError] = useState<string | null>(null)
-  const [isValidating, setIsValidating] = useState(false)
   const router = useRouter()
 
   useEffect(createUID, [])
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
+  const handleSubmit = (newItem: string) => {
     const trimmedItem = newItem.trim()
-
-    if (trimmedItem !== "") {
-      setIsValidating(true)
-      setError(null)
-
-      try {
-        // Check if item exists in the database
-        const result = await validateItemExists(trimmedItem)
-
-        if (!result.exists) {
-          setError(`"${trimmedItem}" is not available in our database.`)
-        } else {
-          // Item exists, add to list
-          setItems([...items, trimmedItem])
-          setNewItem("")
-        }
-      } catch (err) {
-        console.error("Error validating item:", err)
-        setError("Error checking item availability")
-      } finally {
-        setIsValidating(false)
-      }
-    }
-  }
-
-  // Update the Enter key handler to use the same logic
-  const handleKeyDown = async (e: React.KeyboardEvent) => {
-    if (e.key === "Enter") {
-      e.preventDefault()
-      await handleSubmit(e as unknown as React.FormEvent)
-    }
+    setItems([...items, trimmedItem])
   }
 
   const handleFinalSubmit = () => {
@@ -97,17 +176,7 @@ export default function ListCreator() {
       </Flex>
 
       <Card.Root p={"4"} width={"100%"}>
-        <Group>
-          <Input
-            type="text"
-            placeholder="Enter item name"
-            value={newItem}
-            onChange={e => setNewItem(e.target.value)}
-            onKeyDown={handleKeyDown}
-          />
-          <Button onClick={handleSubmit}>{isValidating ? "Checking..." : "+"}</Button>
-        </Group>
-        {error && <Text>{error}</Text>}
+        <InputBox onEnter={handleSubmit} />
       </Card.Root>
 
       <Card.Root width={"100%"} p={"4"}>
@@ -139,7 +208,7 @@ export default function ListCreator() {
       <Button colorScheme="green" onClick={handleFinalSubmit} width="100%" mb={4} disabled={items.length === 0}>
         Submit Shopping List
       </Button>
-      <Button colorScheme="blue" onClick={handleCreateBasket} width="100%">
+      <Button colorScheme="blue" onClick={handleCreateBasket} width="100%" mb={4}>
         Create Basket
       </Button>
 

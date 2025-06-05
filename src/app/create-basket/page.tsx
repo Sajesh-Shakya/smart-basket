@@ -1,121 +1,77 @@
 "use client"
 
-import createBasket from "@/actions/createBasket"
-import getProducts from "@/actions/getProducts"
+import { Category } from "@/../generated/prisma"
+import createShoppingList from "@/actions/createShoppingList"
 import { getUid } from "@/utils/uid"
 
 import { Box, Button, Heading, Input, Text, Textarea } from "@chakra-ui/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import React, { useCallback, useEffect, useState } from "react"
 
-interface Product {
-  id: number
-  name: string
-  price: number
-  store: {
-    name: string
-  } | null
-}
-
 export default function CreateBasket() {
   const router = useRouter()
-  const [basketName, setBasketName] = useState("")
+  const [listName, setListName] = useState("")
   const [description, setDescription] = useState("")
+  const [categories, setCategories] = useState<Category[]>([])
+  const [selectedCategoryIds, setSelectedCategoryIds] = useState<number[]>([])
 
   const searchParams = useSearchParams()
-  const [products, setProducts] = useState<Product[]>([])
-  const [selectedProducts, setSelectedProducts] = useState<Record<string, boolean>>({})
 
-  const fetchProducts = useCallback(async () => {
+  const fetchCategories = useCallback(async () => {
     const namesParam = searchParams.get("products")
     if (!namesParam) return
 
-    const names = namesParam.split(",").filter(Boolean)
+    const names = namesParam
+      .split(",")
+      .map(name => decodeURIComponent(name).trim())
+      .filter(Boolean)
     if (names.length === 0) return
 
     try {
-      // Use the getProducts action to fetch products
-      const productsData = await getProducts(names)
-      // Flatten the array of product arrays into a single array
-      const flattenedProducts = productsData.flat()
-      setProducts(flattenedProducts)
-
-      // Initialize all products as selected by default
-      const initialSelected = flattenedProducts.reduce((acc: Record<string, boolean>, product: Product) => {
-        acc[product.id] = true
-        return acc
-      }, {})
-      setSelectedProducts(initialSelected)
+      const response = await fetch('/api/categories?names=' + names.join(','))
+      const existingCategories: Category[] = await response.json()
+      setCategories(existingCategories)
+      // Set the IDs of all categories as selected
+      setSelectedCategoryIds(existingCategories.map(cat => cat.id))
     } catch (error) {
-      console.error("Error fetching products:", error)
-      // Fallback to basic product list if there's an error
-      setProducts(
-        names.map(name => ({
-          id: Math.random(),
-          name,
-          price: 0,
-          store: null,
-        })),
-      )
+      console.error("Error fetching categories:", error)
     }
-  }, [searchParams, setProducts, setSelectedProducts])
+  }, [searchParams])
 
   useEffect(() => {
-    fetchProducts()
-  }, [fetchProducts])
+    fetchCategories()
+  }, [fetchCategories])
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    if (!basketName.trim()) {
-      return
-    }
+    if (!listName.trim() || selectedCategoryIds.length === 0) return
 
     try {
       const uid = getUid()
-      if (!uid) {
-        return
-      }
+      if (!uid) return
 
-      // Extract IDs of selected products
-      const productIds = products.filter(product => selectedProducts[product.id]).map(product => product.id)
-
-      console.log("Creating basket with:", {
-        uid,
-        basketName,
-        description: description || null,
-        productIds,
-        products,
-      })
-
-      // If createBasket succeeds, it returns the basket object
-      // If it fails, it will throw an error
-      const basket = await createBasket(uid, basketName, description || null, productIds)
-      console.log("Basket created successfully:", basket)
-
-      router.push("/my-baskets")
+      const list = await createShoppingList(uid, listName, description || null, categories.map(cat => cat.name))
+      console.log("Shopping list created successfully:", list)
+      router.push("/my-shopping-lists")
     } catch (err) {
-      console.error("Error creating basket:", {
-        error: err,
-        errorString: String(err),
-        errorObject: JSON.stringify(err, Object.getOwnPropertyNames(err)),
-      })
+      console.error("Error creating shopping list:", err)
     }
   }
 
   return (
     <Box width="100%" p={8}>
       <Heading size="2xl" mb={8}>
-        Create New Basket
+        Create New Shopping List
       </Heading>
 
       <Box width="100%" p={6}>
         <form onSubmit={handleSubmit}>
           <Box mb={4}>
-            <Text mb={2}>Basket Name</Text>
+            <Text mb={2}>List Name</Text>
             <Input
-              value={basketName}
-              onChange={e => setBasketName(e.target.value)}
-              placeholder="Enter basket name"
+              value={listName}
+              onChange={e => setListName(e.target.value)}
+              placeholder="Enter list name"
               mb={4}
             />
           </Box>
@@ -125,7 +81,7 @@ export default function CreateBasket() {
             <Textarea
               value={description}
               onChange={e => setDescription(e.target.value)}
-              placeholder="Enter a description for your basket"
+              placeholder="Enter a description for your list"
               mb={4}
             />
           </Box>
@@ -135,9 +91,9 @@ export default function CreateBasket() {
             colorScheme="blue"
             width="100%"
             mt={4}
-            disabled={!basketName.trim() || Object.values(selectedProducts).filter(Boolean).length === 0}
+            disabled={!listName.trim() || selectedCategoryIds.length === 0}
           >
-            Create Basket
+            Create Shopping List
           </Button>
         </form>
       </Box>
