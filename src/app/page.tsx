@@ -134,7 +134,6 @@ const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void; items:
                         £{(item.pricePerUnit / 100).toFixed(2)}/{item.unit}
                       </Box>
                     </HStack>
-                    <Combobox.ItemIndicator />
                   </Combobox.Item>
                 )
               })}
@@ -154,6 +153,9 @@ export default function ListCreator() {
 
   const handleSubmit = (newItem: string) => {
     const trimmedItem = newItem.trim()
+    if (!trimmedItem || items.includes(trimmedItem)) {
+      return
+    }
     setItems([...items, trimmedItem])
   }
 
