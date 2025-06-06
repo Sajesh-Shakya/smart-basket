@@ -6,7 +6,7 @@ import { Card, CardBody } from "@chakra-ui/card"
 import { FormControl, FormLabel } from "@chakra-ui/form-control"
 import { Button, Heading, Input, Textarea, VStack } from "@chakra-ui/react"
 import { useSearchParams } from "next/navigation"
-import { useState } from "react"
+import React, { useState } from "react"
 
 export default function CreateList() {
   const searchParams = useSearchParams()
@@ -31,7 +31,9 @@ export default function CreateList() {
       // Get user ID from localStorage
       const userId = localStorage.getItem("uid")
       if (!userId) {
-        throw new Error("User not authenticated")
+        alert("You are not authenticated. Please log in.")
+        window.location.href = "/"
+        return
       }
 
       console.log(userId)
@@ -57,36 +59,31 @@ export default function CreateList() {
   return (
     <VStack width="100%">
       <Heading size="2xl">Save Shopping List</Heading>
-      <Card p={6} width="100%" maxWidth="600px">
+      <Card p={6} maxWidth="sm">
         <CardBody>
-          <VStack as="form" gap={4} onSubmit={handleSave} w="100%">
+          <VStack as="form" gap={4} onSubmit={handleSave} w="100%" alignItems={"stretch"}>
             <FormControl isRequired isInvalid={!name.trim()}>
               <FormLabel>List Name</FormLabel>
               <Input
-                placeholder="Enter a name for your shopping list"
+                placeholder="E.g. Weekly Groceries"
                 value={name}
                 onChange={e => setName(e.target.value)}
+                w={"100%"}
               />
             </FormControl>
 
             <FormControl>
               <FormLabel>Description</FormLabel>
               <Textarea
-                placeholder="Add a description for your shopping list (optional)"
+                placeholder="Add a description (optional)"
                 value={description}
                 onChange={e => setDescription(e.target.value)}
                 rows={4}
+                w={"100%"}
               />
             </FormControl>
 
-            <Button
-              type="submit"
-              size="lg"
-              width="100%"
-              colorScheme="blue"
-              disabled={!name.trim()}
-              _hover={{ bg: !name.trim() ? undefined : "blue.600" }}
-            >
+            <Button type="submit" size="lg" colorPalette={"blue"} disabled={!name.trim()}>
               Save List
             </Button>
           </VStack>

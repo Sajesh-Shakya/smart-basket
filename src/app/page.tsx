@@ -6,6 +6,7 @@ import {
   Box,
   Button,
   Card,
+  Flex,
   HStack,
   Heading,
   Icon,
@@ -18,11 +19,11 @@ import {
 } from "@chakra-ui/react"
 import { Combobox } from "@chakra-ui/react"
 import { useVirtualizer } from "@tanstack/react-virtual"
+import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
-import { FiList } from "react-icons/fi"
-import { ImCross } from "react-icons/im"
+import { FaEdit, FaList, FaSave, FaTrash } from "react-icons/fa"
 
 const createUID = () => {
   if (!localStorage.uid) {
@@ -133,7 +134,6 @@ const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void; items:
                         £{(item.pricePerUnit / 100).toFixed(2)}/{item.unit}
                       </Box>
                     </HStack>
-                    <Combobox.ItemIndicator />
                   </Combobox.Item>
                 )
               })}
@@ -153,6 +153,9 @@ export default function ListCreator() {
 
   const handleSubmit = (newItem: string) => {
     const trimmedItem = newItem.trim()
+    if (!trimmedItem || items.includes(trimmedItem)) {
+      return
+    }
     setItems([...items, trimmedItem])
   }
 
@@ -168,26 +171,14 @@ export default function ListCreator() {
     <VStack width={"100%"}>
       <HStack width="100%" justifyContent="space-between" mb={4}>
         <Heading size="2xl">Create Shopping List</Heading>
-        <a
-          href="/saved-lists"
-          style={{
-            display: "inline-flex",
-            alignItems: "center",
-            padding: "8px 16px",
-            border: "1px solid #3182ce",
-            borderRadius: "6px",
-            color: "#3182ce",
-            textDecoration: "none",
-            transition: "all 0.2s",
-          }}
-          onMouseOver={e => (e.currentTarget.style.opacity = "0.8")}
-          onMouseOut={e => (e.currentTarget.style.opacity = "1")}
-        >
-          <span style={{ marginRight: "8px" }}>
-            <FiList />
-          </span>
-          Saved Lists
-        </a>
+        <Link href="saved-lists">
+          <Button colorPalette={"blue"} variant={"outline"}>
+            <Icon>
+              <FaList />
+            </Icon>
+            Saved Lists
+          </Button>
+        </Link>
       </HStack>
 
       <Card.Root p={"4"} width={"100%"}>
@@ -214,7 +205,7 @@ export default function ListCreator() {
                     }}
                   >
                     <Icon>
-                      <ImCross />
+                      <FaTrash />
                     </Icon>
                   </Box>
                 </List.Item>
@@ -224,9 +215,18 @@ export default function ListCreator() {
         </Card.Body>
       </Card.Root>
 
-      <HStack>
-        <Button onClick={handleFinalSubmit} disabled={items.length === 0} size={"2xl"}>
-          Submit Shopping List
+      <Flex wrap={"wrap"} width={"100%"}>
+        <Button
+          onClick={handleFinalSubmit}
+          disabled={items.length === 0}
+          size={"2xl"}
+          flex="1 1 0"
+          minWidth="min-content"
+        >
+          <Icon>
+            <FaEdit />
+          </Icon>
+          Customise List
         </Button>
         <Button
           onClick={() => {
@@ -237,11 +237,16 @@ export default function ListCreator() {
           }}
           disabled={items.length === 0}
           size={"2xl"}
+          flex="1 1 0"
+          minWidth="min-content"
           variant="outline"
         >
-          Save Shopping List
+          <Icon>
+            <FaSave />
+          </Icon>
+          Save List
         </Button>
-      </HStack>
+      </Flex>
     </VStack>
   )
 }
