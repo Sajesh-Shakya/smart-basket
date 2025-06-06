@@ -23,11 +23,6 @@ model Store {
   products  Product[]
 }
 
-model MyShoppingLists {
-  id            Int            @id @default(autoincrement())
-  shoppingLists ShoppingList[]
-}
-
 model ShoppingList {
   id          Int        @id @default(autoincrement())
   createdAt   DateTime   @default(now())
@@ -35,56 +30,31 @@ model ShoppingList {
   description String?
   categories  Category[]
 
-  myShoppingListsId Int?
-  myShoppingLists   MyShoppingLists? @relation(fields: [myShoppingListsId], references: [id])
+  userId Int
 }
 
-
 model Basket {
-  id        Int             @id @default(autoincrement())
-  createdAt DateTime        @default(now())
-  products  ProductBasket[]
+  id        Int       @id @default(autoincrement())
+  createdAt DateTime  @default(now())
+  products  Product[]
 }
 
 model Product {
-  id           Int               @id @default(autoincrement())
-  createdAt    DateTime          @default(now())
+  id           Int        @id @default(autoincrement())
+  createdAt    DateTime   @default(now())
   name         String
   price        Int
   unit         String
   pricePerUnit Float
-  baskets      ProductBasket[]
-  categories   ProductCategory[]
-
-  storeId Int
-  store   Store @relation(fields: [storeId], references: [id])
+  categories   Category[]
+  store        Store      @relation(fields: [storeId], references: [id])
+  storeId      Int
+  baskets      Basket[]
 }
 
 model Category {
-  id       Int               @id @default(autoincrement())
-  name     String            @unique
-  products ProductCategory[]
-
-  ShoppingList   ShoppingList?     @relation(fields: [shoppingListId], references: [id])
-  shoppingListId Int?
-}
-
-model ProductBasket {
-  id        Int      @id @default(autoincrement())
-  createdAt DateTime @default(now())
-
-  productId Int
-  product   Product @relation(fields: [productId], references: [id])
-  basketId  Int
-  basket    Basket  @relation(fields: [basketId], references: [id])
-}
-
-model ProductCategory {
-  id        Int      @id @default(autoincrement())
-  createdAt DateTime @default(now())
-
-  productId  Int
-  product    Product  @relation(fields: [productId], references: [id])
-  categoryId Int
-  category   Category @relation(fields: [categoryId], references: [id])
+  id            Int            @id @default(autoincrement())
+  name          String         @unique
+  products      Product[]
+  shoppingLists ShoppingList[]
 }

@@ -63,13 +63,9 @@ async function main() {
             unit: product.unit,
             pricePerUnit: product.pricePerUnit,
             categories: {
-              create: product.categories.map(categoryName => ({
-                category: {
-                  connectOrCreate: {
-                    where: { name: categoryName },
-                    create: { name: categoryName },
-                  },
-                },
+              connectOrCreate: product.categories.map(categoryName => ({
+                where: { name: categoryName },
+                create: { name: categoryName },
               })),
             },
           })),

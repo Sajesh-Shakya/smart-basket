@@ -13,10 +13,8 @@ export default async function getProducts(categories: string[]) {
           where: {
             categories: {
               some: {
-                category: {
-                  name: {
-                    equals: category,
-                  },
+                name: {
+                  equals: category,
                 },
               },
             },

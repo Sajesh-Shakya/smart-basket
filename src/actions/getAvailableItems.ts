@@ -21,18 +21,12 @@ export async function getAvailableItems(): Promise<{ name: string; pricePerUnit:
       // take the product with the lowest price per unit
       products: {
         orderBy: {
-          product: {
-            pricePerUnit: "asc",
-          },
+          pricePerUnit: "asc",
         },
         take: 1,
         select: {
-          product: {
-            select: {
-              pricePerUnit: true,
-              unit: true,
-            },
-          },
+          pricePerUnit: true,
+          unit: true,
         },
       },
     },
@@ -43,7 +37,7 @@ export async function getAvailableItems(): Promise<{ name: string; pricePerUnit:
 
   return items.map(item => ({
     name: item.name,
-    pricePerUnit: item.products[0]?.product.pricePerUnit,
-    unit: item.products[0]?.product.unit,
+    pricePerUnit: item.products[0].pricePerUnit,
+    unit: item.products[0].unit,
   }))
 }
