@@ -86,10 +86,12 @@ export default function SavedLists() {
   return (
     <VStack p={6} gap={6} align="stretch" maxW="800px" mx="auto">
       <HStack w="100%" mb={4}>
-        <Button as={Link} variant="ghost" aria-label="Home" href="/">
-          <Icon as={FaHome} mr={2} /> Home
-        </Button>
-        <Heading size="lg">My Saved Lists</Heading>
+        <Link href="/">
+          <Button variant="ghost" aria-label="Home">
+            <Icon as={FaHome} mr={2} /> Home
+          </Button>
+          <Heading size="lg">My Saved Lists</Heading>
+        </Link>
       </HStack>
 
       {savedLists.length === 0 ? (
