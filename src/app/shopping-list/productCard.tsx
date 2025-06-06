@@ -28,7 +28,7 @@ export default function ProductCard({
         </Card.Title>
       </Card.Header>
       <Card.Body pt={0}>
-        <Text fontSize="md" color="gray.500" fontWeight="bold">
+        <Text fontSize="md" color="gray.fg" fontWeight="semibold">
           {product.store.name}
         </Text>
         <Box pt={4}>
@@ -36,7 +36,7 @@ export default function ProductCard({
             <Text fontSize="xl" fontWeight="bold" mr={2}>
               £{(product.price / 100).toFixed(2)}
             </Text>
-            <Text fontSize="sm" color="gray.500">
+            <Text fontSize="sm" color="gray.fg" fontWeight="thin">
               £{(product.pricePerUnit / 100).toFixed(2)}/{product.unit}
             </Text>
           </Flex>
