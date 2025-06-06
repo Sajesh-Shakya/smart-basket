@@ -29,6 +29,7 @@ a {
 }
 
 .phone-view {
+  position: relative;
   height: 100vh;
   width: min(100vw, calc(100vh * 9 / 16));
 }
