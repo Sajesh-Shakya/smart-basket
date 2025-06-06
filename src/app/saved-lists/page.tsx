@@ -3,7 +3,7 @@
 import { Category, ShoppingList } from "@/../generated/prisma"
 import getShoppingLists from "@/actions/getShoppingLists"
 
-import { Box, Button, Card, HStack, Heading, Icon, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
+import { Alert, Box, Card, Heading, IconButton, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
@@ -84,32 +84,35 @@ export default function SavedLists() {
   }
 
   return (
-    <VStack p={6} gap={6} align="stretch" maxW="800px" mx="auto">
-      <HStack w="100%" mb={4}>
+    <>
+      <Box position="absolute" bottom={5} left={5}>
         <Link href="/">
-          <Button variant="ghost" aria-label="Home">
-            <Icon as={FaHome} mr={2} /> Home
-          </Button>
-          <Heading size="lg">My Saved Lists</Heading>
+          <IconButton aria-label="Home" size="lg" rounded="full">
+            <FaHome />
+          </IconButton>
         </Link>
-      </HStack>
+      </Box>
+      <VStack p={6} gap={6} align="stretch" maxW="800px" mx="auto">
+        <Heading w="100%" mb={4} size="2xl" textAlign="center">
+          My Saved Lists
+        </Heading>
 
-      {savedLists.length === 0 ? (
-        <VStack gap={2}>
-          <Text fontSize="lg" fontWeight="medium">
-            No saved lists yet
-          </Text>
-          <Text color={"gray.muted"} textAlign={"center"}>
-            Your shopping lists will appear here once you create one.
-          </Text>
-        </VStack>
-      ) : (
-        <VStack gap={4} align="stretch">
-          {savedLists.map(list => (
-            <SavedList key={list.id} list={list} />
-          ))}
-        </VStack>
-      )}
-    </VStack>
+        {savedLists.length === 0 ? (
+          <Alert.Root status="info">
+            <Alert.Indicator />
+            <Alert.Content>
+              <Alert.Title fontWeight="bold">No saved lists yet</Alert.Title>
+              <Alert.Description>Your shopping lists will appear here once you create one.</Alert.Description>
+            </Alert.Content>
+          </Alert.Root>
+        ) : (
+          <VStack gap={4} align="stretch">
+            {savedLists.map(list => (
+              <SavedList key={list.id} list={list} />
+            ))}
+          </VStack>
+        )}
+      </VStack>
+    </>
   )
 }
