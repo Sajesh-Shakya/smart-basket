@@ -10,6 +10,7 @@ import {
   HStack,
   Heading,
   Icon,
+  IconButton,
   List,
   Portal,
   Text,
@@ -23,7 +24,7 @@ import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
-import { FaEdit, FaList, FaSave, FaTrash } from "react-icons/fa"
+import { FaHammer, FaList, FaSave, FaTrash } from "react-icons/fa"
 
 const createUID = () => {
   if (!localStorage.uid) {
@@ -215,20 +216,20 @@ export default function ListCreator() {
         </Card.Body>
       </Card.Root>
 
-      <Flex wrap={"wrap"} width={"100%"}>
+      <Flex wrap={"wrap"} width={"100%"} gap={2} align={"stretch"}>
         <Button
           onClick={handleFinalSubmit}
           disabled={items.length === 0}
           size={"2xl"}
-          flex="1 1 0"
+          flex="5 1 0"
           minWidth="min-content"
         >
           <Icon>
-            <FaEdit />
+            <FaHammer />
           </Icon>
-          Customise List
+          Build Optimal List
         </Button>
-        <Button
+        <IconButton
           onClick={() => {
             if (items.length > 0) {
               const productsParam = items.map(item => `${encodeURIComponent(item)}`).join(",")
@@ -237,15 +238,13 @@ export default function ListCreator() {
           }}
           disabled={items.length === 0}
           size={"2xl"}
-          flex="1 1 0"
+          aspectRatio={"square"}
           minWidth="min-content"
           variant="outline"
+          colorPalette="blue"
         >
-          <Icon>
-            <FaSave />
-          </Icon>
-          Save List
-        </Button>
+          <FaSave />
+        </IconButton>
       </Flex>
     </VStack>
   )
