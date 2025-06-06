@@ -7,18 +7,13 @@ export default async function writeBasket(productIds: number[], uid: number) {
 
   await prisma.$transaction(async tx => {
     // Create the basket first
-    const basket = await tx.basket.create({
+    await tx.basket.create({
       data: {
         id: uid,
+        products: {
+          connect: productIds.map(id => ({ id })),
+        },
       },
-    })
-
-    // Create the productBasket entries using the basket id
-    await tx.productBasket.createMany({
-      data: productIds.map(id => ({
-        productId: id,
-        basketId: basket.id,
-      })),
     })
   })
 }

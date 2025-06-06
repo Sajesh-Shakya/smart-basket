@@ -23,11 +23,7 @@ export async function getCartByStore(uid: number): Promise<ProductsByStore[]> {
     include: {
       products: {
         include: {
-          product: {
-            include: {
-              store: true, // Include store info
-            },
-          },
+          store: true,
         },
       },
     },
@@ -37,8 +33,7 @@ export async function getCartByStore(uid: number): Promise<ProductsByStore[]> {
   const productsByStore: Record<number, ProductsByStore> = {}
 
   // Iterate through products in the basket and group them by store
-  basket?.products.forEach(pb => {
-    const { product } = pb
+  basket?.products.forEach(product => {
     const { store } = product
 
     // If the store is not already in the record, initialize it

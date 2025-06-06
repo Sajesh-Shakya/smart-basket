@@ -8,15 +8,10 @@ export async function getCart(uid: number) {
   const basket = await prisma.basket.findUnique({
     where: { id: uid },
     include: {
-      products: {
-        // products = rows in ProductBasket
-        include: {
-          product: true, // pull the actual Product row
-        },
-      },
+      products: true,
     },
   })
 
   // Flatten ProductBasket[] → Product[]
-  return basket?.products.map(pb => pb.product) ?? []
+  return basket?.products || []
 }
