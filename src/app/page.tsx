@@ -150,7 +150,20 @@ export default function ListCreator() {
   const [items, setItems] = useState<string[]>([])
   const router = useRouter()
 
-  useEffect(createUID, [])
+  useEffect(() => {
+    createUID()
+    // Check for initial items in URL
+    const params = new URLSearchParams(window.location.search)
+    const initialItems = params.get("initialItems")
+    if (initialItems) {
+      const decodedItems = decodeURIComponent(initialItems).split(",")
+      setItems(prevItems => [...new Set([...prevItems, ...decodedItems])])
+      // Clean up URL
+      const newUrl = new URL(window.location.href)
+      newUrl.searchParams.delete("initialItems")
+      window.history.replaceState({}, "", newUrl.toString())
+    }
+  }, [])
 
   const handleSubmit = (newItem: string) => {
     const trimmedItem = newItem.trim()

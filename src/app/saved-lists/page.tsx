@@ -3,7 +3,7 @@
 import { Category, ShoppingList } from "@/../generated/prisma"
 import getShoppingLists from "@/actions/getShoppingLists"
 
-import { Alert, Box, Card, Heading, IconButton, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
+import { Alert, Box, Button, Card, Flex, Heading, IconButton, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
@@ -37,11 +37,30 @@ function SavedList({ list }: { list: ShoppingListWithCategories }) {
             )}
           </Stack>
 
-          <Box mt={3} pt={2} borderTopWidth="1px">
+          <Flex mt={3} pt={2} borderTopWidth="1px" justify="space-between" align="center">
             <Text fontSize="xs" color="gray.500">
               Created: {new Date(list.createdAt).toLocaleDateString()}
             </Text>
-          </Box>
+          </Flex>
+          <Button
+            colorScheme="blue"
+            onClick={() => {
+              // Get all category names from the list
+              const categoryNames = list.categories.map(category => category.name.split("_")[0]).filter(Boolean)
+
+              if (categoryNames.length > 0) {
+                // Encode the category names for URL
+                const encodedItems = encodeURIComponent(categoryNames.join(","))
+                // Redirect to home with items as URL parameter
+                window.location.href = `/?initialItems=${encodedItems}`
+              } else {
+                // If no categories, just go to home
+                window.location.href = "/"
+              }
+            }}
+          >
+            Import to Current List
+          </Button>
         </VStack>
       </Card.Body>
     </Card.Root>
