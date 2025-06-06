@@ -23,11 +23,6 @@ model Store {
   products  Product[]
 }
 
-model MyShoppingLists {
-  id            Int            @id @default(autoincrement())
-  shoppingLists ShoppingList[]
-}
-
 model ShoppingList {
   id          Int        @id @default(autoincrement())
   createdAt   DateTime   @default(now())
@@ -35,10 +30,8 @@ model ShoppingList {
   description String?
   categories  Category[]
 
-  myShoppingListsId Int?
-  myShoppingLists   MyShoppingLists? @relation(fields: [myShoppingListsId], references: [id])
+  userId Int?
 }
-
 
 model Basket {
   id        Int             @id @default(autoincrement())
@@ -65,7 +58,7 @@ model Category {
   name     String            @unique
   products ProductCategory[]
 
-  ShoppingList   ShoppingList?     @relation(fields: [shoppingListId], references: [id])
+  ShoppingList   ShoppingList? @relation(fields: [shoppingListId], references: [id])
   shoppingListId Int?
 }
 
