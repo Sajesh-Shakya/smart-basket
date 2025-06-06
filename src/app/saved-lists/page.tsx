@@ -3,19 +3,7 @@
 import { Category, ShoppingList } from "@/../generated/prisma"
 import getShoppingLists from "@/actions/getShoppingLists"
 
-import {
-  Alert,
-  Box,
-  Button,
-  Card,
-  Flex,
-  Heading,
-  IconButton,
-  Spinner,
-  Stack,
-  Text,
-  VStack,
-} from "@chakra-ui/react"
+import { Alert, Box, Button, Card, Flex, Heading, IconButton, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
