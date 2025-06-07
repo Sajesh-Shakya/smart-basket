@@ -1,7 +1,7 @@
 "use client"
 
-import { useAvailableItems } from "@/hooks/useAvailableItems"
 import { getAllCategories } from "@/actions/categories"
+import { useAvailableItems } from "@/hooks/useAvailableItems"
 
 import {
   Box,
@@ -12,15 +12,15 @@ import {
   Heading,
   Icon,
   IconButton,
+  List,
+  ListItem,
   Portal,
+  SegmentGroup,
   Text,
+  Textarea,
   VStack,
   useFilter,
   useListCollection,
-  SegmentGroup,
-  Textarea,
-  List,
-  ListItem
 } from "@chakra-ui/react"
 import { Combobox } from "@chakra-ui/react"
 import { useVirtualizer } from "@tanstack/react-virtual"
@@ -31,13 +31,13 @@ import { flushSync } from "react-dom"
 import { FaFileImport, FaHammer, FaList, FaSave, FaTrash } from "react-icons/fa"
 
 interface Category {
-  name: string;
+  name: string
 }
 
 interface InputListProps {
-  onItemsAdded: (items: string[]) => void;
-  items: string[];
-  setItems: React.Dispatch<React.SetStateAction<string[]>>;
+  onItemsAdded: (items: string[]) => void
+  items: string[]
+  setItems: React.Dispatch<React.SetStateAction<string[]>>
 }
 
 const createUID = () => {
@@ -47,64 +47,61 @@ const createUID = () => {
 }
 
 const InputList = ({ onItemsAdded, items, setItems }: InputListProps) => {
-  const [text, setText] = useState("");
-  const [isProcessing, setIsProcessing] = useState(false);
-  const [processedItems, setProcessedItems] = useState<string[]>([]);
+  const [text, setText] = useState("")
+  const [isProcessing, setIsProcessing] = useState(false)
+  const [processedItems, setProcessedItems] = useState<string[]>([])
 
   const processText = async (text: string) => {
-    setIsProcessing(true);
-    setProcessedItems([]);
+    setIsProcessing(true)
+    setProcessedItems([])
 
     try {
       // Fetch all categories from the database
-      const categories = await getAllCategories();
+      const categories = await getAllCategories()
 
       if (!categories || categories.length === 0) {
-        throw new Error("No categories found in the database");
+        throw new Error("No categories found in the database")
       }
 
       // Process text - split into items (comma or newline separated)
-      const items = text.split(/[\n,]+/).map(item => item.trim().toLowerCase());
+      const items = text.split(/[\n,]+/).map(item => item.trim().toLowerCase())
 
       // Find matching categories for each item (exact match)
       const matchedCategories = items.flatMap(item => {
-        return categories.filter(category => 
-          category.toLowerCase() === item
-        );
-      });
+        return categories.filter(category => category.toLowerCase() === item)
+      })
 
       // Remove duplicates and sort by category name
-      const uniqueItems = [...new Set(matchedCategories)].sort();
+      const uniqueItems = [...new Set(matchedCategories)].sort()
 
       // For processed items, keep the original order of input items
-      const processedItems = items.map(item => {
-        const matches = categories.filter(category => 
-          category.toLowerCase().includes(item)
-        );
-        return matches.length > 0 ? matches[0] : item;
-      }).filter(Boolean); // Remove any empty matches
+      const processedItems = items
+        .map(item => {
+          const matches = categories.filter(category => category.toLowerCase().includes(item))
+          return matches.length > 0 ? matches[0] : item
+        })
+        .filter(Boolean) // Remove any empty matches
 
       // Add matched categories to the items list
-      setItems(prevItems => [...new Set([...prevItems, ...uniqueItems])]);
-      setProcessedItems(uniqueItems as string[]);
-
+      setItems(prevItems => [...new Set([...prevItems, ...uniqueItems])])
+      setProcessedItems(uniqueItems as string[])
     } catch (error) {
-      console.error("Error processing text:", error);
-      alert(`Error: ${error instanceof Error ? error.message : "Failed to process text"}`);
+      console.error("Error processing text:", error)
+      alert(`Error: ${error instanceof Error ? error.message : "Failed to process text"}`)
     } finally {
-      setIsProcessing(false);
+      setIsProcessing(false)
     }
-  };
+  }
 
   const handleTextChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
-    setText(e.target.value);
-  };
+    setText(e.target.value)
+  }
 
   const handleProcess = () => {
     if (text.trim()) {
-      processText(text);
+      processText(text)
     }
-  };
+  }
 
   return (
     <Box p={4}>
@@ -117,18 +114,13 @@ const InputList = ({ onItemsAdded, items, setItems }: InputListProps) => {
         mb={4}
       />
       <HStack>
-        <Button
-          colorScheme="blue"
-          onClick={handleProcess}
-          loading={isProcessing}
-          disabled={!text.trim()}
-        >
+        <Button colorScheme="blue" onClick={handleProcess} loading={isProcessing} disabled={!text.trim()}>
           Process Text
         </Button>
       </HStack>
     </Box>
-  );
-};
+  )
+}
 
 const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void; items: string[] }) => {
   const availableItemsInitial = useAvailableItems()
@@ -167,9 +159,8 @@ const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void; items:
     })
   }
 
-
   return (
-    <div>      
+    <div>
       <Combobox.Root
         size="lg"
         collection={collection}
@@ -267,12 +258,13 @@ export default function ListCreator() {
   }, [])
 
   const handleSubmit = (value: string | string[]) => {
-    const items = Array.isArray(value) 
-      ? value 
-      : value.split(/[,\n]+/)
+    const items = Array.isArray(value)
+      ? value
+      : value
+          .split(/[,\n]+/)
           .map(item => item.trim())
-          .filter(item => item.length > 0);
-    
+          .filter(item => item.length > 0)
+
     setItems(prev => [...new Set([...prev, ...items])])
   }
 
@@ -288,8 +280,6 @@ export default function ListCreator() {
 
   return (
     <VStack width={"100%"}>
- 
-      
       <HStack width="100%" justifyContent="space-between" mb={4}>
         <Heading size="2xl">Create Shopping List</Heading>
         <HStack gap={4}>
@@ -308,11 +298,14 @@ export default function ListCreator() {
         </HStack>
       </HStack>
 
-      <SegmentGroup.Root value={segmentValue} onValueChange={(e) => {
-        if (e.value !== null) {
-          setSegmentValue(e.value);
-        }
-      }}>
+      <SegmentGroup.Root
+        value={segmentValue}
+        onValueChange={e => {
+          if (e.value !== null) {
+            setSegmentValue(e.value)
+          }
+        }}
+      >
         <SegmentGroup.Indicator />
         <SegmentGroup.Items items={["Enter Item", "Enter List"]} />
       </SegmentGroup.Root>
