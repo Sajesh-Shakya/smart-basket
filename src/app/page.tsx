@@ -24,7 +24,7 @@ import Link from "next/link"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
-import { FaHammer, FaList, FaSave, FaTrash } from "react-icons/fa"
+import { FaFileImport, FaHammer, FaList, FaSave, FaTrash } from "react-icons/fa"
 
 const createUID = () => {
   if (!localStorage.uid) {
@@ -185,14 +185,20 @@ export default function ListCreator() {
     <VStack width={"100%"}>
       <HStack width="100%" justifyContent="space-between" mb={4}>
         <Heading size="2xl">Create Shopping List</Heading>
-        <Link href="saved-lists">
-          <Button colorPalette={"blue"} variant={"outline"}>
-            <Icon>
-              <FaList />
-            </Icon>
-            Saved Lists
-          </Button>
-        </Link>
+        <HStack gap={4}>
+          <Link href="/import-list">
+            <Button colorScheme="blue" variant="outline">
+              <Icon as={FaFileImport} mr={2} />
+              Import List
+            </Button>
+          </Link>
+          <Link href="saved-lists">
+            <Button colorScheme="blue" variant="outline">
+              <Icon as={FaList} mr={2} />
+              Saved Lists
+            </Button>
+          </Link>
+        </HStack>
       </HStack>
 
       <Card.Root p={"4"} width={"100%"}>
