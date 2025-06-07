@@ -192,7 +192,7 @@ export default function ImportList() {
                   animation: "spin 1s linear infinite",
                 }}
               />
-              {text.isProcessingAI ? "Processing with AI..." : "Extracting text..."}
+              {text.isProcessingAI ? "Processing text..." : "Extracting text..."}
             </div>
           )}
         </div>
