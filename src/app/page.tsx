@@ -13,7 +13,6 @@ import {
   Icon,
   IconButton,
   List,
-  ListItem,
   Portal,
   SegmentGroup,
   Text,
@@ -30,13 +29,7 @@ import React, { useEffect, useRef, useState } from "react"
 import { flushSync } from "react-dom"
 import { FaFileImport, FaHammer, FaList, FaSave, FaTrash } from "react-icons/fa"
 
-interface Category {
-  name: string
-}
-
 interface InputListProps {
-  onItemsAdded: (items: string[]) => void
-  items: string[]
   setItems: React.Dispatch<React.SetStateAction<string[]>>
 }
 
@@ -46,14 +39,12 @@ const createUID = () => {
   }
 }
 
-const InputList = ({ onItemsAdded, items, setItems }: InputListProps) => {
+const InputList = ({ setItems }: InputListProps) => {
   const [text, setText] = useState("")
   const [isProcessing, setIsProcessing] = useState(false)
-  const [processedItems, setProcessedItems] = useState<string[]>([])
 
   const processText = async (text: string) => {
     setIsProcessing(true)
-    setProcessedItems([])
 
     try {
       // Fetch all categories from the database
@@ -74,17 +65,8 @@ const InputList = ({ onItemsAdded, items, setItems }: InputListProps) => {
       // Remove duplicates and sort by category name
       const uniqueItems = [...new Set(matchedCategories)].sort()
 
-      // For processed items, keep the original order of input items
-      const processedItems = items
-        .map(item => {
-          const matches = categories.filter(category => category.toLowerCase().includes(item))
-          return matches.length > 0 ? matches[0] : item
-        })
-        .filter(Boolean) // Remove any empty matches
-
       // Add matched categories to the items list
       setItems(prevItems => [...new Set([...prevItems, ...uniqueItems])])
-      setProcessedItems(uniqueItems as string[])
     } catch (error) {
       console.error("Error processing text:", error)
       alert(`Error: ${error instanceof Error ? error.message : "Failed to process text"}`)
@@ -316,7 +298,7 @@ export default function ListCreator() {
         </Card.Root>
       ) : (
         <Card.Root p={"4"} width={"100%"}>
-          <InputList onItemsAdded={handleSubmit} items={items} setItems={setItems} />
+          <InputList setItems={setItems} />
         </Card.Root>
       )}
 
