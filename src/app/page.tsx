@@ -9,7 +9,7 @@ export default function Home() {
       <Heading size="2xl" alignSelf={"center"}>
         Smart Shop
       </Heading>
-      <Link href="#">
+      <Link href="set-preferences">
         <Button colorPalette="blue" w={"100%"}>
           <Icon>
             <FaMapMarked />
@@ -17,7 +17,7 @@ export default function Home() {
           Plan your journey
         </Button>
       </Link>
-      <Link href="#">
+      <Link href="/import-list">
         <Button w={"100%"}>
           <Icon>
             <FaFileImport />
@@ -25,7 +25,7 @@ export default function Home() {
           Import a list
         </Button>
       </Link>
-      <Link href="#">
+      <Link href="/saved-lists">
         <Button w={"100%"}>
           <Icon>
             <FaList />
