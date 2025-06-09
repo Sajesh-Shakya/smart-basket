@@ -2,8 +2,10 @@
 
 import { getAllCategories } from "@/actions/categories"
 
+import { Button, Card, FileUpload, Group, Heading, Textarea, VStack } from "@chakra-ui/react"
 import { useRouter } from "next/navigation"
-import { useState } from "react"
+import React, { useState } from "react"
+import { FaFileUpload } from "react-icons/fa"
 import { createWorker } from "tesseract.js"
 
 interface ProcessedTextState {
@@ -55,8 +57,7 @@ export default function ImportList() {
     }
   }
 
-  const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0]
+  const handleFileChange = (file: File) => {
     if (!file) return
 
     updateTextState({ raw: "", processed: "" })
@@ -118,209 +119,55 @@ export default function ImportList() {
   }
 
   return (
-    <div
-      style={{
-        padding: "2rem",
-        maxWidth: "800px",
-        margin: "0 auto",
-        fontFamily: "system-ui, -apple-system, sans-serif",
-      }}
-    >
-      <h1
-        style={{
-          fontSize: "1.8rem",
-          fontWeight: "bold",
-          marginBottom: "1.5rem",
-          color: "#2d3748",
-        }}
-      >
-        Import Shopping List from Image
-      </h1>
+    <VStack w={"100%"}>
+      <Heading>Import Shopping List from Image</Heading>
 
-      <div
-        style={{
-          backgroundColor: "white",
-          borderRadius: "0.5rem",
-          padding: "1.5rem",
-          boxShadow: "0 1px 3px rgba(0, 0, 0, 0.1)",
-          marginBottom: "1.5rem",
-        }}
-      >
-        <div style={{ marginBottom: "1.5rem" }}>
-          <label
-            style={{
-              display: "block",
-              marginBottom: "0.5rem",
-              fontWeight: "500",
-              color: "#4a5568",
+      <Card.Root>
+        <Card.Header>Upload an image of your shopping list</Card.Header>
+        <Card.Body>
+          <FileUpload.Root
+            accept={["image/*"]}
+            onFileAccept={details => {
+              handleFileChange(details.files[0])
             }}
           >
-            Upload an image of your shopping list:
-          </label>
-          <input
-            type="file"
-            accept="image/*"
-            onChange={handleFileChange}
-            disabled={text.isProcessing}
-            style={{
-              padding: "0.75rem",
-              border: "2px dashed #e2e8f0",
-              borderRadius: "0.5rem",
-              width: "100%",
-              backgroundColor: text.isProcessing ? "#f8fafc" : "white",
-              cursor: text.isProcessing ? "not-allowed" : "pointer",
-              transition: "border-color 0.2s",
-            }}
-          />
-          {(text.isProcessing || text.isProcessingAI) && (
-            <div
-              style={{
-                marginTop: "0.75rem",
-                color: "#4a5568",
-                display: "flex",
-                alignItems: "center",
-                gap: "0.5rem",
-              }}
-            >
-              <div
-                style={{
-                  width: "16px",
-                  height: "16px",
-                  border: "2px solid #e2e8f0",
-                  borderTopColor: text.isProcessingAI ? "#38a169" : "#3182ce",
-                  borderRadius: "50%",
-                  animation: "spin 1s linear infinite",
-                }}
-              />
-              {text.isProcessingAI ? "Processing text..." : "Extracting text..."}
-            </div>
-          )}
-        </div>
-
-        {text.processed && (
-          <div
-            style={{
-              marginTop: "1.5rem",
-              borderTop: "1px solid #edf2f7",
-              paddingTop: "1.5rem",
-            }}
-          >
-            <h2
-              style={{
-                fontSize: "1.25rem",
-                fontWeight: "600",
-                marginBottom: "1rem",
-                color: "#2d3748",
-              }}
-            >
-              Processed Items:
-            </h2>
-            <div
-              style={{
-                position: "relative",
-                marginBottom: "1.5rem",
-              }}
-            >
-              <textarea
+            <FileUpload.HiddenInput />
+            <FileUpload.Trigger asChild>
+              <Button
+                variant="outline"
+                size="sm"
+                loading={text.isProcessing || text.isProcessingAI}
+                loadingText="Processing..."
+              >
+                <FaFileUpload /> Upload file
+              </Button>
+            </FileUpload.Trigger>
+          </FileUpload.Root>
+          {text.processed && (
+            <>
+              <Heading size={"md"} mt={4}>
+                Processed Items:
+              </Heading>
+              <Textarea
+                autoresize
                 value={text.processed}
                 onChange={e => updateTextState({ processed: e.target.value })}
-                style={{
-                  width: "100%",
-                  minHeight: "120px",
-                  padding: "1rem",
-                  border: "1px solid #e2e8f0",
-                  borderRadius: "0.5rem",
-                  fontFamily: "inherit",
-                  fontSize: "0.95rem",
-                  lineHeight: "1.5",
-                  resize: "vertical",
-                  backgroundColor: "#f8fafc",
-                  color: "#2d3748",
-                }}
                 placeholder="Processed items will appear here..."
-                aria-label="Processed shopping list items"
+                mb={4}
               />
-            </div>
 
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "flex-end",
-                gap: "1rem",
-                marginTop: "1rem",
-              }}
-            >
-              <button
-                onClick={() => updateTextState({ processed: "" })}
-                disabled={!text.processed}
-                style={{
-                  padding: "0.75rem 1.5rem",
-                  backgroundColor: "white",
-                  color: "#4a5568",
-                  border: "1px solid #e2e8f0",
-                  borderRadius: "0.5rem",
-                  fontWeight: "500",
-                  fontSize: "1rem",
-                  cursor: !text.processed ? "not-allowed" : "pointer",
-                  opacity: !text.processed ? 0.6 : 1,
-                  transition: "all 0.2s",
-                }}
-              >
-                Clear
-              </button>
-              <button
-                onClick={createShoppingList}
-                disabled={!text.processed.trim()}
-                style={{
-                  padding: "0.75rem 1.5rem",
-                  backgroundColor: text.processed.trim() ? "#38a169" : "#a0aec0",
-                  color: "white",
-                  border: "none",
-                  borderRadius: "0.5rem",
-                  fontWeight: "500",
-                  fontSize: "1rem",
-                  cursor: text.processed.trim() ? "pointer" : "not-allowed",
-                  transition: "background-color 0.2s",
-                }}
-              >
-                Create Shopping List
-              </button>
-            </div>
-          </div>
-        )}
-      </div>
-
-      <style jsx global>{`
-        @keyframes spin {
-          0% {
-            transform: rotate(0deg);
-          }
-          100% {
-            transform: rotate(360deg);
-          }
-        }
-
-        * {
-          box-sizing: border-box;
-          margin: 0;
-          padding: 0;
-        }
-
-        body {
-          background-color: #f7fafc;
-          color: #1a202c;
-          line-height: 1.5;
-        }
-
-        button {
-          font-family: inherit;
-        }
-
-        textarea {
-          font-family: inherit;
-          line-height: inherit;
-        }
-      `}</style>
-    </div>
+              <Group>
+                <Button onClick={() => updateTextState({ processed: "" })} disabled={!text.processed}>
+                  Clear
+                </Button>
+                <Button onClick={createShoppingList} disabled={!text.processed.trim()}>
+                  Create Shopping List
+                </Button>
+              </Group>
+            </>
+          )}
+        </Card.Body>
+      </Card.Root>
+    </VStack>
   )
 }
