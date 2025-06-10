@@ -77,7 +77,7 @@ export default function ShoppingList() {
     const selectedProductIds = Object.values(selectedProducts)
     writeBasket(selectedProductIds, Number(localStorage.uid!))
       .then(() => {
-        router.push("/list-view")
+        router.push("/buy-items")
       })
       .catch(error => {
         setSaving(false)
