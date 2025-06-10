@@ -70,7 +70,7 @@ export default function ListView() {
             }
             return storeItem
           })
-          .filter(Boolean) as ProductsByStore[], // Remove any null entries from deleted stores
+          .filter(x=>x !== null),
     )
 
     // Also remove from checkedItems state
