@@ -1,6 +1,6 @@
 import { getAllCategories } from "@/actions/categories"
 
-import { Button, CloseButton, Dialog, HStack, VStack, Text, Box, Portal, Textarea } from "@chakra-ui/react"
+import { Box, Button, CloseButton, Dialog, HStack, Portal, Text, Textarea, VStack } from "@chakra-ui/react"
 import React, { useState } from "react"
 
 interface InputListProps {
@@ -41,7 +41,7 @@ export const InputList = ({ setItems, closeDialog }: InputListProps) => {
           }
           return acc
         },
-        { matched: [], unmatched: [] }
+        { matched: [], unmatched: [] },
       )
 
       // Add matched categories to the items list
@@ -51,13 +51,13 @@ export const InputList = ({ setItems, closeDialog }: InputListProps) => {
 
       // Update unprocessed items
       setUnprocessedItems(unmatched)
-      
+
       if (unmatched.length === 0) {
         closeDialog()
       } else {
         setHasProcessed(true)
         // Update text to only show unprocessed items
-        setText(unmatched.join(', '))
+        setText(unmatched.join(", "))
       }
     } catch (error) {
       console.error("Error processing text:", error)
@@ -104,18 +104,15 @@ export const InputList = ({ setItems, closeDialog }: InputListProps) => {
                   </Text>
                   <Text as="ul" pl={4} mt={2}>
                     {unprocessedItems.map((item, index) => (
-                      <Text as="li" key={index}>{item}</Text>
+                      <Text as="li" key={index}>
+                        {item}
+                      </Text>
                     ))}
                   </Text>
                 </Box>
               )}
               <HStack>
-                <Button 
-                  colorScheme="blue" 
-                  onClick={handleProcess} 
-                  loading={isProcessing} 
-                  disabled={!text.trim()}
-                >
+                <Button colorScheme="blue" onClick={handleProcess} loading={isProcessing} disabled={!text.trim()}>
                   Process Text
                 </Button>
               </HStack>
