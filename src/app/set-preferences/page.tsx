@@ -12,7 +12,7 @@ export default function SetPreferences() {
       <Heading size="2xl" alignSelf={"center"}>
         Tell Us Your Requirements
       </Heading>
-      <Link href="#">
+      <Link href="/build-list">
         <Button variant="subtle" w={"100%"} size={"xl"} colorPalette={"blue"}>
           Continue
           <Icon>
