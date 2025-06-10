@@ -2,7 +2,7 @@
 
 import { getAllCategories } from "@/actions/categories"
 
-import { Button, Card, FileUpload, Group, Heading, Textarea, VStack } from "@chakra-ui/react"
+import { Box, Button, Card, FileUpload, Group, Heading, Text, Textarea, VStack } from "@chakra-ui/react"
 import { useRouter } from "next/navigation"
 import React, { useState } from "react"
 import { FaFileUpload } from "react-icons/fa"
@@ -11,6 +11,7 @@ import { createWorker } from "tesseract.js"
 interface ProcessedTextState {
   raw: string
   processed: string
+  unprocessed: string
   isProcessing: boolean
   isProcessingAI: boolean
 }
@@ -21,12 +22,58 @@ export default function ImportList() {
   const [text, setText] = useState<ProcessedTextState>({
     raw: "",
     processed: "",
+    unprocessed: "",
     isProcessing: false,
     isProcessingAI: false,
   })
 
   const updateTextState = (updates: Partial<ProcessedTextState>) => {
     setText(prev => ({ ...prev, ...updates }))
+  }
+
+  const processText = async (textToProcess: string) => {
+    if (!textToProcess.trim()) return
+
+    updateTextState({ isProcessingAI: true })
+
+    try {
+      const categories = await getAllCategories()
+      if (!categories || categories.length === 0) {
+        throw new Error("No categories found in the database")
+      }
+
+      const categoryNames = categories.map(category => category.toLowerCase())
+      const items = textToProcess
+        .toLowerCase()
+        .split(/[\s,]+/)
+        .filter(Boolean)
+
+      const { matched, unmatched } = items.reduce<{ matched: string[]; unmatched: string[] }>(
+        (acc, item) => {
+          if (categoryNames.includes(item)) {
+            acc.matched.push(item)
+          } else {
+            acc.unmatched.push(item)
+          }
+          return acc
+        },
+        { matched: [], unmatched: [] },
+      )
+
+      // Add newly matched items to processed
+      const newProcessed = [...new Set([...text.processed.split(/[,\s]+/).filter(Boolean), ...matched])].join(", ")
+
+      // Update state with new processed items and unprocessed text
+      updateTextState({
+        processed: newProcessed,
+        unprocessed: unmatched.join(", "),
+        isProcessingAI: false,
+      })
+    } catch (error) {
+      console.error("Error processing text:", error)
+      alert(`Error: ${error instanceof Error ? error.message : "Failed to process text"}`)
+      updateTextState({ isProcessingAI: false })
+    }
   }
 
   const processImage = async (imageFile: File) => {
@@ -70,36 +117,16 @@ export default function ImportList() {
       return
     }
 
-    updateTextState({ isProcessingAI: true })
+    // Initialize with empty processed and unprocessed states
+    updateTextState({
+      raw: extractedText,
+      processed: "",
+      unprocessed: "",
+      isProcessingAI: true,
+    })
 
-    try {
-      // Fetch all categories from the database
-      const categories = await getAllCategories()
-
-      if (!categories || categories.length === 0) {
-        throw new Error("No categories found in the database")
-      }
-
-      console.log("Available categories:", categories)
-
-      // Match items from the extracted text against database categories
-      const words = extractedText.toLowerCase().split(/\s+/)
-
-      const matchedCategories = categories.filter(category =>
-        words.some(word => word.toLowerCase() === category.toLowerCase()),
-      )
-
-      console.log("Matched categories:", matchedCategories)
-
-      updateTextState({
-        processed: matchedCategories.join(", ") || "No matching categories found",
-        isProcessingAI: false,
-      })
-    } catch (error) {
-      console.error("Error processing text:", error)
-      alert(`Error: ${error instanceof Error ? error.message : "Failed to process text"}`)
-      updateTextState({ isProcessingAI: false })
-    }
+    // Process the extracted text
+    await processText(extractedText)
   }
 
   const createShoppingList = () => {
@@ -143,28 +170,60 @@ export default function ImportList() {
               </Button>
             </FileUpload.Trigger>
           </FileUpload.Root>
-          {text.processed && (
-            <>
-              <Heading size={"md"} mt={4}>
-                Processed Items:
-              </Heading>
-              <Textarea
-                autoresize
-                value={text.processed}
-                onChange={e => updateTextState({ processed: e.target.value })}
-                placeholder="Processed items will appear here..."
-                mb={4}
-              />
+          {(text.processed || text.unprocessed) && (
+            <VStack align="stretch" gap={4} mt={4}>
+              {text.processed && (
+                <Box>
+                  <Heading size="md" mb={2}>
+                    Recognized Items:
+                  </Heading>
+                  <Textarea
+                    value={text.processed}
+                    onChange={e => updateTextState({ processed: e.target.value })}
+                    placeholder="Recognized items will appear here..."
+                    mb={4}
+                  />
+                </Box>
+              )}
+
+              {text.unprocessed && (
+                <Box>
+                  <Heading size="md" mb={2}>
+                    Unrecognized Items:
+                  </Heading>
+                  <Text color="red.500" mb={2}>
+                    Couldn&apos;t recognize the items below. Please check and correct them:
+                  </Text>
+                  <Textarea
+                    value={text.unprocessed}
+                    onChange={e => updateTextState({ unprocessed: e.target.value })}
+                    placeholder="Unrecognized items will appear here..."
+                    mb={4}
+                  />
+                  <Button
+                    onClick={() => processText(text.unprocessed)}
+                    loading={text.isProcessingAI}
+                    disabled={!text.unprocessed.trim()}
+                    colorScheme="blue"
+                    mb={4}
+                  >
+                    Retry Processing
+                  </Button>
+                </Box>
+              )}
 
               <Group>
-                <Button onClick={() => updateTextState({ processed: "" })} disabled={!text.processed}>
-                  Clear
+                <Button
+                  onClick={() => updateTextState({ processed: "", unprocessed: "" })}
+                  disabled={!text.processed && !text.unprocessed}
+                >
+                  Clear All
                 </Button>
-                <Button onClick={createShoppingList} disabled={!text.processed.trim()}>
+                <Button onClick={createShoppingList} disabled={!text.processed.trim()} colorScheme="green">
                   Create Shopping List
                 </Button>
               </Group>
-            </>
+            </VStack>
           )}
         </Card.Body>
       </Card.Root>
