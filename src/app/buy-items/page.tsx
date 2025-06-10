@@ -200,7 +200,8 @@ export default function ListView() {
                               aria-label="Delete item"
                               size="sm"
                               variant="ghost"
-                              colorScheme="red"
+                              colorPalette="red"
+
                               onClick={e => {
                                 e.stopPropagation()
                                 handleDeleteItem(storeItem.store.id, product.id)
