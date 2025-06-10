@@ -50,7 +50,7 @@ export default function ShoppingList() {
   // Fetch products for the selected categories
   useEffect(() => {
     const fetchProducts = async () => {
-      setCategoryProducts(await getProducts(categories))
+      setCategoryProducts(await getProducts("Aldi", categories))
     }
     fetchProducts()
   }, [categories])
