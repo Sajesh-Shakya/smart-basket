@@ -4,7 +4,7 @@ import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import JourneySteps from "@/components/journeySteps"
 
-import { Accordion, Box, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
+import { Accordion, Box, ButtonGroup, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 import { FaEdit, FaTrash } from "react-icons/fa"
@@ -178,13 +178,13 @@ export default function ListView() {
                             <Checkbox.Label>
                               <Text
                                 as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
-                                color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "default"}
+                                color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "inherit"}
                               >
                                 {product.name} - £{(product.price / 100).toFixed(2)}
                               </Text>
                             </Checkbox.Label>
                           </Checkbox.Root>
-                          <HStack>
+                          <HStack gap={1}>
                             <IconButton
                               aria-label="Edit item"
                               size="sm"
@@ -200,7 +200,7 @@ export default function ListView() {
                               aria-label="Delete item"
                               size="sm"
                               variant="ghost"
-                              colorPalette="red"
+                              colorScheme="red"
                               onClick={e => {
                                 e.stopPropagation()
                                 handleDeleteItem(storeItem.store.id, product.id)
