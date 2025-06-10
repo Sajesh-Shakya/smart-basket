@@ -50,27 +50,26 @@ export default function ListView() {
   }, [])
 
   const handleDeleteItem = (storeId: number, productId: number) => {
-    setStoreItems(
-      prevItems =>
-        prevItems
-          .map(storeItem => {
-            if (storeItem.store.id === storeId) {
-              // Filter out the deleted product
-              const updatedProducts = storeItem.products.filter(product => product.id !== productId)
+    setStoreItems(prevItems =>
+      prevItems
+        .map(storeItem => {
+          if (storeItem.store.id === storeId) {
+            // Filter out the deleted product
+            const updatedProducts = storeItem.products.filter(product => product.id !== productId)
 
-              // If no products left in the store, remove the store entry
-              if (updatedProducts.length === 0) {
-                return null
-              }
-
-              return {
-                ...storeItem,
-                products: updatedProducts,
-              }
+            // If no products left in the store, remove the store entry
+            if (updatedProducts.length === 0) {
+              return null
             }
-            return storeItem
-          })
-          .filter(x=>x !== null),
+
+            return {
+              ...storeItem,
+              products: updatedProducts,
+            }
+          }
+          return storeItem
+        })
+        .filter(x => x !== null),
     )
 
     // Also remove from checkedItems state
