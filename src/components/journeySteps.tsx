@@ -1,4 +1,5 @@
 import { Steps } from "@chakra-ui/react"
+import Link from "next/link"
 import { FaEdit, FaPen, FaShoppingCart, FaSlidersH } from "react-icons/fa"
 
 export default function JourneySteps({ step }: { step: number }) {
@@ -7,9 +8,11 @@ export default function JourneySteps({ step }: { step: number }) {
       <Steps.List>
         {journeySteps.map((step, index) => (
           <Steps.Item key={index} index={index} title={step.name}>
-            <Steps.Indicator>
-              <Steps.Status incomplete={step.icon} complete={step.icon} />
-            </Steps.Indicator>
+            <Link href={step.link}>
+              <Steps.Indicator>
+                <Steps.Status incomplete={step.icon} complete={step.icon} />
+              </Steps.Indicator>
+            </Link>
             <Steps.Separator />
           </Steps.Item>
         ))}
@@ -27,13 +30,16 @@ const journeySteps = [
   {
     name: "Build list",
     icon: <FaPen />,
+    link: "/build-list",
   },
   {
     name: "Customise list",
     icon: <FaEdit />,
+    link: "/customise-list",
   },
   {
     name: "Buy items",
     icon: <FaShoppingCart />,
+    link: "/buy-items",
   },
 ]
