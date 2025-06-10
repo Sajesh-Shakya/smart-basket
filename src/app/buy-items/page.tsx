@@ -4,7 +4,7 @@ import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import JourneySteps from "@/components/journeySteps"
 
-import { Accordion, Box, ButtonGroup, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
+import { Accordion, Box, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 import { FaEdit, FaTrash } from "react-icons/fa"
