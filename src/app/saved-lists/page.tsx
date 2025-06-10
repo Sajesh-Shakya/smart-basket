@@ -3,11 +3,9 @@
 import { Category, ShoppingList } from "@/../generated/prisma"
 import getShoppingLists from "@/actions/getShoppingLists"
 
-import { Alert, Box, Button, Card, Flex, Heading, IconButton, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
-import Link from "next/link"
+import { Alert, Box, Button, Card, Flex, Heading, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
-import { FaHome } from "react-icons/fa"
 
 type ShoppingListWithCategories = ShoppingList & {
   categories: Category[]
@@ -52,7 +50,7 @@ function SavedList({ list }: { list: ShoppingListWithCategories }) {
                 // Encode the category names for URL
                 const encodedItems = encodeURIComponent(categoryNames.join(","))
                 // Redirect to home with items as URL parameter
-                window.location.href = `/?initialItems=${encodedItems}`
+                window.location.href = `/customise-list?products=${encodedItems}`
               } else {
                 // If no categories, just go to home
                 window.location.href = "/"
@@ -103,35 +101,26 @@ export default function SavedLists() {
   }
 
   return (
-    <>
-      <Box position="absolute" bottom={5} left={5}>
-        <Link href="/">
-          <IconButton aria-label="Home" size="lg" rounded="full">
-            <FaHome />
-          </IconButton>
-        </Link>
-      </Box>
-      <VStack p={6} gap={6} align="stretch" maxW="800px" mx="auto">
-        <Heading w="100%" mb={4} size="2xl" textAlign="center">
-          My Saved Lists
-        </Heading>
+    <VStack p={6} gap={6} align="stretch" maxW="800px" mx="auto">
+      <Heading w="100%" mb={4} size="2xl" textAlign="center">
+        My Saved Lists
+      </Heading>
 
-        {savedLists.length === 0 ? (
-          <Alert.Root status="info">
-            <Alert.Indicator />
-            <Alert.Content>
-              <Alert.Title fontWeight="bold">No saved lists yet</Alert.Title>
-              <Alert.Description>Your shopping lists will appear here once you create one.</Alert.Description>
-            </Alert.Content>
-          </Alert.Root>
-        ) : (
-          <VStack gap={4} align="stretch">
-            {savedLists.map(list => (
-              <SavedList key={list.id} list={list} />
-            ))}
-          </VStack>
-        )}
-      </VStack>
-    </>
+      {savedLists.length === 0 ? (
+        <Alert.Root status="info">
+          <Alert.Indicator />
+          <Alert.Content>
+            <Alert.Title fontWeight="bold">No saved lists yet</Alert.Title>
+            <Alert.Description>Your shopping lists will appear here once you create one.</Alert.Description>
+          </Alert.Content>
+        </Alert.Root>
+      ) : (
+        <VStack gap={4} align="stretch">
+          {savedLists.map(list => (
+            <SavedList key={list.id} list={list} />
+          ))}
+        </VStack>
+      )}
+    </VStack>
   )
 }

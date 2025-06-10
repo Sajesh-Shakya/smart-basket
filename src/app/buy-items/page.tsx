@@ -2,14 +2,14 @@
 
 import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
-
-import Direction from "./direction"
+import JourneySteps from "@/components/journeySteps"
 
 import { Accordion, Box, Checkbox, Heading, Span, Stack, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 
 export default function ListView() {
+  const [boughtEverything, setBoughtEverything] = useState(false)
   const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
   const [expandedStore, setExpandedStore] = useState<number | null>(null)
   const [checkedItems, setCheckedItems] = useState<{
@@ -55,7 +55,7 @@ export default function ListView() {
     return products.every(product => checkedItems[storeId][product.id])
   }
 
-  // Handle inidividual product checkbox change
+  // Handle individual product checkbox change
   const handleCheckboxChange = (storeId: number, productId: number, checked: boolean) => {
     setCheckedItems(prev => {
       const updatedStoreItems = { ...prev }
@@ -80,8 +80,12 @@ export default function ListView() {
       } else {
         // If all stores have been checked, collapse the accordion
         setExpandedStore(null)
+        setBoughtEverything(true)
+        return
       }
     }
+
+    setBoughtEverything(false)
   }
 
   const calculateTotal = () => {
@@ -101,12 +105,13 @@ export default function ListView() {
   }
 
   return (
-    <Box p={5} maxWidth={"100%"}>
-      <h1>Google Map to {}</h1>
-      <Direction></Direction>
-      <Heading mb={4}>Shopping List</Heading>
+    <VStack w="100%" align={"stretch"}>
+      <JourneySteps step={boughtEverything ? 4 : 3} />
+      <Heading size="2xl" alignSelf={"center"}>
+        Buy Your Items
+      </Heading>
 
-      <VStack align="start" mb={4}>
+      <VStack align="start" mb={4} p={4}>
         <Accordion.Root
           value={expandedStore ? [expandedStore.toString()] : []}
           onValueChange={e => setExpandedStore(e.value.length > 0 ? parseInt(e.value[0]) : null)}
@@ -153,6 +158,6 @@ export default function ListView() {
       <Box borderTop="1px" borderColor="gray.200" pt={3}>
         <Text fontWeight="bold">Total of checked items: £{(calculateTotal() / 100).toFixed(2)}</Text>
       </Box>
-    </Box>
+    </VStack>
   )
 }

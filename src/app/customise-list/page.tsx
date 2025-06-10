@@ -3,12 +3,14 @@
 import { Product } from "@/../generated/prisma"
 import getProducts from "@/actions/getProducts"
 import writeBasket from "@/actions/writeBasket"
+import JourneySteps from "@/components/journeySteps"
 
 import ProductOption from "./productOption"
 
-import { Button, Heading, Spinner, Stack, VStack } from "@chakra-ui/react"
+import { Button, Heading, Icon, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
+import { FaArrowRight } from "react-icons/fa"
 
 export type ProductWithStoreName = Product & {
   store: {
@@ -75,7 +77,7 @@ export default function ShoppingList() {
     const selectedProductIds = Object.values(selectedProducts)
     writeBasket(selectedProductIds, Number(localStorage.uid!))
       .then(() => {
-        router.push("/list-view")
+        router.push("/buy-items")
       })
       .catch(error => {
         setSaving(false)
@@ -85,8 +87,11 @@ export default function ShoppingList() {
   }
 
   return (
-    <VStack width={"100%"}>
-      <Heading size="2xl">Your Optimal Shopping List</Heading>
+    <VStack w="100%" align={"stretch"}>
+      <JourneySteps step={2} />
+      <Heading size="2xl" alignSelf={"center"}>
+        Customise Your List
+      </Heading>
       {!categoryProducts ? (
         <Spinner />
       ) : (
@@ -104,8 +109,19 @@ export default function ShoppingList() {
                 />
               ))}
           </Stack>
-          <Button loading={saving} loadingText="Saving..." size={"2xl"} onClick={saveBasket}>
-            Generate Journey
+          <Button
+            onClick={saveBasket}
+            loading={saving}
+            loadingText="Saving..."
+            variant="subtle"
+            w={"100%"}
+            size={"xl"}
+            colorPalette={"blue"}
+          >
+            Continue
+            <Icon>
+              <FaArrowRight />
+            </Icon>
           </Button>
         </>
       )}

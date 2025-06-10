@@ -20,6 +20,7 @@ export default function ProductCard({
       cursor={selected ? "default" : "pointer"}
       size="sm"
       p={"4"}
+      maxWidth={"80%"}
       scrollSnapAlign={"start"}
     >
       <Card.Header pb={1}>
