@@ -4,7 +4,19 @@ import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import JourneySteps from "@/components/journeySteps"
 
-import { Accordion, Box, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
+import {
+  Accordion,
+  Box,
+  ButtonGroup,
+  Checkbox,
+  HStack,
+  Heading,
+  IconButton,
+  Span,
+  Stack,
+  Text,
+  VStack,
+} from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 import { FaEdit, FaTrash } from "react-icons/fa"
@@ -184,11 +196,9 @@ export default function ListView() {
                               </Text>
                             </Checkbox.Label>
                           </Checkbox.Root>
-                          <HStack gap={1}>
+                          <ButtonGroup variant="ghost" size="sm">
                             <IconButton
                               aria-label="Edit item"
-                              size="sm"
-                              variant="ghost"
                               onClick={e => {
                                 e.stopPropagation()
                                 // TODO: Implement edit functionality
@@ -198,9 +208,7 @@ export default function ListView() {
                             </IconButton>
                             <IconButton
                               aria-label="Delete item"
-                              size="sm"
-                              variant="ghost"
-                              colorScheme="red"
+                              colorPalette="red"
                               onClick={e => {
                                 e.stopPropagation()
                                 handleDeleteItem(storeItem.store.id, product.id)
@@ -208,7 +216,7 @@ export default function ListView() {
                             >
                               <FaTrash />
                             </IconButton>
-                          </HStack>
+                          </ButtonGroup>
                         </HStack>
                       ))}
                     </Stack>
