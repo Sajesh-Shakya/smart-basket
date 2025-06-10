@@ -4,9 +4,10 @@ import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import JourneySteps from "@/components/journeySteps"
 
-import { Accordion, Box, Checkbox, Heading, Span, Stack, Text, VStack } from "@chakra-ui/react"
+import { Accordion, Box, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
+import { FiEdit2, FiTrash2 } from "react-icons/fi"
 
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
@@ -47,6 +48,44 @@ export default function ListView() {
     }
     fetchProducts()
   }, [])
+
+  const handleDeleteItem = (storeId: number, productId: number) => {
+    setStoreItems(
+      prevItems =>
+        prevItems
+          .map(storeItem => {
+            if (storeItem.store.id === storeId) {
+              // Filter out the deleted product
+              const updatedProducts = storeItem.products.filter(product => product.id !== productId)
+
+              // If no products left in the store, remove the store entry
+              if (updatedProducts.length === 0) {
+                return null
+              }
+
+              return {
+                ...storeItem,
+                products: updatedProducts,
+              }
+            }
+            return storeItem
+          })
+          .filter(Boolean) as ProductsByStore[], // Remove any null entries from deleted stores
+    )
+
+    // Also remove from checkedItems state
+    setCheckedItems(prev => {
+      const newState = { ...prev }
+      if (newState[storeId]) {
+        delete newState[storeId][productId]
+        // If no more products in this store, remove the store entry
+        if (Object.keys(newState[storeId]).length === 0) {
+          delete newState[storeId]
+        }
+      }
+      return newState
+    })
+  }
 
   // Calculate if all products in a store are checked
   const areAllStoreProductsChecked = (storeId: number, products: Product[]) => {
@@ -127,24 +166,51 @@ export default function ListView() {
                   <Accordion.ItemBody>
                     <Stack align="flex-start">
                       {storeItem.products.map(product => (
-                        <Checkbox.Root
-                          key={product.id}
-                          checked={checkedItems[storeItem.store.id]?.[product.id] || false}
-                          onCheckedChange={e => handleCheckboxChange(storeItem.store.id, product.id, !!e.checked)}
-                        >
-                          <Checkbox.HiddenInput />
-                          <Checkbox.Control>
-                            <Checkbox.Indicator />
-                          </Checkbox.Control>
-                          <Checkbox.Label>
-                            <Text
-                              as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
-                              color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "default"}
+                        <HStack key={product.id} width="100%" justify="space-between" gap={4}>
+                          <Checkbox.Root
+                            checked={checkedItems[storeItem.store.id]?.[product.id] || false}
+                            onCheckedChange={e => handleCheckboxChange(storeItem.store.id, product.id, !!e.checked)}
+                            flex="1"
+                          >
+                            <Checkbox.HiddenInput />
+                            <Checkbox.Control>
+                              <Checkbox.Indicator />
+                            </Checkbox.Control>
+                            <Checkbox.Label>
+                              <Text
+                                as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
+                                color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "default"}
+                              >
+                                {product.name} - £{(product.price / 100).toFixed(2)}
+                              </Text>
+                            </Checkbox.Label>
+                          </Checkbox.Root>
+                          <HStack>
+                            <IconButton
+                              aria-label="Edit item"
+                              size="sm"
+                              variant="ghost"
+                              onClick={e => {
+                                e.stopPropagation()
+                                // TODO: Implement edit functionality
+                              }}
                             >
-                              {product.name} - £{(product.price / 100).toFixed(2)}
-                            </Text>
-                          </Checkbox.Label>
-                        </Checkbox.Root>
+                              <FiEdit2 />
+                            </IconButton>
+                            <IconButton
+                              aria-label="Delete item"
+                              size="sm"
+                              variant="ghost"
+                              colorScheme="red"
+                              onClick={e => {
+                                e.stopPropagation()
+                                handleDeleteItem(storeItem.store.id, product.id)
+                              }}
+                            >
+                              <FiTrash2 />
+                            </IconButton>
+                          </HStack>
+                        </HStack>
                       ))}
                     </Stack>
                   </Accordion.ItemBody>
