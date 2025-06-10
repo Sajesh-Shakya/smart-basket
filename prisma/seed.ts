@@ -1,5 +1,4 @@
 import { PrismaClient } from "../generated/prisma"
-import { faker } from "@faker-js/faker"
 
 interface Product {
   name: string
@@ -10,24 +9,26 @@ interface Product {
 }
 
 // Stores with data in ./productData
-const stores = ["Aldi", "Tesco", "Waitrose"]
+const stores = [
+  { name: "Aldi", latitude: 51.480247, longitude: -0.194231 },
+  { name: "Tesco", latitude: 51.492867, longitude: -0.201305 },
+  { name: "Waitrose", latitude: 51.494529, longitude: -0.182863 },
+]
 
 export const prisma = new PrismaClient()
 async function main() {
   console.log("Seeding database...")
 
   for (const store of stores) {
-    const { default: products }: { default: Product[] } = await import(`./productData/${store.toLowerCase()}.json`)
+    const { default: products }: { default: Product[] } = await import(`./productData/${store.name.toLowerCase()}.json`)
 
     if (!products) {
-      throw new Error(`Product data for ${store} not found.`)
+      throw new Error(`Product data for ${store.name} not found.`)
     }
 
     await prisma.store.create({
       data: {
-        name: store,
-        latitude: faker.location.latitude(),
-        longitude: faker.location.longitude(),
+        ...store,
         products: {
           create: products.map((product: Product) => ({
             ...product,
