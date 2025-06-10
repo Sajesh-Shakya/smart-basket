@@ -1,4 +1,4 @@
-import { ProductWithStoreName } from "./page"
+import { Product } from "@/../generated/prisma"
 
 import { Box, Card, Flex, Text } from "@chakra-ui/react"
 import { MouseEventHandler } from "react"
@@ -8,7 +8,7 @@ export default function ProductCard({
   onClick,
   selected,
 }: {
-  product: ProductWithStoreName
+  product: Product
   onClick: MouseEventHandler
   selected: boolean
 }) {
@@ -29,9 +29,6 @@ export default function ProductCard({
         </Card.Title>
       </Card.Header>
       <Card.Body pt={0}>
-        <Text fontSize="md" color="gray.fg" fontWeight="semibold">
-          {product.store.name}
-        </Text>
         <Box pt={4}>
           <Flex alignItems="baseline">
             <Text fontSize="xl" fontWeight="bold" mr={2}>

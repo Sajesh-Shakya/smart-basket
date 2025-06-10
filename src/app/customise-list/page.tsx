@@ -12,15 +12,9 @@ import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
 
-export type ProductWithStoreName = Product & {
-  store: {
-    name: string
-  }
-}
-
 type CategoryProducts = {
   category: string
-  products: ProductWithStoreName[]
+  products: Product[]
 }
 
 type SelectedProducts = {
@@ -47,10 +41,14 @@ export default function ShoppingList() {
   // Selected product ID for each category
   const [selectedProducts, setSelectedProducts] = useState<SelectedProducts>({})
 
+  // Store Curretly Selected
+
   // Fetch products for the selected categories
   useEffect(() => {
     const fetchProducts = async () => {
-      setCategoryProducts(await getProducts("Aldi", categories))
+      const products = await getProducts(categories)
+
+      setCategoryProducts(products[1].categoryProducts)
     }
     fetchProducts()
   }, [categories])

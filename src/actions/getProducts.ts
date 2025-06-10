@@ -1,35 +1,57 @@
 "use server"
 
-import { PrismaClient } from "@/../generated/prisma"
+import { PrismaClient, Product } from "@/../generated/prisma"
 
-export default async function getProducts(storeName: string, categories: string[]) {
+interface StoreProduct {
+  store: string
+  categoryProducts: {
+    category: string
+    products: Product[]
+  }[]
+}
+
+export default async function getProducts(categories: string[]): Promise<StoreProduct[]> {
   const prisma = new PrismaClient()
 
+  const stores = await prisma.store.findMany({
+    select: {
+      id: true,
+      name: true,
+    },
+  })
+
   return Promise.all(
-    categories.map(async category => {
-      const products = await prisma.product.findMany({
-        where: {
-          store: {
-            name: storeName,
-          },
-          categories: {
-            some: {
-              name: category,
+    stores.map(async store => {
+      // For each store, get products by category
+      const categoryProducts = await Promise.all(
+        categories.map(async category => {
+          const products = await prisma.product.findMany({
+            where: {
+              storeId: store.id,
+              categories: {
+                some: {
+                  name: category,
+                },
+              },
             },
-          },
-        },
-        include: {
-          store: true,
-        },
-      })
+            orderBy: {
+              price: "asc",
+            },
+            include: {
+              categories: true,
+            },
+          })
+
+          return {
+            category,
+            products,
+          }
+        }),
+      )
+
       return {
-        category,
-        products: products.map(product => ({
-          ...product,
-          store: {
-            name: product.store.name,
-          },
-        })),
+        store: store.name,
+        categoryProducts,
       }
     }),
   )
