@@ -1,0 +1,5365 @@
+[
+  {
+    "name": "Village Bakery Bake at Home White Baguettes",
+    "price": 89,
+    "unit": "1 Each",
+    "pricePerUnit": 45,
+    "categories": ["bread", "baguettes", "white bread", "bake at home", "bakery"]
+  },
+  {
+    "name": "Village Bakery Bake at Home White Rolls",
+    "price": 89,
+    "unit": "1 Each",
+    "pricePerUnit": 22,
+    "categories": ["bread", "rolls", "white rolls", "bake at home", "bakery"]
+  },
+  {
+    "name": "Bon Appetit! Pains au Chocolat",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 19,
+    "categories": ["pastry", "bakery", "chocolate pastry", "pain au chocolat", "breakfast"]
+  },
+  {
+    "name": "Specially Selected Brioche Hot Dog Rolls",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 25,
+    "categories": ["bread", "rolls", "hot dog rolls", "brioche", "bakery"]
+  },
+  {
+    "name": "Village Bakery Belgian Buns 2 Pack",
+    "price": 139,
+    "unit": "1 Each",
+    "pricePerUnit": 70,
+    "categories": ["bakery", "buns", "sweet buns", "belgian buns", "dessert"]
+  },
+  {
+    "name": "Bon Appetit! Strawberry Filled Crepes 6 Pack",
+    "price": 109,
+    "unit": "1 Each",
+    "pricePerUnit": 18,
+    "categories": ["bakery", "crepes", "strawberry", "dessert", "breakfast"]
+  },
+  {
+    "name": "Village Bakery The Honey Soaked Sliced Seeded Bloomer",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 19,
+    "categories": ["bread", "bloomer", "seeded bread", "honey bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Original Bagel Thins",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bread", "bagels", "bagel thins", "bakery"]
+  },
+  {
+    "name": "Village Bakery Sliced White Rolls 12 Pack",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 11,
+    "categories": ["bread", "rolls", "white rolls", "bakery"]
+  },
+  {
+    "name": "Village Bakery The Classic Sliced Malted Bloomer",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 19,
+    "categories": ["bread", "bloomer", "malted bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery The Great Crusty Sliced Tiger Bloomer",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 19,
+    "categories": ["bread", "bloomer", "tiger bread", "crusty bread", "bakery"]
+  },
+  {
+    "name": "Bon Appetit! Croissants",
+    "price": 159,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["pastry", "croissants", "breakfast", "bakery"]
+  },
+  {
+    "name": "Inspired Cuisine Ciabatta Rolls",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 34,
+    "categories": ["bread", "rolls", "ciabatta", "bakery"]
+  },
+  {
+    "name": "Specially Selected Super Seeded Farmhouse Sliced Loaf",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 14,
+    "categories": ["bread", "loaf", "seeded bread", "farmhouse bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Both In One Medium Sliced Loaf",
+    "price": 75,
+    "unit": "100 G",
+    "pricePerUnit": 9,
+    "categories": ["bread", "loaf", "sliced bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Village Bakery White Toastie Sliced Loaf",
+    "price": 75,
+    "unit": "100 G",
+    "pricePerUnit": 9,
+    "categories": ["bread", "loaf", "white bread", "toastie", "bakery"]
+  },
+  {
+    "name": "Village Bakery Wholemeal Sliced Loaf",
+    "price": 75,
+    "unit": "100 G",
+    "pricePerUnit": 9,
+    "categories": ["bread", "loaf", "wholemeal bread", "brown bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Oven Bottom Muffins 4 Pack",
+    "price": 65,
+    "unit": "1 Each",
+    "pricePerUnit": 16,
+    "categories": ["bread", "muffins", "oven bottom muffins", "bakery"]
+  },
+  {
+    "name": "Village Bakery Fruit Loaf",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 29,
+    "categories": ["bread", "loaf", "fruit loaf", "bakery", "sweet bread"]
+  },
+  {
+    "name": "Bilash Plain Naan Breads",
+    "price": 69,
+    "unit": "1 Each",
+    "pricePerUnit": 35,
+    "categories": ["bread", "naan", "indian", "flatbread", "bakery"]
+  },
+  {
+    "name": "Bilash Garlic & Coriander Naan Breads",
+    "price": 69,
+    "unit": "1 Each",
+    "pricePerUnit": 35,
+    "categories": ["bread", "naan", "garlic naan", "indian", "flatbread", "bakery"]
+  },
+  {
+    "name": "Holly Lane Chocolate Chip Cake Bars",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 15,
+    "categories": ["cake", "cake bars", "chocolate chip", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Soft Medium White Sliced Loaf",
+    "price": 74,
+    "unit": "100 G",
+    "pricePerUnit": 9,
+    "categories": ["bread", "loaf", "white bread", "sliced bread", "bakery"]
+  },
+  {
+    "name": "Dairyfine Chocolate Mini Rolls",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 15,
+    "categories": ["cake", "mini rolls", "chocolate", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Crumpets 6 Pack",
+    "price": 45,
+    "unit": "1 Each",
+    "pricePerUnit": 8,
+    "categories": ["bread", "crumpets", "breakfast", "bakery"]
+  },
+  {
+    "name": "Village Bakery White Tortilla Wraps",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 12,
+    "categories": ["bread", "wraps", "tortilla", "white wraps", "bakery"]
+  },
+  {
+    "name": "Village Bakery Lightly Seeded Sliced Loaf",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 10,
+    "categories": ["bread", "loaf", "seeded bread", "sliced bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Original Bagels",
+    "price": 89,
+    "unit": "1 Each",
+    "pricePerUnit": 18,
+    "categories": ["bread", "bagels", "breakfast", "bakery"]
+  },
+  {
+    "name": "Village Bakery Mini White Tortilla Wraps",
+    "price": 79,
+    "unit": "1 Each",
+    "pricePerUnit": 10,
+    "categories": ["bread", "wraps", "tortilla", "mini wraps", "white wraps", "bakery"]
+  },
+  {
+    "name": "Village Bakery Doughnuts Jam Ball 4 Pack",
+    "price": 139,
+    "unit": "1 Each",
+    "pricePerUnit": 35,
+    "categories": ["bakery", "doughnuts", "jam doughnuts", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected Sourdough Crumpets 6 Pack",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 17,
+    "categories": ["bread", "crumpets", "sourdough", "breakfast", "bakery"]
+  },
+  {
+    "name": "Specially Selected Luxury Croissants 4 Pack",
+    "price": 199,
+    "unit": "1 Each",
+    "pricePerUnit": 50,
+    "categories": ["pastry", "croissants", "luxury", "breakfast", "bakery"]
+  },
+  {
+    "name": "Village Bakery Extra Thick White Sliced Loaf",
+    "price": 75,
+    "unit": "100 G",
+    "pricePerUnit": 9,
+    "categories": ["bread", "loaf", "white bread", "thick sliced", "bakery"]
+  },
+  {
+    "name": "Village Bakery Hot Dog Rolls 6 Pack",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 17,
+    "categories": ["bread", "rolls", "hot dog rolls", "bakery"]
+  },
+  {
+    "name": "Holly Lane Angel Cake Slices",
+    "price": 105,
+    "unit": "1 Each",
+    "pricePerUnit": 18,
+    "categories": ["cake", "angel cake", "cake slices", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Caramel Shortcake",
+    "price": 155,
+    "unit": "1 Each",
+    "pricePerUnit": 39,
+    "categories": ["bakery", "shortcake", "caramel", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Cheese Topped Rolls 4 Pack",
+    "price": 139,
+    "unit": "1 Each",
+    "pricePerUnit": 35,
+    "categories": ["bread", "rolls", "cheese rolls", "bakery"]
+  },
+  {
+    "name": "Village Bakery Soft White Farmhouse Sliced Loaf",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": ["bread", "loaf", "white bread", "farmhouse bread", "bakery"]
+  },
+  {
+    "name": "Inspired Cuisine Panini Rolls 4 Pack",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 34,
+    "categories": ["bread", "rolls", "panini", "italian", "bakery"]
+  },
+  {
+    "name": "Holly Lane Party Cakes",
+    "price": 179,
+    "unit": "1 Each",
+    "pricePerUnit": 15,
+    "categories": ["cake", "party cakes", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Tiger Rolls 4 Pack",
+    "price": 115,
+    "unit": "1 Each",
+    "pricePerUnit": 29,
+    "categories": ["bread", "rolls", "tiger rolls", "bakery"]
+  },
+  {
+    "name": "Village Bakery Cinnamon Buns 2 Pack",
+    "price": 139,
+    "unit": "1 Each",
+    "pricePerUnit": 70,
+    "categories": ["bakery", "buns", "cinnamon buns", "sweet buns", "dessert", "breakfast"]
+  },
+  {
+    "name": "Holly Lane Cherry Bakewells 6 Pack",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bakery", "tarts", "cherry bakewells", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Bramley Apple Pies",
+    "price": 129,
+    "unit": "1 Each",
+    "pricePerUnit": 22,
+    "categories": ["bakery", "pies", "apple pies", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Jam Tarts 6 Pack",
+    "price": 89,
+    "unit": "1 Each",
+    "pricePerUnit": 15,
+    "categories": ["bakery", "tarts", "jam tarts", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery So Malty Malt Loaf",
+    "price": 99,
+    "unit": "1 KG",
+    "pricePerUnit": 354,
+    "categories": ["bread", "loaf", "malt loaf", "bakery", "sweet bread"]
+  },
+  {
+    "name": "Bon Appetit! Chocolate Chip Brioche Rolls 8 Pack",
+    "price": 139,
+    "unit": "1 Each",
+    "pricePerUnit": 17,
+    "categories": ["bread", "rolls", "brioche", "chocolate chip", "bakery", "breakfast"]
+  },
+  {
+    "name": "Bon Appetit! Chocolate Filled Crêpes",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 23,
+    "categories": ["bakery", "crepes", "chocolate", "dessert", "breakfast"]
+  },
+  {
+    "name": "Specially Selected Lemon Curd Iced Buns 2 Pack",
+    "price": 179,
+    "unit": "1 Each",
+    "pricePerUnit": 90,
+    "categories": ["bakery", "buns", "iced buns", "lemon curd", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery White Toasting Muffins 4 Pack",
+    "price": 65,
+    "unit": "1 Each",
+    "pricePerUnit": 16,
+    "categories": ["bread", "muffins", "toasting muffins", "breakfast", "bakery"]
+  },
+  {
+    "name": "Village Bakery White Pitta Bread 6 Pack",
+    "price": 50,
+    "unit": "1 Each",
+    "pricePerUnit": 8,
+    "categories": ["bread", "pitta", "white pitta", "flatbread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Wholemeal Pittas 6 Pack",
+    "price": 50,
+    "unit": "1 Each",
+    "pricePerUnit": 8,
+    "categories": ["bread", "pitta", "wholemeal pitta", "brown pitta", "flatbread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Wholemeal Baps 4 Pack",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 19,
+    "categories": ["bread", "baps", "wholemeal baps", "brown baps", "bakery"]
+  },
+  {
+    "name": "Village Bakery Italian Style Metro Rolls 4 Pack",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 34,
+    "categories": ["bread", "rolls", "italian rolls", "metro rolls", "bakery"]
+  },
+  {
+    "name": "Specially Selected Luxury Hot Cross Buns 4 Pack",
+    "price": 129,
+    "unit": "1 Each",
+    "pricePerUnit": 32,
+    "categories": ["bakery", "buns", "hot cross buns", "easter", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Mini Victoria Cakes",
+    "price": 199,
+    "unit": "1 Each",
+    "pricePerUnit": 50,
+    "categories": ["cake", "victoria sponge", "mini cakes", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery High Protein Bagel Thins 4 Pack",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 30,
+    "categories": ["bread", "bagels", "protein", "bagel thins", "healthy", "bakery"]
+  },
+  {
+    "name": "Village Bakery Apple Turnovers",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 37,
+    "categories": ["pastry", "turnovers", "apple", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected Seeded Sourdough Sliced Loaf",
+    "price": 175,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["bread", "loaf", "sourdough", "seeded bread", "bakery"]
+  },
+  {
+    "name": "Specially Selected Wholemeal Seeded Loaf",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 14,
+    "categories": ["bread", "loaf", "wholemeal bread", "seeded bread", "brown bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery Protein Crumpets 2 Pack",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 60,
+    "categories": ["bread", "crumpets", "protein", "breakfast", "healthy", "bakery"]
+  },
+  {
+    "name": "Village Bakery Bake at Home Seeded Dinner Rolls 8 Pack",
+    "price": 195,
+    "unit": "1 Each",
+    "pricePerUnit": 24,
+    "categories": ["bread", "rolls", "dinner rolls", "seeded rolls", "bake at home", "bakery"]
+  },
+  {
+    "name": "Village Bakery Bake at Home White Dinner Rolls 8 Pack",
+    "price": 195,
+    "unit": "1 Each",
+    "pricePerUnit": 24,
+    "categories": ["bread", "rolls", "dinner rolls", "white rolls", "bake at home", "bakery"]
+  },
+  {
+    "name": "Bon Appetit! Chocolate Chip Brioche Swirls",
+    "price": 189,
+    "unit": "1 Each",
+    "pricePerUnit": 32,
+    "categories": ["bakery", "brioche", "chocolate chip", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Bon Appetit! Raisin Brioche Swirls",
+    "price": 189,
+    "unit": "1 Each",
+    "pricePerUnit": 32,
+    "categories": ["bakery", "brioche", "raisin", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Bon Appetit! Sliced Brioche Loaf",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 350,
+    "categories": ["bread", "loaf", "brioche", "sweet bread", "bakery", "breakfast"]
+  },
+  {
+    "name": "Holly Lane Mini Blueberry Muffins 16 Pack",
+    "price": 175,
+    "unit": "1 Each",
+    "pricePerUnit": 11,
+    "categories": ["bakery", "muffins", "blueberry muffins", "mini muffins", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Mini Chocolate Chip Muffins 16 Pack",
+    "price": 175,
+    "unit": "1 Each",
+    "pricePerUnit": 11,
+    "categories": ["bakery", "muffins", "chocolate chip muffins", "mini muffins", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Mini Double Chocolate Muffins 16 Pack",
+    "price": 175,
+    "unit": "1 Each",
+    "pricePerUnit": 11,
+    "categories": ["bakery", "muffins", "chocolate muffins", "mini muffins", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Fruit Tea Loaf",
+    "price": 219,
+    "unit": "1 KG",
+    "pricePerUnit": 447,
+    "categories": ["bakery", "loaf", "tea loaf", "fruit cake", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Irish Whiskey Cake",
+    "price": 219,
+    "unit": "1 KG",
+    "pricePerUnit": 438,
+    "categories": ["cake", "whiskey cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Toasting Waffles 12 Pack",
+    "price": 159,
+    "unit": "1 Each",
+    "pricePerUnit": 13,
+    "categories": ["bakery", "waffles", "toasting waffles", "breakfast"]
+  },
+  {
+    "name": "Holly Lane Blueberry Muffins 4 Pack",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 34,
+    "categories": ["bakery", "muffins", "blueberry muffins", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Chocolate Chunk Muffins 4 Pack",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 34,
+    "categories": ["bakery", "muffins", "chocolate muffins", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Triple Chocolate Muffins 4 Pack",
+    "price": 135,
+    "unit": "1 Each",
+    "pricePerUnit": 34,
+    "categories": ["bakery", "muffins", "chocolate muffins", "triple chocolate", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Medium Sliced White Bread",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 7,
+    "categories": ["bread", "loaf", "white bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Everyday Essentials Medium Sliced Wholemeal Bread",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 7,
+    "categories": ["bread", "loaf", "wholemeal bread", "brown bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Village Bakery Both In One Tortilla Wraps",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 12,
+    "categories": ["bread", "wraps", "tortilla", "both in one", "bakery"]
+  },
+  {
+    "name": "Village Bakery Seeded Tortilla Wraps",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 12,
+    "categories": ["bread", "wraps", "tortilla", "seeded wraps", "bakery"]
+  },
+  {
+    "name": "Village Bakery Soft White Large Baps 4 Pack",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 19,
+    "categories": ["bread", "baps", "white baps", "large baps", "bakery"]
+  },
+  {
+    "name": "Village Bakery White Rolls 6 Pack",
+    "price": 45,
+    "unit": "1 Each",
+    "pricePerUnit": 8,
+    "categories": ["bread", "rolls", "white rolls", "bakery"]
+  },
+  {
+    "name": "Village Bakery Wholemeal Rolls 6 Pack",
+    "price": 45,
+    "unit": "1 Each",
+    "pricePerUnit": 8,
+    "categories": ["bread", "rolls", "wholemeal rolls", "brown rolls", "bakery"]
+  },
+  {
+    "name": "Village Bakery Iced Ring Doughnuts Topped with a Chocolate Sweet Glaze 4 Pack",
+    "price": 115,
+    "unit": "1 Each",
+    "pricePerUnit": 29,
+    "categories": ["bakery", "doughnuts", "chocolate doughnuts", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Iced Ring Doughnuts Topped with a Strawberry Sweet Glaze 4 Pack",
+    "price": 115,
+    "unit": "1 Each",
+    "pricePerUnit": 29,
+    "categories": ["bakery", "doughnuts", "strawberry doughnuts", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected All Butter Scones 4 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 37,
+    "categories": ["bakery", "scones", "butter scones", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected All Butter Sultana Scones 4 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 37,
+    "categories": ["bakery", "scones", "sultana scones", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected Bake At Home Baguettes With Sourdough 2 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 75,
+    "categories": ["bread", "baguettes", "sourdough", "bake at home", "bakery"]
+  },
+  {
+    "name": "Holly Lane Cupcake Party Platter 12 Pack",
+    "price": 479,
+    "unit": "1 Each",
+    "pricePerUnit": 40,
+    "categories": ["bakery", "cupcakes", "party platter", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery The Rustic Wholemeal Sliced Bloomer",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 27,
+    "categories": ["bread", "bloomer", "wholemeal bread", "brown bread", "bakery"]
+  },
+  {
+    "name": "Village Bakery The Great Crusty Sliced Tiger Bloomer",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 27,
+    "categories": ["bread", "bloomer", "tiger bread", "crusty bread", "bakery"]
+  },
+  {
+    "name": "Specially Selected Lemon Iced Doughnuts 4 Pack",
+    "price": 199,
+    "unit": "1 Each",
+    "pricePerUnit": 50,
+    "categories": ["bakery", "doughnuts", "lemon doughnuts", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected Caramel Iced Doughnuts 4 pack",
+    "price": 199,
+    "unit": "1 Each",
+    "pricePerUnit": 50,
+    "categories": ["bakery", "doughnuts", "caramel doughnuts", "dessert", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected White Sourdough Sliced Loaf",
+    "price": 175,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["bread", "loaf", "sourdough", "white sourdough", "bakery"]
+  },
+  {
+    "name": "Specially Selected Dark Rye Sourdough Sliced Loaf",
+    "price": 175,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["bread", "loaf", "sourdough", "rye bread", "dark bread", "bakery"]
+  },
+  {
+    "name": "Specially Selected Sicilian Lemon Swiss Roll",
+    "price": 159,
+    "unit": "1 KG",
+    "pricePerUnit": 578,
+    "categories": ["cake", "swiss roll", "lemon cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected Strawberry & Clotted Cream Flavour Swiss Roll",
+    "price": 159,
+    "unit": "1 KG",
+    "pricePerUnit": 578,
+    "categories": ["cake", "swiss roll", "strawberry", "clotted cream", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Scotch Pancakes 6 Pack",
+    "price": 48,
+    "unit": "1 Each",
+    "pricePerUnit": 8,
+    "categories": ["bakery", "pancakes", "scotch pancakes", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Free From Gluten Free Chocolate Macaroons",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bakery", "macaroons", "gluten free", "chocolate", "dessert", "free from", "sweet treats"]
+  },
+  {
+    "name": "Free From Gluten Free Coconut Macaroons",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bakery", "macaroons", "gluten free", "coconut", "dessert", "free from", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Chocolate Flavour Filled Waffles",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 19,
+    "categories": ["bakery", "waffles", "chocolate waffles", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Dairyfine Chocums Cookies 4 Pack",
+    "price": 145,
+    "unit": "1 Each",
+    "pricePerUnit": 36,
+    "categories": ["biscuits", "cookies", "chocolate cookies", "sweet treats"]
+  },
+  {
+    "name": "Dairyfine Giant Buttons Cookies 4 Pack",
+    "price": 145,
+    "unit": "1 Each",
+    "pricePerUnit": 36,
+    "categories": ["biscuits", "cookies", "chocolate cookies", "sweet treats"]
+  },
+  {
+    "name": "Specially Selected Chocolate Cake",
+    "price": 259,
+    "unit": "1 KG",
+    "pricePerUnit": 627,
+    "categories": ["cake", "chocolate cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Chocolate Chip Flapjack",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 81,
+    "categories": ["bakery", "flapjack", "chocolate chip", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Oaty Flapjack",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 81,
+    "categories": ["bakery", "flapjack", "oats", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery High Protein Banana Pancakes 4 Pack",
+    "price": 129,
+    "unit": "1 Each",
+    "pricePerUnit": 32,
+    "categories": ["bakery", "pancakes", "protein", "banana", "breakfast", "healthy"]
+  },
+  {
+    "name": "Village Bakery Protein Salted Caramel Pancakes 4 Pack",
+    "price": 129,
+    "unit": "1 Each",
+    "pricePerUnit": 32,
+    "categories": ["bakery", "pancakes", "protein", "salted caramel", "breakfast", "healthy"]
+  },
+  {
+    "name": "Village Bakery White Toastie Sliced Loaf",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["bread", "loaf", "white bread", "toastie", "bakery"]
+  },
+  {
+    "name": "Village Bakery Wholemeal Medium Sliced Loaf",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["bread", "loaf", "wholemeal bread", "brown bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Village Bakery Flapjack Mini Bites 20 Pack",
+    "price": 175,
+    "unit": "1 Each",
+    "pricePerUnit": 9,
+    "categories": ["bakery", "flapjack", "mini bites", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Cluster Mini Bites 20 Pack",
+    "price": 175,
+    "unit": "1 Each",
+    "pricePerUnit": 9,
+    "categories": ["bakery", "clusters", "mini bites", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Brownie Mini Bites 20 Pack",
+    "price": 175,
+    "unit": "1 Each",
+    "pricePerUnit": 9,
+    "categories": ["bakery", "brownies", "mini bites", "chocolate", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Double Chocolate Swiss Roll",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 610,
+    "categories": ["cake", "swiss roll", "chocolate cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Raspberry Swiss Roll",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 57,
+    "categories": ["cake", "swiss roll", "raspberry", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Madeira Cake",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 46,
+    "categories": ["cake", "madeira cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Walnut Cake",
+    "price": 129,
+    "unit": "1 KG",
+    "pricePerUnit": 422,
+    "categories": ["cake", "walnut cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Holly Lane Angel Cake",
+    "price": 129,
+    "unit": "1 KG",
+    "pricePerUnit": 516,
+    "categories": ["cake", "angel cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Village Bakery Sliced Plain Burger Buns 6 Pack",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bread", "buns", "burger buns", "bakery"]
+  },
+  {
+    "name": "Village Bakery Smoked Garlic & Parsley Flatbreads 2 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 75,
+    "categories": ["bread", "flatbread", "garlic bread", "parsley", "bakery"]
+  },
+  {
+    "name": "Specially Selected Hot Honey Flatbreads 2 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 75,
+    "categories": ["bread", "flatbread", "honey", "hot honey", "bakery"]
+  },
+  {
+    "name": "Village Bakery High Protein Flame Baked Flatbreads 4 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 37,
+    "categories": ["bread", "flatbread", "protein", "flame baked", "healthy", "bakery"]
+  },
+  {
+    "name": "Dairyfine Chocolate & Caramel Cookies 4 Pack",
+    "price": 145,
+    "unit": "1 Each",
+    "pricePerUnit": 36,
+    "categories": ["biscuits", "cookies", "chocolate", "caramel", "sweet treats"]
+  },
+  {
+    "name": "Dairyfine Triple Chocolate Cookies 4 Pack",
+    "price": 145,
+    "unit": "1 Each",
+    "pricePerUnit": 36,
+    "categories": ["biscuits", "cookies", "chocolate", "triple chocolate", "sweet treats"]
+  },
+  {
+    "name": "Bilash Giant Garlic & Coriander Naan Breads 2 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 75,
+    "categories": ["bread", "naan", "garlic naan", "indian", "giant", "flatbread", "bakery"]
+  },
+  {
+    "name": "Bilash Giant Plain Naan Breads 2 Pack",
+    "price": 149,
+    "unit": "1 Each",
+    "pricePerUnit": 75,
+    "categories": ["bread", "naan", "indian", "giant", "flatbread", "bakery"]
+  },
+  {
+    "name": "Specially Selected Caramelised Red Onion & Extra Mature Cheddar Flatbread",
+    "price": 199,
+    "unit": "1 KG",
+    "pricePerUnit": 765,
+    "categories": ["bread", "flatbread", "red onion", "cheese", "cheddar", "bakery"]
+  },
+  {
+    "name": "Specially Selected Pesto & Mozzarella Flatbread",
+    "price": 199,
+    "unit": "1 KG",
+    "pricePerUnit": 757,
+    "categories": ["bread", "flatbread", "pesto", "cheese", "mozzarella", "bakery"]
+  },
+  {
+    "name": "Specially Selected Mozzarella & Peppadew Piquante Peppers Flatbread",
+    "price": 199,
+    "unit": "1 KG",
+    "pricePerUnit": 760,
+    "categories": ["bread", "flatbread", "mozzarella", "peppers", "cheese", "bakery"]
+  },
+  {
+    "name": "Village Bakery High Protein Tortilla Wraps 6 Pack",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 12,
+    "categories": ["bread", "wraps", "tortilla", "protein", "healthy", "bakery"]
+  },
+  {
+    "name": "Free From Flapjack Slices",
+    "price": 159,
+    "unit": "1 Each",
+    "pricePerUnit": 32,
+    "categories": ["bakery", "flapjack", "gluten free", "free from", "sweet treats"]
+  },
+  {
+    "name": "Everyday Essentials Strawberry & Vanilla Flavour Mini Rolls 6 Pack",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 13,
+    "categories": ["cake", "mini rolls", "strawberry", "vanilla", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Everyday Essentials Chocolate & Vanilla Flavour Mini Rolls 6 Pack",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 13,
+    "categories": ["cake", "mini rolls", "chocolate", "vanilla", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Bon Appetit Milk Brioche Rolls",
+    "price": 159,
+    "unit": "1 Each",
+    "pricePerUnit": 16,
+    "categories": ["bread", "rolls", "brioche", "milk brioche", "breakfast", "bakery"]
+  },
+  {
+    "name": "Hovis Tasty Wholemeal Medium Loaf",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["bread", "loaf", "wholemeal bread", "brown bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Warburtons Medium Sliced Soft White Bread",
+    "price": 140,
+    "unit": "100 G",
+    "pricePerUnit": 18,
+    "categories": ["bread", "loaf", "white bread", "medium sliced", "soft bread", "bakery"]
+  },
+  {
+    "name": "Warburtons Toastie Thick Sliced Soft White Bread",
+    "price": 140,
+    "unit": "100 G",
+    "pricePerUnit": 18,
+    "categories": ["bread", "loaf", "white bread", "thick sliced", "toastie", "bakery"]
+  },
+  {
+    "name": "Warburtons Wholemeal No Added Sugar Sliced Loaf",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["bread", "loaf", "wholemeal bread", "brown bread", "no added sugar", "bakery"]
+  },
+  {
+    "name": "Kingsmill 50/50 Medium Loaf",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 14,
+    "categories": ["bread", "loaf", "50/50 bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Roberts Bakery White Rolls",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 19,
+    "categories": ["bread", "rolls", "white rolls", "bakery"]
+  },
+  {
+    "name": "Roberts Bakery Wholemeal Rolls",
+    "price": 75,
+    "unit": "1 Each",
+    "pricePerUnit": 19,
+    "categories": ["bread", "rolls", "wholemeal rolls", "brown rolls", "bakery"]
+  },
+  {
+    "name": "Peters Craft Bakery Ginger Parkin",
+    "price": 119,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bakery", "parkin", "ginger", "cake", "sweet treats"]
+  },
+  {
+    "name": "Hovis Soft White Medium Sliced Loaf",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["bread", "loaf", "white bread", "medium sliced", "soft bread", "bakery"]
+  },
+  {
+    "name": "Hovis Soft White Thick Sliced Loaf",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["bread", "loaf", "white bread", "thick sliced", "soft bread", "bakery"]
+  },
+  {
+    "name": "Warburtons Crumpets 6 Pack",
+    "price": 79,
+    "unit": "1 Each",
+    "pricePerUnit": 13,
+    "categories": ["bread", "crumpets", "breakfast", "bakery"]
+  },
+  {
+    "name": "Cadbury Chocolate Mini Rolls",
+    "price": 299,
+    "unit": "1 Each",
+    "pricePerUnit": 30,
+    "categories": ["cake", "mini rolls", "chocolate", "cadbury", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Nutoka Cocoa Hazelnut Filled Croissants",
+    "price": 145,
+    "unit": "1 Each",
+    "pricePerUnit": 29,
+    "categories": ["pastry", "croissants", "chocolate", "hazelnut", "breakfast", "bakery"]
+  },
+  {
+    "name": "Mrs Mcgregor's Raspberry Butterfly Cakes",
+    "price": 139,
+    "unit": "1 Each",
+    "pricePerUnit": 23,
+    "categories": ["cake", "butterfly cakes", "raspberry", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Warburtons Toastie Thick Sliced Soft White Bread",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 25,
+    "categories": ["bread", "loaf", "white bread", "thick sliced", "toastie", "bakery"]
+  },
+  {
+    "name": "Warburtons Medium Sliced Wholemeal No Added Sugar Loaf",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 25,
+    "categories": ["bread", "loaf", "wholemeal bread", "brown bread", "no added sugar", "bakery"]
+  },
+  {
+    "name": "Bon Appetit Plain Sugar Waffles",
+    "price": 125,
+    "unit": "1 Each",
+    "pricePerUnit": 25,
+    "categories": ["bakery", "waffles", "sugar waffles", "breakfast", "sweet treats"]
+  },
+  {
+    "name": "Scotts Chocolate Mini Cupcakes 9 Pack",
+    "price": 179,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bakery", "cupcakes", "chocolate", "mini cupcakes", "sweet treats"]
+  },
+  {
+    "name": "Scotts Berry Mini Cupcakes 9 Pack",
+    "price": 179,
+    "unit": "1 Each",
+    "pricePerUnit": 20,
+    "categories": ["bakery", "cupcakes", "berry", "mini cupcakes", "sweet treats"]
+  },
+  {
+    "name": "Cuthbert Caterpillar Cake",
+    "price": 749,
+    "unit": "1 KG",
+    "pricePerUnit": 1198,
+    "categories": ["cake", "celebration cake", "chocolate", "caterpillar cake", "dessert", "bakery", "sweet treats"]
+  },
+  {
+    "name": "Grandessa Squeezy Honey",
+    "price": 219,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["honey", "squeezy honey", "condiments", "breakfast", "sweeteners"]
+  },
+  {
+    "name": "Solesta Sunflower Oil",
+    "price": 199,
+    "unit": "100 ML",
+    "pricePerUnit": 20,
+    "categories": ["oil", "sunflower oil", "cooking oil", "baking"]
+  },
+  {
+    "name": "Specially Selected Olive Oil Extra Virgin",
+    "price": 575,
+    "unit": "100 ML",
+    "pricePerUnit": 115,
+    "categories": ["oil", "olive oil", "extra virgin olive oil", "cooking oil"]
+  },
+  {
+    "name": "Four Seasons Pineapple Slices in Juice",
+    "price": 85,
+    "unit": "1 Kg drained",
+    "pricePerUnit": 333,
+    "categories": ["fruit", "canned fruit", "pineapple", "tinned pineapple"]
+  },
+  {
+    "name": "The Fishmonger Mackerel Fillets in Tomato Sauce",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["fish", "mackerel", "canned fish", "tinned fish", "mackerel fillets"]
+  },
+  {
+    "name": "The Fishmonger Mackerel Fillets in Sunflower Oil",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["fish", "mackerel", "canned fish", "tinned fish", "mackerel fillets"]
+  },
+  {
+    "name": "The Fishmonger Tuna Chunks In Spring Water",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 64,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks"]
+  },
+  {
+    "name": "The Fishmonger Tuna Chunks In Brine",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 64,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks", "brine"]
+  },
+  {
+    "name": "The Fishmonger Tuna Chunks In Brine 4 Pack",
+    "price": 249,
+    "unit": "1 Kg drained",
+    "pricePerUnit": 610,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks", "multipack", "brine"]
+  },
+  {
+    "name": "The Fishmonger Tuna Chunks In Water 4 Pack",
+    "price": 249,
+    "unit": "1 Kg drained",
+    "pricePerUnit": 610,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks", "multipack", "water"]
+  },
+  {
+    "name": "The Fishmonger Tuna chunks in Sunflower oil 4 Pack",
+    "price": 249,
+    "unit": "1 Kg drained",
+    "pricePerUnit": 610,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks", "multipack", "sunflower oil"]
+  },
+  {
+    "name": "The Fishmonger Tuna Chunks In Sunflower Oil",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 64,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks", "sunflower oil"]
+  },
+  {
+    "name": "Everyday Essentials Tuna Chunks In Brine",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 38,
+    "categories": ["fish", "tuna", "canned fish", "tinned fish", "tuna chunks", "brine"]
+  },
+  {
+    "name": "Worldwide Foods Basmati Rice",
+    "price": 179,
+    "unit": "1 KG",
+    "pricePerUnit": 179,
+    "categories": ["rice", "basmati rice", "dried rice", "cooking essentials"]
+  },
+  {
+    "name": "Specially Selected Maple Syrup",
+    "price": 389,
+    "unit": "100 ML",
+    "pricePerUnit": 156,
+    "categories": ["syrup", "maple syrup", "condiments", "breakfast", "sweeteners"]
+  },
+  {
+    "name": "The Fishmonger Sardines In Sunflower Oil",
+    "price": 52,
+    "unit": "100 G",
+    "pricePerUnit": 58,
+    "categories": ["fish", "sardines", "canned fish", "tinned fish", "sunflower oil"]
+  },
+  {
+    "name": "The Fishmonger Sardines in Tomato Sauce",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 39,
+    "categories": ["fish", "sardines", "canned fish", "tinned fish", "tomato sauce"]
+  },
+  {
+    "name": "Four Seasons Supersweet Sweetcorn in Water",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 23,
+    "categories": ["vegetables", "sweetcorn", "canned vegetables", "tinned sweetcorn"]
+  },
+  {
+    "name": "Four Seasons Sweetcorn in Water 4 Pack",
+    "price": 199,
+    "unit": "100 G",
+    "pricePerUnit": 121,
+    "categories": ["vegetables", "sweetcorn", "canned vegetables", "tinned sweetcorn", "multipack"]
+  },
+  {
+    "name": "Cucina Chopped Tomatoes in a Rich Tomato Juice",
+    "price": 47,
+    "unit": "100 G",
+    "pricePerUnit": 12,
+    "categories": [
+      "vegetables",
+      "tomatoes",
+      "chopped tomatoes",
+      "canned vegetables",
+      "tinned tomatoes",
+      "cooking essentials"
+    ]
+  },
+  {
+    "name": "Cucina Chunky Chopped Tomatoes with Herbs in Tomato Juice",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": [
+      "vegetables",
+      "tomatoes",
+      "chopped tomatoes",
+      "chunky",
+      "herbs",
+      "canned vegetables",
+      "tinned tomatoes"
+    ]
+  },
+  {
+    "name": "Everyday Essentials Peeled Plum Tomatoes in Tomato Juice",
+    "price": 45,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": ["vegetables", "tomatoes", "plum tomatoes", "canned vegetables", "tinned tomatoes"]
+  },
+  {
+    "name": "Everyday Essentials Chopped Tomatoes in Tomato Juice",
+    "price": 45,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": [
+      "vegetables",
+      "tomatoes",
+      "chopped tomatoes",
+      "canned vegetables",
+      "tinned tomatoes",
+      "cooking essentials"
+    ]
+  },
+  {
+    "name": "Cucina Peeled Plum Tomatoes in a Rich Tomato Juice",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 12,
+    "categories": ["vegetables", "tomatoes", "plum tomatoes", "canned vegetables", "tinned tomatoes"]
+  },
+  {
+    "name": "Specially Selected Cherry Tomatoes in Rich Tomato Juice",
+    "price": 75,
+    "unit": "100 G",
+    "pricePerUnit": 19,
+    "categories": ["vegetables", "tomatoes", "cherry tomatoes", "canned vegetables", "tinned tomatoes"]
+  },
+  {
+    "name": "Cucina Double Concentrate Tomato Purée",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["tomato puree", "tomato paste", "cooking essentials"]
+  },
+  {
+    "name": "Bramwells Squeezy Real Mayonnaise",
+    "price": 95,
+    "unit": "100 ML",
+    "pricePerUnit": 19,
+    "categories": ["mayonnaise", "squeezy mayonnaise", "condiments"]
+  },
+  {
+    "name": "Snackrite Salted Cashews",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 927,
+    "categories": ["nuts", "cashews", "salted cashews", "snacks"]
+  },
+  {
+    "name": "Everyday Essentials Roasted Salted Cashews",
+    "price": 99,
+    "unit": "1 KG",
+    "pricePerUnit": 792,
+    "categories": ["nuts", "cashews", "salted cashews", "snacks"]
+  },
+  {
+    "name": "Four Seasons Red Kidney Beans in Water",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["beans", "kidney beans", "canned beans", "tinned beans", "pulses"]
+  },
+  {
+    "name": "The Foodie Market Californian Roasted Pistachios",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 875,
+    "categories": ["nuts", "pistachios", "roasted pistachios", "snacks"]
+  },
+  {
+    "name": "Harvest Morn Multigrain Hoops Cereal",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 23,
+    "categories": ["cereal", "multigrain", "breakfast", "hoops cereal"]
+  },
+  {
+    "name": "Dairyfine Titan 6 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 57,
+    "categories": ["chocolate", "chocolate bars", "titan", "multipack", "sweet treats"]
+  },
+  {
+    "name": "Harvest Morn Fruit & Fibre Cereal",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["cereal", "fruit and fibre", "breakfast", "dried fruit"]
+  },
+  {
+    "name": "Dairyfine Racer 6 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 57,
+    "categories": ["chocolate", "chocolate bars", "racer", "multipack", "sweet treats"]
+  },
+  {
+    "name": "The Pantry Sultanas",
+    "price": 105,
+    "unit": "1 KG",
+    "pricePerUnit": 210,
+    "categories": ["dried fruit", "sultanas", "baking", "snacks"]
+  },
+  {
+    "name": "Harvest Morn Cornflakes Cereal",
+    "price": 88,
+    "unit": "100 G",
+    "pricePerUnit": 18,
+    "categories": ["cereal", "cornflakes", "breakfast"]
+  },
+  {
+    "name": "Harvest Morn Honey Nut Crunchy Cornflakes",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["cereal", "honey nut", "cornflakes", "breakfast"]
+  },
+  {
+    "name": "Harvest Morn Bran Flakes",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["cereal", "bran flakes", "breakfast", "fiber"]
+  },
+  {
+    "name": "Harvest Morn Craze Milk Chocolate 375g",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 24,
+    "categories": ["cereal", "chocolate cereal", "breakfast", "sweet cereal"]
+  },
+  {
+    "name": "Everyday Essentials Peach Slices in a Light Syrup",
+    "price": 39,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["fruit", "peaches", "canned fruit", "tinned peaches", "light syrup"]
+  },
+  {
+    "name": "Harvest Morn Benefit Red Fruit",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 36,
+    "categories": ["cereal", "fruit cereal", "breakfast", "red fruit"]
+  },
+  {
+    "name": "Harvest Morn Choco Pillows Cereal",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 23,
+    "categories": ["cereal", "chocolate cereal", "breakfast", "sweet cereal"]
+  },
+  {
+    "name": "The Pantry Raisins",
+    "price": 145,
+    "unit": "1 KG",
+    "pricePerUnit": 290,
+    "categories": ["dried fruit", "raisins", "baking", "snacks"]
+  },
+  {
+    "name": "Dairyfine Jive 5 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 61,
+    "categories": ["chocolate", "chocolate bars", "jive", "multipack", "sweet treats"]
+  },
+  {
+    "name": "Snackrite Dry Roasted Peanuts",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 348,
+    "categories": ["nuts", "peanuts", "dry roasted", "snacks"]
+  },
+  {
+    "name": "Harvest Morn Malted Wheaties Cereal",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["cereal", "malted wheat", "breakfast", "wheaties"]
+  },
+  {
+    "name": "Harvest Morn Bitesize Wheat Shreds",
+    "price": 199,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "wheat", "breakfast", "wheat shreds"]
+  },
+  {
+    "name": "Harvest Morn Crisp Rice Cereal",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 21,
+    "categories": ["cereal", "rice cereal", "breakfast", "crispy rice"]
+  },
+  {
+    "name": "Cucina Spaghetti",
+    "price": 75,
+    "unit": "1 KG",
+    "pricePerUnit": 150,
+    "categories": ["pasta", "spaghetti", "dried pasta", "cooking essentials"]
+  },
+  {
+    "name": "Harvest Morn Low Sugar Choco Rice Cereal",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 21,
+    "categories": ["cereal", "chocolate cereal", "low sugar", "breakfast", "sweet cereal"]
+  },
+  {
+    "name": "Four Seasons Mandarin Oranges in Juice",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 39,
+    "categories": ["fruit", "mandarins", "canned fruit", "tinned fruit"]
+  },
+  {
+    "name": "Worldwide Foods Boil In The Bag Rice 8 Pack",
+    "price": 99,
+    "unit": "1 KG",
+    "pricePerUnit": 198,
+    "categories": ["rice", "boil in the bag", "quick rice", "cooking essentials"]
+  },
+  {
+    "name": "Snackrite Salted Peanuts",
+    "price": 59,
+    "unit": "1 KG",
+    "pricePerUnit": 148,
+    "categories": ["nuts", "peanuts", "salted peanuts", "snacks"]
+  },
+  {
+    "name": "Everyday Essentials Peanuts",
+    "price": 59,
+    "unit": "1 KG",
+    "pricePerUnit": 295,
+    "categories": ["nuts", "peanuts", "snacks"]
+  },
+  {
+    "name": "Everyday Essentials Fruit & Nut Mix",
+    "price": 59,
+    "unit": "1 KG",
+    "pricePerUnit": 295,
+    "categories": ["nuts", "dried fruit", "fruit and nut mix", "snacks"]
+  },
+  {
+    "name": "Worldwide Foods Basmati Rice Pouch",
+    "price": 49,
+    "unit": "1 KG",
+    "pricePerUnit": 196,
+    "categories": ["rice", "basmati rice", "ready to heat", "microwavable", "cooking essentials"]
+  },
+  {
+    "name": "Four Seasons Marrowfat Peas",
+    "price": 39,
+    "unit": "100 G",
+    "pricePerUnit": 13,
+    "categories": ["vegetables", "peas", "marrowfat peas", "canned vegetables", "tinned peas"]
+  },
+  {
+    "name": "Four Seasons New Potatoes in Water",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 25,
+    "categories": ["vegetables", "potatoes", "new potatoes", "canned vegetables", "tinned potatoes"]
+  },
+  {
+    "name": "Specially Selected British Rapeseed Oil",
+    "price": 299,
+    "unit": "100 ML",
+    "pricePerUnit": 60,
+    "categories": ["oil", "rapeseed oil", "cooking oil", "british"]
+  },
+  {
+    "name": "Everyday Essentials Garden Peas in Water",
+    "price": 28,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["vegetables", "peas", "garden peas", "canned vegetables", "tinned peas"]
+  },
+  {
+    "name": "The Deli Green Jalapeños",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 72,
+    "categories": ["vegetables", "jalapeños", "pickled vegetables", "condiments"]
+  },
+  {
+    "name": "Bramwells Corned Beef",
+    "price": 205,
+    "unit": "100 G",
+    "pricePerUnit": 60,
+    "categories": ["meat", "beef", "corned beef", "canned meat", "tinned meat"]
+  },
+  {
+    "name": "Dessert Menu Evaporated Milk",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 14,
+    "categories": ["dairy", "evaporated milk", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "The Fishmonger Red Salmon",
+    "price": 279,
+    "unit": "100 G",
+    "pricePerUnit": 131,
+    "categories": ["fish", "salmon", "red salmon", "canned fish", "tinned fish"]
+  },
+  {
+    "name": "Everyday Essentials Peeled Potatoes in Water",
+    "price": 39,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": ["vegetables", "potatoes", "peeled potatoes", "canned vegetables", "tinned potatoes"]
+  },
+  {
+    "name": "The Deli Balsamic Vinegar of Modena",
+    "price": 159,
+    "unit": "1 L",
+    "pricePerUnit": 318,
+    "categories": ["vinegar", "balsamic vinegar", "condiments"]
+  },
+  {
+    "name": "Worldwide Foods Long Grain Rice Pouch",
+    "price": 49,
+    "unit": "1 KG",
+    "pricePerUnit": 196,
+    "categories": ["rice", "long grain rice", "ready to heat", "microwavable", "cooking essentials"]
+  },
+  {
+    "name": "Worldwide Foods Wholegrain Rice Pouch",
+    "price": 49,
+    "unit": "1 KG",
+    "pricePerUnit": 196,
+    "categories": ["rice", "wholegrain rice", "brown rice", "ready to heat", "microwavable", "cooking essentials"]
+  },
+  {
+    "name": "Cucina Fusilli",
+    "price": 129,
+    "unit": "1 KG",
+    "pricePerUnit": 129,
+    "categories": ["pasta", "fusilli", "dried pasta", "cooking essentials"]
+  },
+  {
+    "name": "Worldwide Foods Mexican Style Rice Pouch",
+    "price": 65,
+    "unit": "1 KG",
+    "pricePerUnit": 260,
+    "categories": ["rice", "mexican rice", "flavored rice", "ready to heat", "microwavable"]
+  },
+  {
+    "name": "Worldwide Foods Vegetable Rice Pouch",
+    "price": 65,
+    "unit": "1 KG",
+    "pricePerUnit": 260,
+    "categories": ["rice", "vegetable rice", "flavored rice", "ready to heat", "microwavable"]
+  },
+  {
+    "name": "Bramwells Bramley Apple Sauce",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 26,
+    "categories": ["sauce", "apple sauce", "bramley apple", "condiments"]
+  },
+  {
+    "name": "Bramwells Cream of Tomato Soup",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["soup", "tomato soup", "cream soup", "canned soup", "tinned soup"]
+  },
+  {
+    "name": "Four Seasons Sliced Carrots in Water",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["vegetables", "carrots", "sliced carrots", "canned vegetables", "tinned carrots"]
+  },
+  {
+    "name": "Bilash Mango Chutney",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 38,
+    "categories": ["chutney", "mango chutney", "indian", "condiments"]
+  },
+  {
+    "name": "Dessert Menu Rice Pudding",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["dessert", "rice pudding", "canned dessert", "tinned pudding"]
+  },
+  {
+    "name": "Asia Specialities Sweet Chilli Sauce",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["sauce", "sweet chilli", "asian", "condiments"]
+  },
+  {
+    "name": "Everyday Essentials Golden Vegetable Rice",
+    "price": 28,
+    "unit": "100 G",
+    "pricePerUnit": 23,
+    "categories": ["rice", "vegetable rice", "flavored rice"]
+  },
+  {
+    "name": "Bramwells Chicken & Mushroom Flavour Snack Noodle",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 77,
+    "categories": ["noodles", "instant noodles", "chicken and mushroom", "quick meals"]
+  },
+  {
+    "name": "Four Seasons Mushy Peas",
+    "price": 35,
+    "unit": "100 G",
+    "pricePerUnit": 12,
+    "categories": ["vegetables", "peas", "mushy peas", "canned vegetables", "tinned peas"]
+  },
+  {
+    "name": "Everyday Essentials Clear Honey",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 23,
+    "categories": ["honey", "clear honey", "condiments", "breakfast", "sweeteners"]
+  },
+  {
+    "name": "Everyday Essentials Rice Pudding",
+    "price": 29,
+    "unit": "100 G",
+    "pricePerUnit": 7,
+    "categories": ["dessert", "rice pudding", "canned dessert", "tinned pudding"]
+  },
+  {
+    "name": "Everyday Essentials Spaghetti",
+    "price": 28,
+    "unit": "1 KG",
+    "pricePerUnit": 56,
+    "categories": ["pasta", "spaghetti", "dried pasta", "cooking essentials"]
+  },
+  {
+    "name": "Bilash Poppadoms",
+    "price": 109,
+    "unit": "1 Each",
+    "pricePerUnit": 14,
+    "categories": ["snacks", "indian", "poppadoms", "crisps"]
+  },
+  {
+    "name": "Everyday Essentials Strawberry Jam",
+    "price": 45,
+    "unit": "100 G",
+    "pricePerUnit": 10,
+    "categories": ["jam", "strawberry jam", "preserves", "breakfast", "spreads"]
+  },
+  {
+    "name": "Bramwells Squeezy Brown Sauce",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 22,
+    "categories": ["sauce", "brown sauce", "condiments", "squeezy sauce"]
+  },
+  {
+    "name": "Bramwells Mint Sauce",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 31,
+    "categories": ["sauce", "mint sauce", "condiments"]
+  },
+  {
+    "name": "Grandessa Squeezy Honey",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["honey", "squeezy honey", "condiments", "breakfast", "sweeteners"]
+  },
+  {
+    "name": "Bramwells Bockwurst Sausages",
+    "price": 229,
+    "unit": "100 G",
+    "pricePerUnit": 64,
+    "categories": ["meat", "sausages", "bockwurst", "canned meat", "tinned sausages"]
+  },
+  {
+    "name": "Solesta Vegetable Oil",
+    "price": 199,
+    "unit": "100 ML",
+    "pricePerUnit": 20,
+    "categories": ["oil", "vegetable oil", "cooking oil", "baking"]
+  },
+  {
+    "name": "Four Seasons Garden Peas in Water",
+    "price": 41,
+    "unit": "100 G",
+    "pricePerUnit": 41,
+    "categories": ["vegetables", "peas", "garden peas", "canned vegetables", "tinned peas"]
+  },
+  {
+    "name": "Cucina Lasagne Sheets",
+    "price": 75,
+    "unit": "1 KG",
+    "pricePerUnit": 150,
+    "categories": ["pasta", "lasagne", "lasagne sheets", "dried pasta", "cooking essentials"]
+  },
+  {
+    "name": "Quixo Sage & Onion Stuffing",
+    "price": 45,
+    "unit": "100 G",
+    "pricePerUnit": 26,
+    "categories": ["stuffing", "sage and onion", "cooking essentials"]
+  },
+  {
+    "name": "Bramwells Sweet Pickle",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 32,
+    "categories": ["pickle", "sweet pickle", "condiments"]
+  },
+  {
+    "name": "Specially Selected Stawberry Conserve",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["jam", "strawberry conserve", "preserves", "breakfast", "spreads"]
+  },
+  {
+    "name": "Grandessa Mighty Yeast Extract",
+    "price": 229,
+    "unit": "100 G",
+    "pricePerUnit": 95,
+    "categories": ["yeast extract", "spreads", "breakfast"]
+  },
+  {
+    "name": "Cucina Macaroni",
+    "price": 72,
+    "unit": "1 KG",
+    "pricePerUnit": 144,
+    "categories": ["pasta", "macaroni", "dried pasta", "cooking essentials"]
+  },
+  {
+    "name": "Grandessa Strawberry Jam",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["jam", "strawberry jam", "preserves", "breakfast", "spreads"]
+  },
+  {
+    "name": "The Foodie Market Organic Apple Cider Vinegar",
+    "price": 209,
+    "unit": "1 L",
+    "pricePerUnit": 418,
+    "categories": ["vinegar", "apple cider vinegar", "organic", "condiments"]
+  },
+  {
+    "name": "Specially Selected Manuka Honey",
+    "price": 439,
+    "unit": "100 G",
+    "pricePerUnit": 195,
+    "categories": ["honey", "manuka honey", "premium honey", "breakfast", "sweeteners"]
+  },
+  {
+    "name": "Worldwide Foods Savoury Chicken Rice Pouch",
+    "price": 65,
+    "unit": "1 KG",
+    "pricePerUnit": 260,
+    "categories": ["rice", "chicken rice", "flavored rice", "ready to heat", "microwavable"]
+  },
+  {
+    "name": "The Fishmonger Anchovy Fillets",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 138,
+    "categories": ["fish", "anchovies", "anchovy fillets", "canned fish", "tinned fish"]
+  },
+  {
+    "name": "Bramwells Dumpling Mix",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 49,
+    "categories": ["baking", "dumpling mix", "cooking essentials"]
+  },
+  {
+    "name": "Kavanagh's Organic Porridge Oats",
+    "price": 219,
+    "unit": "100 G",
+    "pricePerUnit": 22,
+    "categories": ["cereal", "porridge", "oats", "organic", "breakfast"]
+  },
+  {
+    "name": "Worldwide Foods Steamed Basmati Rice",
+    "price": 95,
+    "unit": "1 KG",
+    "pricePerUnit": 339,
+    "categories": ["rice", "basmati rice", "steamed rice", "ready to heat", "microwavable", "cooking essentials"]
+  },
+  {
+    "name": "Asia Specialities Medium Egg Noodles",
+    "price": 95,
+    "unit": "1 KG",
+    "pricePerUnit": 380,
+    "categories": ["noodles", "egg noodles", "asian", "cooking essentials"]
+  },
+  {
+    "name": "Everyday Essentials Porridge Oats",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 9,
+    "categories": ["cereal", "porridge", "oats", "breakfast"]
+  },
+  {
+    "name": "Everyday Essentials Long Grain White Rice",
+    "price": 52,
+    "unit": "1 KG",
+    "pricePerUnit": 52,
+    "categories": ["rice", "long grain rice", "white rice", "cooking essentials"]
+  },
+  {
+    "name": "Harvest Morn Wheat Bisks 36 Pack",
+    "price": 205,
+    "unit": "1 Each",
+    "pricePerUnit": 6,
+    "categories": ["cereal", "wheat biscuits", "breakfast", "fiber"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Digestives",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["biscuits", "chocolate digestives", "milk chocolate", "sweet treats"]
+  },
+  {
+    "name": "Belmont Dark Chocolate Digestives",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["biscuits", "chocolate digestives", "dark chocolate", "sweet treats"]
+  },
+  {
+    "name": "Snackrite Ready Salted Potato Hoops 8 Pack",
+    "price": 155,
+    "unit": "100 G",
+    "pricePerUnit": 78,
+    "categories": ["crisps", "potato hoops", "ready salted", "snacks", "multipack"]
+  },
+  {
+    "name": "Savour Bakes Lightly Salted Savoury Crackers",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["crackers", "savoury crackers", "lightly salted", "snacks"]
+  },
+  {
+    "name": "Belmont Fig Rolls",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 25,
+    "categories": ["biscuits", "fig rolls", "fruit biscuits", "sweet treats"]
+  },
+  {
+    "name": "Belmont Ginger Nuts",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["biscuits", "ginger nuts", "ginger biscuits", "sweet treats"]
+  },
+  {
+    "name": "The Pantry Icing Sugar",
+    "price": 89,
+    "unit": "1 KG",
+    "pricePerUnit": 178,
+    "categories": ["sugar", "icing sugar", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Seal Biscuit Bars 8 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 67,
+    "categories": ["biscuits", "chocolate biscuit bars", "milk chocolate", "sweet treats", "multipack"]
+  },
+  {
+    "name": "Belmont All Butter Shortbread Fingers",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["biscuits", "shortbread", "butter shortbread", "sweet treats"]
+  },
+  {
+    "name": "Belmont Choc Chip Cookies",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["biscuits", "cookies", "chocolate chip", "sweet treats"]
+  },
+  {
+    "name": "Everyday Essentials Tortilla Chips",
+    "price": 57,
+    "unit": "100 G",
+    "pricePerUnit": 29,
+    "categories": ["crisps", "tortilla chips", "snacks"]
+  },
+  {
+    "name": "The Pantry Caster Sugar",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 149,
+    "categories": ["sugar", "caster sugar", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "Belmont Jam & Cream Sandwich",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 37,
+    "categories": ["biscuits", "jam biscuits", "sandwich biscuits", "sweet treats"]
+  },
+  {
+    "name": "The Pantry Plain Flour",
+    "price": 78,
+    "unit": "1 KG",
+    "pricePerUnit": 52,
+    "categories": ["flour", "plain flour", "baking", "cooking essentials"]
+  },
+  {
+    "name": "The Pantry Self Raising Flour",
+    "price": 78,
+    "unit": "1 KG",
+    "pricePerUnit": 52,
+    "categories": ["flour", "self raising flour", "baking", "cooking essentials"]
+  },
+  {
+    "name": "Savour Bakes Cream Crackers",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["crackers", "cream crackers", "snacks"]
+  },
+  {
+    "name": "Belmont Rich Tea Biscuits",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["biscuits", "rich tea biscuits", "sweet treats"]
+  },
+  {
+    "name": "Belmont Digestive Biscuits",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["biscuits", "digestive biscuits", "sweet treats"]
+  },
+  {
+    "name": "The Foodie Market Soft Apricots",
+    "price": 299,
+    "unit": "1 KG",
+    "pricePerUnit": 598,
+    "categories": ["dried fruit", "apricots", "soft apricots", "snacks"]
+  },
+  {
+    "name": "Belmont Crumbly Oaties",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["biscuits", "oat biscuits", "oaties", "sweet treats"]
+  },
+  {
+    "name": "Belmont Jammy Wheels",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 42,
+    "categories": ["biscuits", "jammy wheels", "jam biscuits", "sweet treats"]
+  },
+  {
+    "name": "Belmont Malted Milk Biscuits",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 25,
+    "categories": ["biscuits", "malted milk", "sweet treats"]
+  },
+  {
+    "name": "Snackrite Ready Salted Crisps 6 Pack",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 57,
+    "categories": ["crisps", "ready salted", "potato crisps", "snacks", "multipack"]
+  },
+  {
+    "name": "Belmont Jaffa Cakes",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 42,
+    "categories": ["biscuits", "jaffa cakes", "chocolate orange", "sweet treats"]
+  },
+  {
+    "name": "Snackrite Cheese & Onion Crisps 6 Pack",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["crisps", "cheese and onion", "potato crisps", "snacks", "multipack"]
+  },
+  {
+    "name": "The Pantry Lemon Juice",
+    "price": 55,
+    "unit": "100 ML",
+    "pricePerUnit": 22,
+    "categories": ["lemon juice", "bottled juice", "cooking essentials"]
+  },
+  {
+    "name": "Snackrite Mini Cheese Bakes 7 Pack",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["snacks", "cheese bakes", "savoury snacks", "multipack"]
+  },
+  {
+    "name": "Belmont Bourbon Creams",
+    "price": 43,
+    "unit": "100 G",
+    "pricePerUnit": 22,
+    "categories": ["biscuits", "bourbon creams", "chocolate biscuit", "sweet treats"]
+  },
+  {
+    "name": "The Pantry Demerara Sugar",
+    "price": 109,
+    "unit": "1 KG",
+    "pricePerUnit": 218,
+    "categories": ["sugar", "demerara sugar", "brown sugar", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "Belmont Cookies & Cream",
+    "price": 45,
+    "unit": "100 G",
+    "pricePerUnit": 29,
+    "categories": ["biscuits", "cookies and cream", "sandwich biscuits", "sweet treats"]
+  },
+  {
+    "name": "The Foodie Market Whole Almonds",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 875,
+    "categories": ["nuts", "almonds", "whole almonds", "snacks"]
+  },
+  {
+    "name": "The Foodie Market Walnut Halves",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 875,
+    "categories": ["nuts", "walnuts", "walnut halves", "baking", "snacks"]
+  },
+  {
+    "name": "The Foodie Market Cashew Nuts",
+    "price": 179,
+    "unit": "1 KG",
+    "pricePerUnit": 895,
+    "categories": ["nuts", "cashews", "cashew nuts", "snacks"]
+  },
+  {
+    "name": "The Foodie Market Mixed Nuts",
+    "price": 169,
+    "unit": "1 KG",
+    "pricePerUnit": 845,
+    "categories": ["nuts", "mixed nuts", "snacks"]
+  },
+  {
+    "name": "Belmont Jammie Cart Wheels",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 43,
+    "categories": ["biscuits", "jammy wheels", "jam biscuits", "sweet treats"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Crumbly Oaties",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 33,
+    "categories": ["biscuits", "oat biscuits", "chocolate coated", "milk chocolate", "sweet treats"]
+  },
+  {
+    "name": "Savour Bakes Cheese Thins",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 63,
+    "categories": ["crackers", "cheese crackers", "cheese thins", "savoury snacks"]
+  },
+  {
+    "name": "Savour Bakes Original Grissini Breadsticks",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["breadsticks", "grissini", "savoury snacks"]
+  },
+  {
+    "name": "Belmont Caramelised Biscuits",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 36,
+    "categories": ["biscuits", "caramelised biscuits", "speculoos", "sweet treats"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Takeaway",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 93,
+    "categories": ["biscuits", "chocolate biscuits", "milk chocolate", "sweet treats"]
+  },
+  {
+    "name": "The Pantry Granulated Sugar",
+    "price": 109,
+    "unit": "1 KG",
+    "pricePerUnit": 109,
+    "categories": ["sugar", "granulated sugar", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "Belmont Choco Break 8 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["biscuits", "chocolate wafer", "chocolate break", "sweet treats", "multipack"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Caramel Wafer Bars 8 Pack",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 80,
+    "categories": ["biscuits", "wafer bars", "caramel", "milk chocolate", "sweet treats", "multipack"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Wafer Bars 9 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 78,
+    "categories": ["biscuits", "wafer bars", "milk chocolate", "sweet treats", "multipack"]
+  },
+  {
+    "name": "The Pantry Cocoa Powder",
+    "price": 269,
+    "unit": "10 G",
+    "pricePerUnit": 11,
+    "categories": ["cocoa", "cocoa powder", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "Belmont Jammy Wheel Minis 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["biscuits", "jammy wheels", "mini biscuits", "sweet treats", "multipack"]
+  },
+  {
+    "name": "Belmont Mint Chocolate Seal Bars 6 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 67,
+    "categories": ["biscuits", "chocolate biscuit bars", "mint chocolate", "sweet treats", "multipack"]
+  },
+  {
+    "name": "Specially Selected Gluten Free Meringue Nests 8 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 120,
+    "categories": ["dessert", "meringue", "gluten free", "dessert ingredients"]
+  },
+  {
+    "name": "The Pantry Mini Marshmallows",
+    "price": 135,
+    "unit": "10 G",
+    "pricePerUnit": 8,
+    "categories": ["sweets", "marshmallows", "mini marshmallows", "baking", "dessert ingredients"]
+  },
+  {
+    "name": "Belmont Custard Creams",
+    "price": 45,
+    "unit": "100 G",
+    "pricePerUnit": 15,
+    "categories": ["biscuits", "custard creams", "sandwich biscuits", "sweet treats"]
+  },
+  {
+    "name": "Dominion Mini Gems",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["sweets", "mini gems", "jelly sweets", "sweet treats"]
+  },
+  {
+    "name": "Dominion Fruit Pastilles",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 39,
+    "categories": ["sweets", "fruit pastilles", "jelly sweets", "sweet treats"]
+  },
+  {
+    "name": "Cucina Tomato Passata",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": ["tomato passata", "cooking sauces", "cooking essentials"]
+  },
+  {
+    "name": "Worldwide Foods Easy Cook Long Grain Rice",
+    "price": 125,
+    "unit": "1 KG",
+    "pricePerUnit": 125,
+    "categories": ["rice", "long grain rice", "easy cook rice", "grains"]
+  },
+  {
+    "name": "Cucina Bolognese Pasta Sauce",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 14,
+    "categories": ["pasta sauce", "bolognese sauce", "italian", "sauces"]
+  },
+  {
+    "name": "Belmont Chocolate Chunk Cookies",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 55,
+    "categories": ["cookies", "chocolate cookies", "sweet snacks", "biscuits"]
+  },
+  {
+    "name": "Worldwide Foods Brown Rice",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 139,
+    "categories": ["rice", "brown rice", "grains", "wholegrains"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Malted Milk Biscuits",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 52,
+    "categories": ["biscuits", "chocolate biscuits", "sweet snacks", "malted milk"]
+  },
+  {
+    "name": "The Pantry Madagascan Vanilla Extract",
+    "price": 85,
+    "unit": "100 ML",
+    "pricePerUnit": 224,
+    "categories": ["baking", "vanilla", "extract", "flavoring"]
+  },
+  {
+    "name": "Specially Selected Egg Tagliatelle",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 278,
+    "categories": ["pasta", "tagliatelle", "egg pasta", "italian"]
+  },
+  {
+    "name": "Harvest Morn Frosted Flakes Cereal",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["cereal", "breakfast", "frosted flakes", "sweet cereal"]
+  },
+  {
+    "name": "The Pantry Strong White Bread Flour",
+    "price": 109,
+    "unit": "1 KG",
+    "pricePerUnit": 73,
+    "categories": ["flour", "bread flour", "baking", "white flour"]
+  },
+  {
+    "name": "Everyday Essentials Chocolate Hazelnut Spread",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 29,
+    "categories": ["spread", "chocolate spread", "hazelnut spread", "sweet spread"]
+  },
+  {
+    "name": "Solesta Extra Virgin Olive Oil",
+    "price": 649,
+    "unit": "100 ML",
+    "pricePerUnit": 65,
+    "categories": ["oil", "olive oil", "extra virgin olive oil", "cooking oil"]
+  },
+  {
+    "name": "Bramwells Reduced Salt & Sugar Ketchup",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 17,
+    "categories": ["ketchup", "condiments", "reduced salt", "tomato sauce"]
+  },
+  {
+    "name": "Dominion Flix & Mix",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["sweets", "candy", "confectionery", "mixed sweets"]
+  },
+  {
+    "name": "The Deli Pickled Pink Onions",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 63,
+    "categories": ["pickles", "onions", "pickled onions", "condiments"]
+  },
+  {
+    "name": "Asia Specialities Sriracha Sauce",
+    "price": 199,
+    "unit": "100 ML",
+    "pricePerUnit": 44,
+    "categories": ["hot sauce", "sriracha", "spicy sauce", "asian sauce", "condiments"]
+  },
+  {
+    "name": "Choceur Dark Hazelnut Chocolate",
+    "price": 219,
+    "unit": "100 G",
+    "pricePerUnit": 110,
+    "categories": ["chocolate", "dark chocolate", "hazelnut", "confectionery"]
+  },
+  {
+    "name": "Harvest Morn No Added Sugar Swiss Style Muesli",
+    "price": 245,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["cereal", "muesli", "breakfast", "no added sugar", "swiss style"]
+  },
+  {
+    "name": "Bramwells Beef & Tomato Flavour Snack Noodles Pot",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 77,
+    "categories": ["instant noodles", "snack pot", "beef flavor", "quick meal"]
+  },
+  {
+    "name": "Bramwells Spicy Curry Flavour Snack Noodles Pot",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 77,
+    "categories": ["instant noodles", "snack pot", "curry flavor", "spicy", "quick meal"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Crunchy Clusters Cereal",
+    "price": 199,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "breakfast", "chocolate cereal", "crunchy clusters"]
+  },
+  {
+    "name": "Harvest Morn Honey & Nut Crunchy Clusters Cereal",
+    "price": 199,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "breakfast", "honey nut cereal", "crunchy clusters"]
+  },
+  {
+    "name": "Quixo Reduced Salt Gravy Granules",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 36,
+    "categories": ["gravy", "gravy granules", "reduced salt", "cooking ingredients"]
+  },
+  {
+    "name": "Quixo Standard Gravy Granules",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 36,
+    "categories": ["gravy", "gravy granules", "cooking ingredients"]
+  },
+  {
+    "name": "Specially Selected Bolognese Pasta Sauce with Vino Chianti PDO*",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["pasta sauce", "bolognese sauce", "premium sauce", "italian", "chianti wine sauce"]
+  },
+  {
+    "name": "Specially Selected Hot & Spicy Cherry Tomato & Chilli Pasta Sauce",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["pasta sauce", "spicy sauce", "tomato sauce", "chilli sauce", "italian"]
+  },
+  {
+    "name": "Specially Selected Full & Smoky Cherry Tomato & Pancetta Pasta Sauce",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["pasta sauce", "tomato sauce", "smoky sauce", "pancetta sauce", "italian"]
+  },
+  {
+    "name": "Asia Specialities Sweet & Sour Cooking Sauce",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["cooking sauce", "sweet and sour", "asian sauce", "stir fry sauce"]
+  },
+  {
+    "name": "Asia Specialities Chinese Style Curry Cooking Sauce",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["cooking sauce", "curry sauce", "chinese sauce", "asian sauce"]
+  },
+  {
+    "name": "Snackrite Hot Salsa Dips",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["dips", "salsa", "hot salsa", "mexican", "condiments"]
+  },
+  {
+    "name": "Snackrite Mild Salsa Dip",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["dips", "salsa", "mild salsa", "mexican", "condiments"]
+  },
+  {
+    "name": "Snackrite Sour Cream Dip",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 32,
+    "categories": ["dips", "sour cream", "condiments"]
+  },
+  {
+    "name": "Grandessa Fine Cut Orange Marmalade",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 19,
+    "categories": ["marmalade", "orange marmalade", "fine cut marmalade", "spreads", "preserves"]
+  },
+  {
+    "name": "Grandessa Thick Cut Orange Marmalade",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 19,
+    "categories": ["marmalade", "orange marmalade", "thick cut marmalade", "spreads", "preserves"]
+  },
+  {
+    "name": "Worldwide Foods Red & White Quinoa Pouch",
+    "price": 105,
+    "unit": "1 KG",
+    "pricePerUnit": 420,
+    "categories": ["quinoa", "red quinoa", "white quinoa", "grains", "ready to heat"]
+  },
+  {
+    "name": "Worldwide Foods Cajun Quinoa Pouch",
+    "price": 105,
+    "unit": "1 KG",
+    "pricePerUnit": 477,
+    "categories": ["quinoa", "cajun", "flavored quinoa", "grains", "ready to heat"]
+  },
+  {
+    "name": "Harvest Morn Strawberry Filled Soft Bakes 5 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 60,
+    "categories": ["biscuits", "soft bakes", "strawberry biscuits", "sweet snacks"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Chip Soft Bakes 5 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 60,
+    "categories": ["biscuits", "soft bakes", "chocolate chip biscuits", "sweet snacks"]
+  },
+  {
+    "name": "Harvest Morn Choco Hazelnut Flavour Filled Soft Bakes 5 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 60,
+    "categories": ["biscuits", "soft bakes", "chocolate hazelnut biscuits", "sweet snacks"]
+  },
+  {
+    "name": "Bramwells Chicken in White Sauce",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 47,
+    "categories": ["tinned food", "ready meal", "chicken", "white sauce"]
+  },
+  {
+    "name": "Bramwells Chilli Con Carne",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 47,
+    "categories": ["tinned food", "ready meal", "chilli con carne", "mexican"]
+  },
+  {
+    "name": "Bramwells Minced Beef & Onion",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["tinned food", "ready meal", "minced beef", "beef"]
+  },
+  {
+    "name": "Bramwells Classic Irish Stew",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["tinned food", "ready meal", "irish stew", "stew"]
+  },
+  {
+    "name": "Worldwide Foods Special Mixed Pepper Rice Pouch",
+    "price": 89,
+    "unit": "1 KG",
+    "pricePerUnit": 356,
+    "categories": ["rice", "flavored rice", "mixed pepper", "ready to heat"]
+  },
+  {
+    "name": "Worldwide Foods Special Coconut Rice Pouch",
+    "price": 89,
+    "unit": "1 KG",
+    "pricePerUnit": 356,
+    "categories": ["rice", "flavored rice", "coconut rice", "ready to heat"]
+  },
+  {
+    "name": "Specially Selected Orange Blossom Squeezy Honey",
+    "price": 249,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["honey", "orange blossom honey", "squeezy honey", "sweeteners"]
+  },
+  {
+    "name": "Specially Selected Spanish Forest Squeezy Honey",
+    "price": 249,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["honey", "spanish forest honey", "squeezy honey", "sweeteners"]
+  },
+  {
+    "name": "Specially Selected Acacia Squeezy Honey",
+    "price": 249,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["honey", "acacia honey", "squeezy honey", "sweeteners"]
+  },
+  {
+    "name": "Specially Selected Pink Himalayan Rock Salt",
+    "price": 199,
+    "unit": "10 G",
+    "pricePerUnit": 18,
+    "categories": ["salt", "rock salt", "pink himalayan salt", "seasoning"]
+  },
+  {
+    "name": "Specially Selected Rainbow Peppercorns",
+    "price": 199,
+    "unit": "10 G",
+    "pricePerUnit": 50,
+    "categories": ["pepper", "peppercorns", "rainbow peppercorns", "seasoning"]
+  },
+  {
+    "name": "Asia Specialities Hoisin Sauce",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 47,
+    "categories": ["sauce", "asian sauce", "hoisin sauce", "condiments"]
+  },
+  {
+    "name": "Asia Specialities Satay Sauce",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 51,
+    "categories": ["sauce", "asian sauce", "satay sauce", "peanut sauce", "condiments"]
+  },
+  {
+    "name": "Asia Specialities Teriyaki Sauce",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 49,
+    "categories": ["sauce", "asian sauce", "teriyaki sauce", "japanese sauce", "condiments"]
+  },
+  {
+    "name": "Dessert Menu Strawberry Flavour Jelly",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 89,
+    "categories": ["dessert", "jelly", "strawberry jelly", "sweet treats"]
+  },
+  {
+    "name": "Dessert Menu Raspberry Flavour Jelly",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 89,
+    "categories": ["dessert", "jelly", "raspberry jelly", "sweet treats"]
+  },
+  {
+    "name": "Dessert Menu Orange Flavour Jelly",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 89,
+    "categories": ["dessert", "jelly", "orange jelly", "sweet treats"]
+  },
+  {
+    "name": "Harvest Morn Apricot Fruit Wheats Cereal",
+    "price": 165,
+    "unit": "100 G",
+    "pricePerUnit": 33,
+    "categories": ["cereal", "breakfast", "fruit wheats", "apricot cereal"]
+  },
+  {
+    "name": "Harvest Morn Blueberry Fruit Wheats",
+    "price": 165,
+    "unit": "100 G",
+    "pricePerUnit": 33,
+    "categories": ["cereal", "breakfast", "fruit wheats", "blueberry", "whole grain"]
+  },
+  {
+    "name": "Cucina Basil Pesto",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 52,
+    "categories": ["pesto", "pasta sauce", "italian", "basil", "condiments"]
+  },
+  {
+    "name": "Cucina Sun-dried Tomato Pesto",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 52,
+    "categories": ["pesto", "pasta sauce", "italian", "tomato", "sun-dried tomato", "condiments"]
+  },
+  {
+    "name": "Specially Selected Pesto Alla Genovese",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["pesto", "pasta sauce", "italian", "premium", "genovese", "condiments"]
+  },
+  {
+    "name": "Specially Selected Pesto Rosso",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["pesto", "pasta sauce", "italian", "premium", "red pesto", "condiments"]
+  },
+  {
+    "name": "Solesta Spray Light Sunflower Oil",
+    "price": 139,
+    "unit": "1 L",
+    "pricePerUnit": 732,
+    "categories": ["oil", "cooking oil", "sunflower oil", "spray oil", "light oil"]
+  },
+  {
+    "name": "Solesta Spray Light Olive Oil",
+    "price": 139,
+    "unit": "1 L",
+    "pricePerUnit": 732,
+    "categories": ["oil", "cooking oil", "olive oil", "spray oil", "light olive oil"]
+  },
+  {
+    "name": "Free From Gluten Free Spaghetti",
+    "price": 65,
+    "unit": "1 KG",
+    "pricePerUnit": 130,
+    "categories": ["pasta", "spaghetti", "gluten free", "free from", "italian"]
+  },
+  {
+    "name": "Free From Glutenfree Fusilli",
+    "price": 65,
+    "unit": "1 KG",
+    "pricePerUnit": 130,
+    "categories": ["pasta", "fusilli", "gluten free", "free from", "italian"]
+  },
+  {
+    "name": "Cucina Wholewheat Spaghetti",
+    "price": 75,
+    "unit": "1 KG",
+    "pricePerUnit": 150,
+    "categories": ["pasta", "spaghetti", "wholewheat", "whole grain", "italian"]
+  },
+  {
+    "name": "Cucina Wholewheat Fusilli",
+    "price": 75,
+    "unit": "1 KG",
+    "pricePerUnit": 150,
+    "categories": ["pasta", "fusilli", "wholewheat", "whole grain", "italian"]
+  },
+  {
+    "name": "Asia Specialities Sweet Chilli & Garlic Stir Fry Sauce",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 46,
+    "categories": ["sauce", "stir fry sauce", "sweet chilli", "garlic", "asian", "cooking sauce"]
+  },
+  {
+    "name": "Asia Specialities Chow Mein Stir Fry Sauce",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 46,
+    "categories": ["sauce", "stir fry sauce", "chow mein", "chinese", "asian", "cooking sauce"]
+  },
+  {
+    "name": "Asia Specialities Sweet & Sour Stir Fry Sauce",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 46,
+    "categories": ["sauce", "stir fry sauce", "sweet and sour", "chinese", "asian", "cooking sauce"]
+  },
+  {
+    "name": "Asia Specialities Teriyaki Stir Fry Sauce",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 46,
+    "categories": ["sauce", "stir fry sauce", "teriyaki", "japanese", "asian", "cooking sauce"]
+  },
+  {
+    "name": "The Deli Cider Vinegar",
+    "price": 165,
+    "unit": "1 L",
+    "pricePerUnit": 330,
+    "categories": ["vinegar", "cider vinegar", "condiments", "cooking ingredients"]
+  },
+  {
+    "name": "The Deli Red Wine Vinegar",
+    "price": 165,
+    "unit": "1 L",
+    "pricePerUnit": 330,
+    "categories": ["vinegar", "red wine vinegar", "condiments", "cooking ingredients"]
+  },
+  {
+    "name": "The Deli White Wine Vinegar",
+    "price": 165,
+    "unit": "1 L",
+    "pricePerUnit": 330,
+    "categories": ["vinegar", "white wine vinegar", "condiments", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells BBQ Marinade Sachets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 157,
+    "categories": ["marinade", "bbq", "barbecue", "sachets", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells Peri Peri Marinade Sachets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 157,
+    "categories": ["marinade", "peri peri", "spicy", "sachets", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells Salt & Pepper Marinade Sachets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 157,
+    "categories": ["marinade", "salt and pepper", "sachets", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells Medium Peri Peri Sauce & Marinade",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 49,
+    "categories": ["sauce", "marinade", "peri peri", "medium spice", "condiments"]
+  },
+  {
+    "name": "Bramwells Lemon & Herb Peri Peri Sauce & Marinade",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 49,
+    "categories": ["sauce", "marinade", "peri peri", "lemon and herb", "condiments"]
+  },
+  {
+    "name": "Bramwells Hot Peri Peri Sauce & Marinade",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 49,
+    "categories": ["sauce", "marinade", "peri peri", "hot sauce", "spicy", "condiments"]
+  },
+  {
+    "name": "Bramwells Garlic Peri Peri Sauce & Marinade",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 49,
+    "categories": ["sauce", "marinade", "peri peri", "garlic", "condiments"]
+  },
+  {
+    "name": "Bramwells Carrot & Coriander Soup",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["soup", "carrot soup", "coriander", "vegetarian", "ready meal"]
+  },
+  {
+    "name": "Bramwells Chicken & Noodle Soup",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 16,
+    "categories": ["soup", "chicken soup", "noodle soup", "ready meal"]
+  },
+  {
+    "name": "Snackrite Smokehouse BBQ Snack Mix",
+    "price": 119,
+    "unit": "1 KG",
+    "pricePerUnit": 992,
+    "categories": ["snacks", "snack mix", "bbq flavor", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Thai Style Sriracha Flavour Snack Mix",
+    "price": 119,
+    "unit": "1 KG",
+    "pricePerUnit": 992,
+    "categories": ["snacks", "snack mix", "sriracha", "thai", "spicy", "savory snacks"]
+  },
+  {
+    "name": "The Pantry Sucralose Granulated Sweetener",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 92,
+    "categories": ["sweetener", "sugar alternative", "sucralose", "baking", "low calorie"]
+  },
+  {
+    "name": "The Pantry Aspartame Granulated Sweetener",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 92,
+    "categories": ["sweetener", "sugar alternative", "aspartame", "baking", "low calorie"]
+  },
+  {
+    "name": "Snackrite Deltas Cool Tortilla Chips",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["chips", "tortilla chips", "cool flavor", "snacks", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Deltas Chilli Flavour Tortilla Chips",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["chips", "tortilla chips", "chilli flavor", "spicy", "snacks", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Deltas Tangy Cheese Tortilla Chips",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["chips", "tortilla chips", "cheese flavor", "snacks", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Deltas Salted Tortilla Chips",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["chips", "tortilla chips", "salted", "snacks", "savory snacks"]
+  },
+  {
+    "name": "Belmont Dark Chocolate Butter Biscuits",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 111,
+    "categories": ["biscuits", "chocolate biscuits", "dark chocolate", "sweet snacks", "cookies"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Butter Biscuits",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 111,
+    "categories": ["biscuits", "chocolate biscuits", "milk chocolate", "sweet snacks", "cookies"]
+  },
+  {
+    "name": "Savour Bakes Multigrain Crackers",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["crackers", "multigrain", "savory snacks", "whole grain"]
+  },
+  {
+    "name": "Savour Bakes Wheat Multigrain Crackers",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["crackers", "wheat", "multigrain", "savory snacks", "whole grain"]
+  },
+  {
+    "name": "Specially Selected Gourmet Sea Salt Savoury Crackers",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 48,
+    "categories": ["crackers", "gourmet", "sea salt", "savory snacks", "premium"]
+  },
+  {
+    "name": "Specially Selected Gourmet Rosemary Savoury Crackers",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 48,
+    "categories": ["crackers", "gourmet", "rosemary", "savory snacks", "premium", "herbs"]
+  },
+  {
+    "name": "Specially Selected Gourmet Black Pepper Savoury Crackers",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 48,
+    "categories": ["crackers", "gourmet", "black pepper", "savory snacks", "premium"]
+  },
+  {
+    "name": "The Pantry Milk Chocolate Chips",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["baking", "chocolate chips", "milk chocolate", "baking ingredients"]
+  },
+  {
+    "name": "Specially Selected Quadruple Chocolate Cookies",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["cookies", "chocolate cookies", "premium", "sweet snacks"]
+  },
+  {
+    "name": "Specially Selected Chocolate & Salted Caramel Cookies",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["cookies", "chocolate", "salted caramel", "premium", "sweet snacks"]
+  },
+  {
+    "name": "Specially Selected Stem Ginger Cookies",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["cookies", "ginger cookies", "stem ginger", "premium", "sweet snacks"]
+  },
+  {
+    "name": "Snackrite Ready Salted Ridged Lights Crisps 6 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 86,
+    "categories": ["crisps", "potato chips", "salted", "ridged", "light", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Cheese Flavour Curlers 10 Pack",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 93,
+    "categories": ["snacks", "corn snacks", "cheese flavor", "curlers", "multipack"]
+  },
+  {
+    "name": "Snackrite Cheese Flavour Cheezios 10 Pack",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 80,
+    "categories": ["snacks", "corn snacks", "cheese flavor", "cheezios", "multipack"]
+  },
+  {
+    "name": "Snackrite Monster Claws Multipack 10 Pack",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 80,
+    "categories": ["snacks", "corn snacks", "monster claws", "kids snacks", "multipack"]
+  },
+  {
+    "name": "Savour Bakes Multi-Seed Flatbread Thins",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 95,
+    "categories": ["flatbread", "thins", "multi-seed", "bread", "savory snacks"]
+  },
+  {
+    "name": "Savour Bakes Cheddar & Cracked Black Pepper Flatbread Thins",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 95,
+    "categories": ["flatbread", "thins", "cheddar", "black pepper", "savory snacks", "cheese"]
+  },
+  {
+    "name": "Savour Bakes Rosemary & Sea Salt Flatbread Thins",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 95,
+    "categories": ["flatbread", "thins", "rosemary", "sea salt", "savory snacks", "herbs"]
+  },
+  {
+    "name": "Belmont Groovy Biscuit Bars 6 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 92,
+    "categories": ["biscuits", "biscuit bars", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Banana Chips",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 604,
+    "categories": ["dried fruit", "banana chips", "snacks", "healthy snacks"]
+  },
+  {
+    "name": "The Foodie Market Dried Mango",
+    "price": 139,
+    "unit": "1 KG",
+    "pricePerUnit": 1390,
+    "categories": ["dried fruit", "dried mango", "snacks", "healthy snacks"]
+  },
+  {
+    "name": "The Foodie Market Sweet Chilli Multigrain Waves 6 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 86,
+    "categories": ["chips", "multigrain", "sweet chilli", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sour Cream & Black Pepper Multigrain Waves 6 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 86,
+    "categories": ["chips", "multigrain", "sour cream", "black pepper", "snacks", "multipack"]
+  },
+  {
+    "name": "The Pantry Aspartame Sweetener Tablets 300 Pack",
+    "price": 65,
+    "unit": "1 Pack",
+    "pricePerUnit": 65,
+    "categories": ["sweetener", "aspartame", "tablets", "sugar alternative", "low calorie"]
+  },
+  {
+    "name": "The Pantry Stevia Sweetener Tablets 100 Pack",
+    "price": 65,
+    "unit": "1 Pack",
+    "pricePerUnit": 65,
+    "categories": ["sweetener", "stevia", "tablets", "sugar alternative", "natural sweetener", "low calorie"]
+  },
+  {
+    "name": "The Pantry Sucralose Sweetener Tablets 300 Pack",
+    "price": 65,
+    "unit": "1 Pack",
+    "pricePerUnit": 65,
+    "categories": ["sweetener", "sucralose", "tablets", "sugar alternative", "low calorie"]
+  },
+  {
+    "name": "Snackrite Prawn Crackers",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 119,
+    "categories": ["crackers", "prawn crackers", "asian snacks", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Mini Poppadoms",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 140,
+    "categories": ["poppadoms", "indian snacks", "savory snacks", "mini snacks"]
+  },
+  {
+    "name": "The Foodie Market Whole Chia Seeds",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 745,
+    "categories": ["seeds", "chia seeds", "superfoods", "health foods", "baking ingredients"]
+  },
+  {
+    "name": "The Foodie Market Flaxseed",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 745,
+    "categories": ["seeds", "flaxseed", "superfoods", "health foods", "baking ingredients"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Viennese Fingers",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["biscuits", "viennese fingers", "chocolate biscuits", "sweet snacks"]
+  },
+  {
+    "name": "Belmont Jam & Cream Viennese Fingers",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["biscuits", "viennese fingers", "jam biscuits", "cream biscuits", "sweet snacks"]
+  },
+  {
+    "name": "Snackrite Perfections Roast Chicken & Thyme Crisps",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["crisps", "potato chips", "roast chicken", "thyme", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Perfections Thai Sweet Chilli Crisps",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["crisps", "potato chips", "thai", "sweet chilli", "savory snacks"]
+  },
+  {
+    "name": "Specially Selected Lightly Sea Salted Hand Cooked Crisps 6 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["crisps", "potato chips", "sea salt", "hand cooked", "premium", "multipack"]
+  },
+  {
+    "name": "Specially Selected Mature Cheddar & Red Onion Hand Cooked Crisps 6 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["crisps", "potato chips", "cheddar", "red onion", "hand cooked", "premium", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Strawberry Fruit Rolls Multipack",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 185,
+    "categories": ["fruit snacks", "fruit rolls", "strawberry", "kids snacks", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Raspberry Fruit Rolls Multipack",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 185,
+    "categories": ["fruit snacks", "fruit rolls", "raspberry", "kids snacks", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Blackcurrant Fruit Rolls Multipack",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 185,
+    "categories": ["fruit snacks", "fruit rolls", "blackcurrant", "kids snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sweet Popcorn Share Bag",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 90,
+    "categories": ["popcorn", "sweet popcorn", "snacks", "sharing size"]
+  },
+  {
+    "name": "Snackrite Sweet & Salty Popcorn Share Bag",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 90,
+    "categories": ["popcorn", "sweet and salty", "snacks", "sharing size"]
+  },
+  {
+    "name": "Snackrite Fully Loaded Jalapeño Peanuts",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 745,
+    "categories": ["nuts", "peanuts", "jalapeno", "spicy snacks", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Fully Loaded Buffalo Wing Peanuts",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 745,
+    "categories": ["nuts", "peanuts", "buffalo wing", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Fully Loaded Salt & Vinegar Peanuts",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 745,
+    "categories": ["nuts", "peanuts", "salt and vinegar", "savory snacks"]
+  },
+  {
+    "name": "The Pantry White Cooking Chocolate",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["chocolate", "white chocolate", "cooking chocolate", "baking ingredients"]
+  },
+  {
+    "name": "The Pantry Milk Cooking Chocolate",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["chocolate", "milk chocolate", "cooking chocolate", "baking ingredients"]
+  },
+  {
+    "name": "The Pantry Dark Cooking Chocolate",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["chocolate", "dark chocolate", "cooking chocolate", "baking ingredients"]
+  },
+  {
+    "name": "Belmont Triple Chocolate Cookies",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 55,
+    "categories": ["cookies", "chocolate cookies", "triple chocolate", "sweet snacks"]
+  },
+  {
+    "name": "Belmont White Chocolate Cookies",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 55,
+    "categories": ["cookies", "white chocolate", "sweet snacks"]
+  },
+  {
+    "name": "Snackrite BBQ Lentil Chips",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 140,
+    "categories": ["chips", "lentil chips", "bbq", "savory snacks", "healthier snacks"]
+  },
+  {
+    "name": "Snackrite Lentil Chips",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 140,
+    "categories": ["chips", "lentil chips", "savory snacks", "healthier snacks"]
+  },
+  {
+    "name": "The Pantry Baking Powder",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 33,
+    "categories": ["baking", "baking powder", "raising agent", "baking ingredients"]
+  },
+  {
+    "name": "The Pantry Bicarbonate Of Soda",
+    "price": 65,
+    "unit": "100 G",
+    "pricePerUnit": 33,
+    "categories": ["baking", "bicarbonate of soda", "raising agent", "baking ingredients"]
+  },
+  {
+    "name": "Savour Bakes Garlic & Herb Cracker Sharing Tub",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 48,
+    "categories": ["crackers", "garlic", "herb", "savory snacks", "sharing size"]
+  },
+  {
+    "name": "Savour Bakes Cheese Cracker Sharing Tub",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 48,
+    "categories": ["crackers", "cheese", "savory snacks", "sharing size"]
+  },
+  {
+    "name": "Snackrite Cheese Flavour Baked Cheezios Share Bag",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["snacks", "corn snacks", "cheese flavor", "cheezios", "sharing size"]
+  },
+  {
+    "name": "Snackrite Onion Rings Share Bag",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["snacks", "onion rings", "savory snacks", "sharing size"]
+  },
+  {
+    "name": "Belmont Chocolate Wacko Biscuit Bars 9 Pack",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 74,
+    "categories": ["biscuits", "chocolate", "biscuit bars", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "Belmont Caramel Wacko Biscuit Bars 9 Pack",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 74,
+    "categories": ["biscuits", "caramel", "biscuit bars", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "The Pantry Dark Brown Soft Sugar",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 22,
+    "categories": ["sugar", "dark brown sugar", "baking", "baking ingredients"]
+  },
+  {
+    "name": "The Pantry Light Brown Soft Sugar",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 22,
+    "categories": ["sugar", "light brown sugar", "baking", "baking ingredients"]
+  },
+  {
+    "name": "The Foodie Market Yogurt Coated Raisins",
+    "price": 169,
+    "unit": "1 KG",
+    "pricePerUnit": 1352,
+    "categories": ["snacks", "dried fruit", "yogurt coated", "raisins", "sweet snacks"]
+  },
+  {
+    "name": "The Foodie Market Strawberry Yogurt Bites",
+    "price": 169,
+    "unit": "1 KG",
+    "pricePerUnit": 1352,
+    "categories": ["snacks", "yogurt coated", "strawberry", "sweet snacks"]
+  },
+  {
+    "name": "Specially Selected Lightly Sea Salted Crinkle Cut Crisps",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "crinkle cut", "sea salt", "premium", "savory snacks"]
+  },
+  {
+    "name": "Specially Selected Sea Salt & Chardonnay Vinegar Hand Cooked Crisps",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "sea salt", "chardonnay vinegar", "hand cooked", "premium"]
+  },
+  {
+    "name": "Specially Selected Sea Salt & Cracked Black Pepper Hand Cooked Crisps",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "sea salt", "black pepper", "hand cooked", "premium"]
+  },
+  {
+    "name": "Dominion Veggie Worms Sweets",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 88,
+    "categories": ["sweets", "candy", "vegetarian", "worms", "jelly sweets"]
+  },
+  {
+    "name": "Dominion Veggie Fizzy Worms Sweets",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 88,
+    "categories": ["sweets", "candy", "vegetarian", "fizzy", "worms", "jelly sweets"]
+  },
+  {
+    "name": "Dominion Vegan Lions Sweets",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 88,
+    "categories": ["sweets", "candy", "vegan", "lions", "jelly sweets"]
+  },
+  {
+    "name": "Dairyfine Mint Crème Chocolate",
+    "price": 159,
+    "unit": "100 G",
+    "pricePerUnit": 106,
+    "categories": ["chocolate", "mint chocolate", "mint creme", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Turkish Delight Chocolate",
+    "price": 159,
+    "unit": "100 G",
+    "pricePerUnit": 106,
+    "categories": ["chocolate", "turkish delight", "confectionery"]
+  },
+  {
+    "name": "Dominion Original Jelly Beans",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["sweets", "candy", "jelly beans", "confectionery"]
+  },
+  {
+    "name": "Dominion Sour Jelly Beans",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["sweets", "candy", "sour", "jelly beans", "confectionery"]
+  },
+  {
+    "name": "Dominion Strawberry Lances Sweets",
+    "price": 42,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["sweets", "candy", "strawberry", "lances", "confectionery"]
+  },
+  {
+    "name": "Dominion Strawberry Laces Sweets",
+    "price": 42,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["sweets", "candy", "strawberry", "laces", "confectionery"]
+  },
+  {
+    "name": "Dominion Strawberry Pencils Sweets",
+    "price": 42,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["sweets", "candy", "strawberry", "pencils", "confectionery"]
+  },
+  {
+    "name": "Dominion Rainbow Belt Sweets",
+    "price": 42,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["sweets", "candy", "rainbow belt", "confectionery"]
+  },
+  {
+    "name": "Dominion Cola Lances Sweets",
+    "price": 42,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["sweets", "candy", "cola", "lances", "confectionery"]
+  },
+  {
+    "name": "Dominion Complimints Sugar Free Peppermint Mints",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 317,
+    "categories": ["mints", "sugar free", "peppermint", "confectionery"]
+  },
+  {
+    "name": "Dominion Complimints Sugar Free Strong Mints",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 317,
+    "categories": ["mints", "sugar free", "strong mints", "confectionery"]
+  },
+  {
+    "name": "Dominion Complimints Sugar Free Spearmint Mints",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 317,
+    "categories": ["mints", "sugar free", "spearmint", "confectionery"]
+  },
+  {
+    "name": "Dominion Complimints Sugar Free Strawberry & Peach Flavour",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 317,
+    "categories": ["mints", "sugar free", "strawberry", "peach", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Giant Twisted Chocolate Buttons",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 116,
+    "categories": ["chocolate", "buttons", "twisted", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Giant Orange Chocolate Buttons",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 116,
+    "categories": ["chocolate", "buttons", "orange chocolate", "confectionery"]
+  },
+  {
+    "name": "Crestwood Bacon & Cheese Straws",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 89,
+    "categories": ["savory snacks", "cheese straws", "bacon", "party food"]
+  },
+  {
+    "name": "Crestwood Chicken Poppers",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 88,
+    "categories": ["savory snacks", "chicken", "poppers", "party food"]
+  },
+  {
+    "name": "Crestwood Southern Fried Chicken Straws",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 89,
+    "categories": ["savory snacks", "chicken", "southern fried", "straws", "party food"]
+  },
+  {
+    "name": "Crestwood Mini Savoury Eggs",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 69,
+    "categories": ["savory snacks", "mini eggs", "party food"]
+  },
+  {
+    "name": "Crestwood Pigs in Blankets Bites 17 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 88,
+    "categories": ["savory snacks", "pigs in blankets", "party food", "multipack"]
+  },
+  {
+    "name": "Dominion All Sports Fruit Gum",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 62,
+    "categories": ["sweets", "candy", "fruit gum", "sports", "confectionery"]
+  },
+  {
+    "name": "Dominion Fruit Gums",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 62,
+    "categories": ["sweets", "candy", "fruit gums", "confectionery"]
+  },
+  {
+    "name": "Dominion Rainbow Dots Fruit Gum",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 62,
+    "categories": ["sweets", "candy", "fruit gum", "rainbow dots", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Creamy Butterscotch Sweets",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 216,
+    "categories": ["sweets", "candy", "sugar free", "butterscotch", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Rhubarb & Custard Sweets",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 216,
+    "categories": ["sweets", "candy", "sugar free", "rhubarb", "custard", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Creamy Strawberry Sweets",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 216,
+    "categories": ["sweets", "candy", "sugar free", "strawberry", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Creamy Cappuccino Sweets",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 216,
+    "categories": ["sweets", "candy", "sugar free", "cappuccino", "coffee", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Clear Fruits",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 216,
+    "categories": ["sweets", "candy", "sugar free", "fruit", "clear fruits", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Clear Mints",
+    "price": 95,
+    "unit": "100 G",
+    "pricePerUnit": 216,
+    "categories": ["sweets", "candy", "sugar free", "clear mints", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Milk Chocolate Bubbly Bar",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 119,
+    "categories": ["chocolate", "milk chocolate", "bubbly", "aerated chocolate", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Mint Chocolate Bubbly Bar",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 119,
+    "categories": ["chocolate", "mint chocolate", "bubbly", "aerated chocolate", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Orange Chocolate Bubbly Bar",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 119,
+    "categories": ["chocolate", "orange chocolate", "bubbly", "aerated chocolate", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Caramel Chocolate Bubbly Bar",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 119,
+    "categories": ["chocolate", "caramel", "bubbly", "aerated chocolate", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Lemon Sherbets Sweets",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 141,
+    "categories": ["sweets", "candy", "sugar free", "lemon", "sherbets", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Cola Sherbet Sweets",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 141,
+    "categories": ["sweets", "candy", "sugar free", "cola", "sherbets", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Blackcurrant & Liquorice Sherbet Sweets",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 141,
+    "categories": ["sweets", "candy", "sugar free", "blackcurrant", "liquorice", "sherbets", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Milk Chocolate Buttons",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["chocolate", "milk chocolate", "buttons", "confectionery"]
+  },
+  {
+    "name": "Dairyfine White Chocolate Buttons",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["chocolate", "white chocolate", "buttons", "confectionery"]
+  },
+  {
+    "name": "Dominion Buttermintoes",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["sweets", "candy", "buttermints", "mints", "confectionery"]
+  },
+  {
+    "name": "Dominion Mint Humbugs",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["sweets", "candy", "mints", "humbugs", "confectionery"]
+  },
+  {
+    "name": "Dominion Mint Imperials",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["sweets", "candy", "mints", "imperials", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Soft Foams",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["sweets", "candy", "sugar free", "soft foams", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Mini Gums",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["sweets", "candy", "sugar free", "mini gums", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Sweet Liquorice",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["sweets", "candy", "sugar free", "liquorice", "confectionery"]
+  },
+  {
+    "name": "Dominion Sugar Free Jelly Bears",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["sweets", "candy", "sugar free", "jelly bears", "gummy bears", "confectionery"]
+  },
+  {
+    "name": "Dominion Dolly Mixtures Sweets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["sweets", "candy", "dolly mixtures", "confectionery", "mixed sweets"]
+  },
+  {
+    "name": "Dominion Milk Bottles Sweets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["sweets", "candy", "milk bottles", "confectionery"]
+  },
+  {
+    "name": "Dominion Bubblegum & Raspberry Flavour Mushrooms Sweets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["sweets", "candy", "bubblegum", "raspberry", "mushroom sweets", "confectionery"]
+  },
+  {
+    "name": "Dominion Foam Bananas & Shrimps Sweets",
+    "price": 55,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["sweets", "candy", "foam sweets", "bananas", "shrimps", "confectionery"]
+  },
+  {
+    "name": "Dominion Black & Liquorice Boiled Sweets",
+    "price": 105,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "boiled sweets", "liquorice", "confectionery"]
+  },
+  {
+    "name": "Dominion Fruit Sherbets Boiled Sweets",
+    "price": 105,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "boiled sweets", "fruit", "sherbets", "confectionery"]
+  },
+  {
+    "name": "Dominion Lemon Sherberts Boiled Sweets",
+    "price": 105,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "boiled sweets", "lemon", "sherberts", "confectionery"]
+  },
+  {
+    "name": "Dominion Rhubarb & Custard Boiled Sweets",
+    "price": 105,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "boiled sweets", "rhubarb", "custard", "confectionery"]
+  },
+  {
+    "name": "Bramwells Squeezy Light Mayonnaise",
+    "price": 95,
+    "unit": "100 ML",
+    "pricePerUnit": 19,
+    "categories": ["condiments", "mayonnaise", "light", "squeezy", "reduced fat"]
+  },
+  {
+    "name": "Bramwells Squeezy Lighter Than Light Mayonnaise",
+    "price": 95,
+    "unit": "100 ML",
+    "pricePerUnit": 19,
+    "categories": ["condiments", "mayonnaise", "extra light", "squeezy", "reduced fat"]
+  },
+  {
+    "name": "Specially Selected Basil & Oregano Passata Rustica",
+    "price": 195,
+    "unit": "100 G",
+    "pricePerUnit": 28,
+    "categories": ["passata", "tomato sauce", "basil", "oregano", "italian", "cooking sauce"]
+  },
+  {
+    "name": "Specially Selected Garlic Passata Rustica",
+    "price": 195,
+    "unit": "100 G",
+    "pricePerUnit": 28,
+    "categories": ["passata", "tomato sauce", "garlic", "italian", "cooking sauce"]
+  },
+  {
+    "name": "Dairyfine Chocolate Choc Um's",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["chocolate", "chocolate candies", "confectionery", "sweets"]
+  },
+  {
+    "name": "Dairyfine Peanut Chocolate Choc Um's",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 92,
+    "categories": ["chocolate", "peanut", "chocolate candies", "confectionery", "sweets"]
+  },
+  {
+    "name": "Dairyfine Crispy Chocolate Choc Um's",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 107,
+    "categories": ["chocolate", "crispy", "chocolate candies", "confectionery", "sweets"]
+  },
+  {
+    "name": "Snackrite Prawn Cocktail Flavour Crisps 6 Pack",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["crisps", "potato chips", "prawn cocktail", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Salt & Vinegar Crisps 6 Pack",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["crisps", "potato chips", "salt and vinegar", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sea Salt Lentil Chips 6 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 166,
+    "categories": ["chips", "lentil chips", "sea salt", "snacks", "healthier snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite BBQ Lentil Chips 6 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 166,
+    "categories": ["chips", "lentil chips", "bbq", "snacks", "healthier snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Saucy Nibbley Nobblies",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 106,
+    "categories": ["snacks", "nibbles", "savory snacks", "saucy"]
+  },
+  {
+    "name": "Snackrite Spicy Nibbley Nobblies",
+    "price": 85,
+    "unit": "100 G",
+    "pricePerUnit": 106,
+    "categories": ["snacks", "nibbles", "savory snacks", "spicy"]
+  },
+  {
+    "name": "Savour Bakes Salt & Vinegar Caramel Rice Cakes",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 61,
+    "categories": ["rice cakes", "salt and vinegar", "caramel", "healthier snacks"]
+  },
+  {
+    "name": "Savour Bakes Sweet Chilli Caramel Rice Cakes",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 61,
+    "categories": ["rice cakes", "sweet chilli", "caramel", "healthier snacks"]
+  },
+  {
+    "name": "Moser Roth Sea Salt Chocolate",
+    "price": 229,
+    "unit": "100 G",
+    "pricePerUnit": 183,
+    "categories": ["chocolate", "sea salt", "premium chocolate", "confectionery"]
+  },
+  {
+    "name": "Moser Roth Milk Chocolate",
+    "price": 229,
+    "unit": "100 G",
+    "pricePerUnit": 183,
+    "categories": ["chocolate", "milk chocolate", "premium chocolate", "confectionery"]
+  },
+  {
+    "name": "Harvest Morn Peanut Butter Flavour High Protein Bar 3 Pack",
+    "price": 419,
+    "unit": "100 G",
+    "pricePerUnit": 233,
+    "categories": ["protein bar", "peanut butter", "high protein", "fitness food", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Cookie Dough Flavour High Protein Bar 3 Pack",
+    "price": 419,
+    "unit": "100 G",
+    "pricePerUnit": 233,
+    "categories": ["protein bar", "cookie dough", "high protein", "fitness food", "multipack"]
+  },
+  {
+    "name": "Choceur Dark Hazelnut Chocolate",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["chocolate", "dark chocolate", "hazelnut", "confectionery"]
+  },
+  {
+    "name": "Choceur Milk Hazelnut Chocolate",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["chocolate", "milk chocolate", "hazelnut", "confectionery"]
+  },
+  {
+    "name": "Worldwide Foods American Style Buffalo Rice Pouch",
+    "price": 99,
+    "unit": "1 KG",
+    "pricePerUnit": 40,
+    "categories": ["rice", "buffalo flavor", "american style", "ready to heat", "microwavable"]
+  },
+  {
+    "name": "Worldwide Foods Asian Style Bang Bang Rice Pouch",
+    "price": 99,
+    "unit": "1 KG",
+    "pricePerUnit": 40,
+    "categories": ["rice", "bang bang", "asian style", "ready to heat", "microwavable"]
+  },
+  {
+    "name": "Worldwide Foods Steamed Pilau Rice",
+    "price": 95,
+    "unit": "1 KG",
+    "pricePerUnit": 339,
+    "categories": ["rice", "pilau rice", "steamed rice", "ready to heat", "indian"]
+  },
+  {
+    "name": "Worldwide Foods Steamed Long Grain Rice",
+    "price": 95,
+    "unit": "1 KG",
+    "pricePerUnit": 317,
+    "categories": ["rice", "long grain rice", "steamed rice", "ready to heat"]
+  },
+  {
+    "name": "Dairyfine Milk Chocolate Peanuts",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 66,
+    "categories": ["chocolate", "peanuts", "chocolate coated", "confectionery", "nuts"]
+  },
+  {
+    "name": "Specially Selected Linguine Pasta",
+    "price": 129,
+    "unit": "1 KG",
+    "pricePerUnit": 258,
+    "categories": ["pasta", "linguine", "italian", "premium"]
+  },
+  {
+    "name": "Specially Selected Fusilli Bucati Corti Pasta",
+    "price": 129,
+    "unit": "1 KG",
+    "pricePerUnit": 258,
+    "categories": ["pasta", "fusilli", "italian", "premium", "fusilli bucati corti"]
+  },
+  {
+    "name": "Snackrite Grilled Steak Ridged Crisps Share Bag",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "ridged", "steak flavor", "sharing size"]
+  },
+  {
+    "name": "Snackrite Thai Chicken Ridged Crisps Share Bag",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "ridged", "thai chicken", "sharing size"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Top Twists 4x2 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["cereal bars", "chocolate", "twists", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Strawberry Top Twists 4x2 Pack",
+    "price": 99,
+    "unit": "1 KG",
+    "pricePerUnit": 354,
+    "categories": ["cereal bars", "strawberry", "twists", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Cookies & Cream Top Twists 4x2 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["cereal bars", "cookies and cream", "twists", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Cinnamon Top Twists 4x2 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 35,
+    "categories": ["cereal bars", "cinnamon", "twists", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Peanut & Caramel Flavour Vitamin & Protein Bar",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 253,
+    "categories": ["protein bar", "vitamin bar", "chocolate peanut", "caramel", "fitness food"]
+  },
+  {
+    "name": "Harvest Morn Chocolate & Salted Caramel Flavour Vitamin & Protein Bar",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 253,
+    "categories": ["protein bar", "vitamin bar", "chocolate", "salted caramel", "fitness food"]
+  },
+  {
+    "name": "Harvest Morn Cocoa Peanut Butter Balls Cereal",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["cereal", "breakfast", "chocolate", "peanut butter", "sweet cereal"]
+  },
+  {
+    "name": "Harvest Morn Caramelised Biscuit Cereal",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["cereal", "breakfast", "caramelised biscuit", "sweet cereal"]
+  },
+  {
+    "name": "Snackrite Honey & Lime Cashews",
+    "price": 199,
+    "unit": "1 KG",
+    "pricePerUnit": 1327,
+    "categories": ["nuts", "cashews", "honey", "lime", "flavored nuts", "snacks"]
+  },
+  {
+    "name": "Snackrite Hot Honey Cashews",
+    "price": 199,
+    "unit": "1 KG",
+    "pricePerUnit": 1327,
+    "categories": ["nuts", "cashews", "hot honey", "spicy", "flavored nuts", "snacks"]
+  },
+  {
+    "name": "The Foodie Market Dried Cranberries",
+    "price": 119,
+    "unit": "1 KG",
+    "pricePerUnit": 793,
+    "categories": ["dried fruit", "cranberries", "snacks", "baking ingredients", "healthy snacks"]
+  },
+  {
+    "name": "The Foodie Market Yogurt Coated Cranberries",
+    "price": 119,
+    "unit": "1 KG",
+    "pricePerUnit": 700,
+    "categories": ["dried fruit", "cranberries", "yogurt coated", "sweet snacks"]
+  },
+  {
+    "name": "The Foodie Market Fruit & Nut Mix",
+    "price": 135,
+    "unit": "1 KG",
+    "pricePerUnit": 540,
+    "categories": ["trail mix", "mixed nuts", "dried fruit", "snacks", "healthy snacks"]
+  },
+  {
+    "name": "The Foodie Market Raisins & Cranberries",
+    "price": 135,
+    "unit": "1 KG",
+    "pricePerUnit": 450,
+    "categories": ["dried fruit", "raisins", "cranberries", "snacks", "healthy snacks", "baking ingredients"]
+  },
+  {
+    "name": "Grandessa Smooth 100% Peanut Butter",
+    "price": 399,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["peanut butter", "nut butter", "smooth", "spreads", "breakfast"]
+  },
+  {
+    "name": "Grandessa Crunchy 100% Peanut Butter",
+    "price": 399,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["peanut butter", "nut butter", "crunchy", "spreads", "breakfast"]
+  },
+  {
+    "name": "Specially Selected Chilli Infused Olive Oil",
+    "price": 249,
+    "unit": "100 ML",
+    "pricePerUnit": 100,
+    "categories": ["olive oil", "infused oil", "chilli", "cooking oil", "premium"]
+  },
+  {
+    "name": "Specially Selected Basil Infused Olive Oil",
+    "price": 249,
+    "unit": "100 ML",
+    "pricePerUnit": 100,
+    "categories": ["olive oil", "infused oil", "basil", "cooking oil", "premium"]
+  },
+  {
+    "name": "Specially Selected Garlic Infused Olive Oil",
+    "price": 249,
+    "unit": "100 ML",
+    "pricePerUnit": 100,
+    "categories": ["olive oil", "infused oil", "garlic", "cooking oil", "premium"]
+  },
+  {
+    "name": "The Foodie Market Dried Prunes",
+    "price": 279,
+    "unit": "1 KG",
+    "pricePerUnit": 558,
+    "categories": ["dried fruit", "prunes", "snacks", "healthy snacks", "digestive health"]
+  },
+  {
+    "name": "The Foodie Market Pitted Dates",
+    "price": 279,
+    "unit": "1 KG",
+    "pricePerUnit": 558,
+    "categories": ["dried fruit", "dates", "pitted dates", "snacks", "baking ingredients", "healthy snacks"]
+  },
+  {
+    "name": "The Pantry Ground Almonds",
+    "price": 109,
+    "unit": "1 KG",
+    "pricePerUnit": 727,
+    "categories": ["nuts", "almonds", "ground almonds", "baking ingredients"]
+  },
+  {
+    "name": "The Pantry Flaked Almonds",
+    "price": 109,
+    "unit": "1 KG",
+    "pricePerUnit": 727,
+    "categories": ["nuts", "almonds", "flaked almonds", "baking ingredients", "toppings"]
+  },
+  {
+    "name": "The Pantry Walnut Pieces",
+    "price": 109,
+    "unit": "1 KG",
+    "pricePerUnit": 727,
+    "categories": ["nuts", "walnuts", "walnut pieces", "baking ingredients", "snacks"]
+  },
+  {
+    "name": "Snackrite BBQ Flavour Popouts Crisps 5 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 159,
+    "categories": ["crisps", "potato chips", "bbq flavor", "popouts", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sour Cream & Onion Flavour Popouts Crisps 5 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 159,
+    "categories": ["crisps", "potato chips", "sour cream and onion", "popouts", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Specially Selected Rigatoni Pasta Di Gragnano P.G.I.",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 298,
+    "categories": ["pasta", "rigatoni", "italian", "premium", "gragnano", "protected geographic indication"]
+  },
+  {
+    "name": "Specially Selected Bucatini Pasta Di Gragnano P.G.I.",
+    "price": 149,
+    "unit": "1 KG",
+    "pricePerUnit": 298,
+    "categories": ["pasta", "bucatini", "italian", "premium", "gragnano", "protected geographic indication"]
+  },
+  {
+    "name": "Bramwells Roasted Garlic Mayo",
+    "price": 95,
+    "unit": "100 ML",
+    "pricePerUnit": 38,
+    "categories": ["mayonnaise", "garlic", "condiments", "roasted garlic", "sandwich spread"]
+  },
+  {
+    "name": "Bramwells Peri Peri Mayo",
+    "price": 95,
+    "unit": "100 ML",
+    "pricePerUnit": 38,
+    "categories": ["mayonnaise", "peri peri", "spicy", "condiments", "sandwich spread"]
+  },
+  {
+    "name": "Bramwells Lemon & Black Pepper Mayo",
+    "price": 95,
+    "unit": "100 ML",
+    "pricePerUnit": 38,
+    "categories": ["mayonnaise", "lemon", "black pepper", "condiments", "sandwich spread"]
+  },
+  {
+    "name": "Bramwells Chunky Salsa Topping",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["salsa", "dips", "mexican", "tomato", "chunky", "condiments"]
+  },
+  {
+    "name": "Bramwells Cool Soured Cream Topping",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["dips", "sour cream", "toppings", "condiments"]
+  },
+  {
+    "name": "Bramwells Chunky Guacamole Topping",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["guacamole", "dips", "avocado", "mexican", "chunky", "condiments"]
+  },
+  {
+    "name": "Harvest Morn Golden Syrup Flavour Protein Porridge Pot",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["porridge", "breakfast", "golden syrup", "protein", "ready to eat"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Protein Porridge Pot",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["porridge", "breakfast", "chocolate", "protein", "ready to eat"]
+  },
+  {
+    "name": "Harvest Morn Honey & Yogurt Breakfast Biscuits 5 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["breakfast biscuits", "honey", "yogurt", "breakfast", "on the go", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Strawberry & Yogurt Breakfast Biscuits 5 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["breakfast biscuits", "strawberry", "yogurt", "breakfast", "on the go", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Dino Gems 5 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["fruit snacks", "kids snacks", "dinosaur snacks", "gems", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Dino Tails Fruit Sweets 5 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["fruit snacks", "kids snacks", "dinosaur snacks", "tails", "multipack"]
+  },
+  {
+    "name": "Snackrite Sour Cream & Onion Stackz",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 82,
+    "categories": ["crisps", "potato chips", "sour cream and onion", "stackable chips", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Salt & Vinager Stackz",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 82,
+    "categories": ["crisps", "potato chips", "salt and vinegar", "stackable chips", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Original Stackz",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 90,
+    "categories": ["crisps", "potato chips", "original", "stackable chips", "savory snacks"]
+  },
+  {
+    "name": "Snackrite BBQ Stackz",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 90,
+    "categories": ["crisps", "potato chips", "bbq", "stackable chips", "savory snacks"]
+  },
+  {
+    "name": "Snackrite BBQ Popouts Share Bag",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 125,
+    "categories": ["crisps", "potato chips", "bbq", "popouts", "sharing size", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Salt & Vinegar Popouts Share Bag",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 125,
+    "categories": ["crisps", "potato chips", "salt and vinegar", "popouts", "sharing size", "savory snacks"]
+  },
+  {
+    "name": "Specially Selected Lightly Salted Handcooked Crisps",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "lightly salted", "hand cooked", "premium", "savory snacks"]
+  },
+  {
+    "name": "Specially Selected Cheddar & Onion Handcooked Crisps",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "cheddar", "onion", "hand cooked", "premium", "savory snacks"]
+  },
+  {
+    "name": "Dairyfine Dreemy Chocolate Bars 16 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 58,
+    "categories": ["chocolate", "chocolate bars", "dreemy", "sweet treats", "multipack", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Roar Chocolate Bars 13 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 67,
+    "categories": ["chocolate", "chocolate bars", "roar", "sweet treats", "multipack", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Caramel Crunch Chocolate Bars 4 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 82,
+    "categories": ["chocolate", "chocolate bars", "caramel", "crunch", "sweet treats", "multipack", "confectionery"]
+  },
+  {
+    "name": "Dairyfine Romeo Chocolate Bars 4 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 63,
+    "categories": ["chocolate", "chocolate bars", "romeo", "sweet treats", "multipack", "confectionery"]
+  },
+  {
+    "name": "Snackrite Sour Cream and Chive Starry Night Mix",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 103,
+    "categories": ["snack mix", "sour cream", "chive", "savory snacks", "mixed snacks"]
+  },
+  {
+    "name": "Snackrite Salt & Vinegar Starry Night Mix",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 103,
+    "categories": ["snack mix", "salt and vinegar", "savory snacks", "mixed snacks"]
+  },
+  {
+    "name": "Bramwells Curry Flavour Noodle Bowl",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 116,
+    "categories": ["noodles", "curry", "instant meal", "ready meal", "quick lunch"]
+  },
+  {
+    "name": "Bramwells Chicken Flavour Noodle Bowl",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 116,
+    "categories": ["noodles", "chicken", "instant meal", "ready meal", "quick lunch"]
+  },
+  {
+    "name": "Snackrite Variety Ridged Crisps 6 Pack",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 77,
+    "categories": ["crisps", "potato chips", "ridged", "variety", "multipack", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Meaty Ridged Crisps 6 Pack",
+    "price": 115,
+    "unit": "100 G",
+    "pricePerUnit": 77,
+    "categories": ["crisps", "potato chips", "ridged", "meaty flavor", "multipack", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Strawberry Yogurt Bites",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 196,
+    "categories": ["yogurt coated snacks", "strawberry", "sweet snacks", "yogurt bites"]
+  },
+  {
+    "name": "Snackrite Yogurt Coated Raisins",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 196,
+    "categories": ["yogurt coated snacks", "raisins", "dried fruit", "sweet snacks"]
+  },
+  {
+    "name": "Snackrite Banana Yogurt Bites",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 196,
+    "categories": ["yogurt coated snacks", "banana", "sweet snacks", "yogurt bites"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Protein Granola",
+    "price": 235,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["granola", "breakfast", "chocolate", "protein", "cereal"]
+  },
+  {
+    "name": "Harvest Morn Berry Protein Granola",
+    "price": 235,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["granola", "breakfast", "berry", "protein", "cereal"]
+  },
+  {
+    "name": "Harvest Morn Choco Balls Cereal",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "breakfast", "chocolate", "chocolate balls", "sweet cereal"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Shell Cereal",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "breakfast", "chocolate", "chocolate shell", "sweet cereal"]
+  },
+  {
+    "name": "Harvest Morn Frosted Wheats Cereal",
+    "price": 165,
+    "unit": "100 G",
+    "pricePerUnit": 33,
+    "categories": ["cereal", "breakfast", "frosted wheats", "whole grain", "wheat cereal"]
+  },
+  {
+    "name": "Dairyfine Milk Chocolate Fingers",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 79,
+    "categories": ["biscuits", "chocolate biscuits", "milk chocolate", "fingers", "sweet treats", "confectionery"]
+  },
+  {
+    "name": "Dairyfine White Chocolate Fingers",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 79,
+    "categories": ["biscuits", "chocolate biscuits", "white chocolate", "fingers", "sweet treats", "confectionery"]
+  },
+  {
+    "name": "Specially Selected Peppercorn Pour Over Sauce",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["sauce", "peppercorn sauce", "pour over sauce", "premium", "cooking sauce"]
+  },
+  {
+    "name": "Specially Selected Apple and Cider Pour Over Sauce",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["sauce", "apple sauce", "cider sauce", "pour over sauce", "premium", "cooking sauce"]
+  },
+  {
+    "name": "Grandessa Creamy 100% Peanut Butter",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["peanut butter", "nut butter", "creamy", "spreads", "breakfast"]
+  },
+  {
+    "name": "Grandessa Crunchy 100% Peanut Butter",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 44,
+    "categories": ["peanut butter", "nut butter", "crunchy", "spreads", "breakfast"]
+  },
+  {
+    "name": "Dessert Menu Lo Cal Strawberry Flavour Jelly Pot",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 28,
+    "categories": ["dessert", "jelly", "strawberry", "low calorie", "ready to eat"]
+  },
+  {
+    "name": "Dessert Menu Lo Cal Raspberry Flavour Jelly Pot",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 28,
+    "categories": ["dessert", "jelly", "raspberry", "low calorie", "ready to eat"]
+  },
+  {
+    "name": "The Foodie Market Strawberry & Raspberry Dino Claws 5 Pack",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 169,
+    "categories": ["fruit snacks", "kids snacks", "strawberry", "raspberry", "dinosaur snacks", "multipack"]
+  },
+  {
+    "name": "The Foodie Market Apple & Blackcurrant Dino Claws 5 Pack",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 169,
+    "categories": ["fruit snacks", "kids snacks", "apple", "blackcurrant", "dinosaur snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Smoky BBQ Almonds & Cashews",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 1167,
+    "categories": ["nuts", "almonds", "cashews", "bbq flavor", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Salt & Pepper Almonds & Cashews",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 1167,
+    "categories": ["nuts", "almonds", "cashews", "salt and pepper", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Mighty Yeast Extract Almonds & Cashews",
+    "price": 175,
+    "unit": "1 KG",
+    "pricePerUnit": 1167,
+    "categories": ["nuts", "almonds", "cashews", "yeast extract", "savory snacks"]
+  },
+  {
+    "name": "Snackrite BBQ Beef Flavour Potato Hoops 6 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["crisps", "potato hoops", "bbq beef", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Salt & Vinegar Flavour Potato Hoops 6 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["crisps", "potato hoops", "salt and vinegar", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Rocky Rainbow Bars 5 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 124,
+    "categories": ["cereal bars", "rainbow", "sweet snacks", "kids snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Cocoa Peanut Butter Ball Cereal Bar 5 Pack",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 124,
+    "categories": ["cereal bars", "cocoa", "peanut butter", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sour Cream & Chive Baked Pretzels 6 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 95,
+    "categories": ["pretzels", "baked snacks", "sour cream", "chive", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Salted Baked Pretzels 6 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 95,
+    "categories": ["pretzels", "baked snacks", "salted", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Great Baking Moroccan Almond Extract",
+    "price": 59,
+    "unit": "10 ML",
+    "pricePerUnit": 16,
+    "categories": ["baking", "extract", "almond extract", "moroccan", "flavoring"]
+  },
+  {
+    "name": "Great Baking Valencian Orange Extract",
+    "price": 59,
+    "unit": "10 ML",
+    "pricePerUnit": 16,
+    "categories": ["baking", "extract", "orange extract", "valencian", "flavoring"]
+  },
+  {
+    "name": "Great Baking Sicilian Lemon Extract",
+    "price": 59,
+    "unit": "10 ML",
+    "pricePerUnit": 16,
+    "categories": ["baking", "extract", "lemon extract", "sicilian", "flavoring"]
+  },
+  {
+    "name": "Great Baking Hundreds & Thousands",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 116,
+    "categories": ["baking", "cake decorations", "sprinkles", "hundreds and thousands"]
+  },
+  {
+    "name": "Great Baking Coloured Strands",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 141,
+    "categories": ["baking", "cake decorations", "sprinkles", "colored strands"]
+  },
+  {
+    "name": "Great Baking Chocolate Sprinkles",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 141,
+    "categories": ["baking", "cake decorations", "sprinkles", "chocolate"]
+  },
+  {
+    "name": "Great Baking Blue Food Colouring",
+    "price": 69,
+    "unit": "10 ML",
+    "pricePerUnit": 18,
+    "categories": ["baking", "food coloring", "blue", "cake decorating"]
+  },
+  {
+    "name": "Great Baking Green Food Colouring",
+    "price": 69,
+    "unit": "10 ML",
+    "pricePerUnit": 18,
+    "categories": ["baking", "food coloring", "green", "cake decorating"]
+  },
+  {
+    "name": "Great Baking Pink Food Colouring",
+    "price": 69,
+    "unit": "10 ML",
+    "pricePerUnit": 18,
+    "categories": ["baking", "food coloring", "pink", "cake decorating"]
+  },
+  {
+    "name": "Great Baking Red Food Colouring",
+    "price": 69,
+    "unit": "10 ML",
+    "pricePerUnit": 18,
+    "categories": ["baking", "food coloring", "red", "cake decorating"]
+  },
+  {
+    "name": "Great Baking Yellow Food Colouring",
+    "price": 69,
+    "unit": "10 ML",
+    "pricePerUnit": 18,
+    "categories": ["baking", "food coloring", "yellow", "cake decorating"]
+  },
+  {
+    "name": "Dominion Cola Bottles",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "cola", "gummy sweets", "confectionery"]
+  },
+  {
+    "name": "Dominion Gummy Mix",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "gummy mix", "mixed sweets", "confectionery"]
+  },
+  {
+    "name": "Dominion Jelly Cherries",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "jelly", "cherries", "confectionery"]
+  },
+  {
+    "name": "Dominion Teeth & Lips",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["sweets", "candy", "novelty sweets", "gummy sweets", "confectionery"]
+  },
+  {
+    "name": "Great Baking Party Candles 24 Pack",
+    "price": 79,
+    "unit": "1 Each",
+    "pricePerUnit": 3,
+    "categories": ["baking", "cake decorations", "party candles", "birthday"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Chunky Biscuits 6 Pack",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 143,
+    "categories": ["biscuits", "chocolate biscuits", "milk chocolate", "chunky", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "Belmont Orange Chunky Biscuits 6 Pack",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 143,
+    "categories": ["biscuits", "orange biscuits", "chunky", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Choco Rice Cereal Bars 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["cereal bars", "rice cereal", "chocolate", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Crisp Rice Cereal Bars 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["cereal bars", "rice cereal", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Cornflakes Cereal Bars 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 66,
+    "categories": ["cereal bars", "cornflakes", "breakfast", "snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Salted Chocolate Nut Bars 3 Pack",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 199,
+    "categories": ["nut bars", "salted chocolate", "snacks", "protein", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Peanut Butter Nut Bars 3 Pack",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 199,
+    "categories": ["nut bars", "peanut butter", "snacks", "protein", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Craze Cookies & Cream Cereal",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 37,
+    "categories": ["cereal", "cookies and cream", "breakfast", "sweet cereal"]
+  },
+  {
+    "name": "Harvest Morn Craze Nutoka Chocolate Hazelnut Cereal",
+    "price": 139,
+    "unit": "100 G",
+    "pricePerUnit": 37,
+    "categories": ["cereal", "chocolate", "hazelnut", "breakfast", "sweet cereal"]
+  },
+  {
+    "name": "Harvest Morn Sweet Cinnamon Flavour Porridge Pot",
+    "price": 39,
+    "unit": "100 G",
+    "pricePerUnit": 68,
+    "categories": ["porridge", "breakfast", "cinnamon", "sweet", "ready to eat"]
+  },
+  {
+    "name": "Harvest Morn Mixed Berry Flavour Porridge Pot",
+    "price": 39,
+    "unit": "100 G",
+    "pricePerUnit": 68,
+    "categories": ["porridge", "breakfast", "mixed berry", "fruit", "ready to eat"]
+  },
+  {
+    "name": "Grandessa Smooth Squeezy Peanut Butter",
+    "price": 199,
+    "unit": "100 G",
+    "pricePerUnit": 62,
+    "categories": ["peanut butter", "nut butter", "smooth", "squeezy", "spreads"]
+  },
+  {
+    "name": "Bramwells Lemon & Herb Bag n Bake Recipe Mix",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 230,
+    "categories": ["cooking sauce", "lemon and herb", "recipe mix", "bag n bake", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells Hot Peri Peri Bag n Bake Recipe Mix",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 230,
+    "categories": ["cooking sauce", "peri peri", "hot", "recipe mix", "bag n bake", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells Medium Peri Peri Bag n Bake Recipe Mix",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 230,
+    "categories": ["cooking sauce", "peri peri", "medium", "recipe mix", "bag n bake", "cooking ingredients"]
+  },
+  {
+    "name": "Bramwells Smoky Peri Peri Bag n Bake Recipe Mix",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 230,
+    "categories": ["cooking sauce", "peri peri", "smoky", "recipe mix", "bag n bake", "cooking ingredients"]
+  },
+  {
+    "name": "Harvest Morn Sweet Cinnamon Flavour Protein Porridge Pot",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["porridge", "breakfast", "cinnamon", "protein", "ready to eat"]
+  },
+  {
+    "name": "Harvest Morn Caramelised Biscuit Flavour Protein Porridge Pot",
+    "price": 69,
+    "unit": "100 G",
+    "pricePerUnit": 99,
+    "categories": ["porridge", "breakfast", "caramelised biscuit", "protein", "ready to eat"]
+  },
+  {
+    "name": "Savour Bakes Caramel Rice Cakes",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 64,
+    "categories": ["rice cakes", "caramel", "healthier snacks", "sweet snacks"]
+  },
+  {
+    "name": "Harvest Morn Birthday Cake Flavour Cereal",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 51,
+    "categories": ["cereal", "breakfast", "birthday cake", "sweet cereal", "novelty cereal"]
+  },
+  {
+    "name": "Harvest Morn S'mores Flavoured Cereal",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 48,
+    "categories": ["cereal", "breakfast", "s'mores", "sweet cereal", "novelty cereal"]
+  },
+  {
+    "name": "Belmont Cherry Bakewell Flavour Jaffa Cakes 12 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 66,
+    "categories": ["jaffa cakes", "cherry bakewell", "biscuits", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "Harvest Morn Yogurt Coated Rice Cakes",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 123,
+    "categories": ["rice cakes", "yogurt coated", "healthier snacks", "sweet snacks"]
+  },
+  {
+    "name": "Harvest Morn Milk Chocolate Coated Rice Cakes",
+    "price": 185,
+    "unit": "100 G",
+    "pricePerUnit": 123,
+    "categories": ["rice cakes", "chocolate coated", "milk chocolate", "healthier snacks", "sweet snacks"]
+  },
+  {
+    "name": "Belmont Milk Chocolate Digestives Minis 7 Pack",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["digestives", "biscuits", "chocolate", "minis", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "The Pantry Chocolate Brownie Mix",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 45,
+    "categories": ["baking", "brownie mix", "chocolate", "cake mix", "dessert"]
+  },
+  {
+    "name": "The Pantry Chocolate Chunk Cookie Mix",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 47,
+    "categories": ["baking", "cookie mix", "chocolate chunk", "dessert"]
+  },
+  {
+    "name": "The Pantry Vanilla Sponge Mix",
+    "price": 129,
+    "unit": "100 G",
+    "pricePerUnit": 30,
+    "categories": ["baking", "cake mix", "vanilla", "sponge cake", "dessert"]
+  },
+  {
+    "name": "Worldwide Foods Heat & Eat Pesto Style Pasta Pouch",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["pasta", "ready meal", "pesto", "microwavable", "quick meal"]
+  },
+  {
+    "name": "Worldwide Foods Heat & Eat Mac & Cheese Pasta Pouch",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["pasta", "ready meal", "mac and cheese", "microwavable", "quick meal"]
+  },
+  {
+    "name": "Worldwide Foods Heat & Eat Tomato & Basil Fusilli Pasta Pouch",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 50,
+    "categories": ["pasta", "ready meal", "tomato", "basil", "fusilli", "microwavable", "quick meal"]
+  },
+  {
+    "name": "Belmont Dino Biscuits 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["biscuits", "dinosaur biscuits", "kids biscuits", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "Belmont Unicorn Biscuits 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["biscuits", "unicorn biscuits", "kids biscuits", "sweet snacks", "multipack"]
+  },
+  {
+    "name": "Belmont Mini Jaffa Cakes",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["jaffa cakes", "mini cakes", "sweet snacks", "biscuits"]
+  },
+  {
+    "name": "Belmont Mini Choc Chip Cookies",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["cookies", "mini cookies", "chocolate chip", "sweet snacks"]
+  },
+  {
+    "name": "Belmont Mini Milk Chocolate Biscuits",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["biscuits", "mini biscuits", "milk chocolate", "sweet snacks"]
+  },
+  {
+    "name": "Bramwells Classic Soba Noodles 90g",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["noodles", "soba noodles", "asian", "japanese", "quick meal"]
+  },
+  {
+    "name": "Bramwells Chilli Flavour Soba Noodles",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["noodles", "soba noodles", "chilli", "asian", "japanese", "quick meal"]
+  },
+  {
+    "name": "Bramwells Yakitori Flavour Soba Noodles",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 132,
+    "categories": ["noodles", "soba noodles", "yakitori", "asian", "japanese", "quick meal"]
+  },
+  {
+    "name": "Everyday Essentials Tomato & Herb Pasta Sauce",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": ["pasta sauce", "tomato sauce", "herb", "cooking sauce", "italian"]
+  },
+  {
+    "name": "Everyday Essentials Curry Sauce",
+    "price": 49,
+    "unit": "100 G",
+    "pricePerUnit": 11,
+    "categories": ["curry sauce", "cooking sauce", "indian", "ready made sauce"]
+  },
+  {
+    "name": "Snackrite Hot Sour Cream Stackz",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 90,
+    "categories": ["crisps", "stackable chips", "hot", "sour cream", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Hot BBQ Stackz",
+    "price": 149,
+    "unit": "100 G",
+    "pricePerUnit": 90,
+    "categories": ["crisps", "stackable chips", "hot", "bbq", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Jalapeño & Cheese Ridged Crisps",
+    "price": 109,
+    "unit": "100 G",
+    "pricePerUnit": 73,
+    "categories": ["crisps", "potato chips", "jalapeño", "cheese", "ridged", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Lightly Salted Combo Mix 6 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 113,
+    "categories": ["snack mix", "lightly salted", "combo mix", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Hot & Spicy Combo Mix 6 Pack",
+    "price": 135,
+    "unit": "100 G",
+    "pricePerUnit": 113,
+    "categories": ["snack mix", "hot and spicy", "combo mix", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sweet Popcorn 6 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 174,
+    "categories": ["popcorn", "sweet popcorn", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sweet & Salty Popcorn 6 Pack",
+    "price": 125,
+    "unit": "100 G",
+    "pricePerUnit": 174,
+    "categories": ["popcorn", "sweet and salty", "snacks", "multipack"]
+  },
+  {
+    "name": "Snackrite Sour Cream & Chive Flavour Lentil Rings 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 97,
+    "categories": ["lentil snacks", "sour cream", "chive", "healthier snacks", "rings", "multipack"]
+  },
+  {
+    "name": "Snackrite Thai Sweet Chilli Flavour Lentil Puffs 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 92,
+    "categories": ["lentil snacks", "thai sweet chilli", "healthier snacks", "puffs", "multipack"]
+  },
+  {
+    "name": "Dessert Menu Strawberry Flavoured Dessert Sauce",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 27,
+    "categories": ["dessert sauce", "strawberry", "sweet sauce", "topping", "ice cream sauce"]
+  },
+  {
+    "name": "Dessert Menu Chocolate Flavour Dessert Sauce",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 27,
+    "categories": ["dessert sauce", "chocolate", "sweet sauce", "topping", "ice cream sauce"]
+  },
+  {
+    "name": "Dessert Menu Toffee Flavour Dessert Sauce",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 27,
+    "categories": ["dessert sauce", "toffee", "sweet sauce", "topping", "ice cream sauce"]
+  },
+  {
+    "name": "Free From Vanilla Creams",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 74,
+    "categories": ["biscuits", "free from", "vanilla", "gluten free", "sweet snacks"]
+  },
+  {
+    "name": "Free From Cookie & Creams Biscuits",
+    "price": 119,
+    "unit": "100 G",
+    "pricePerUnit": 84,
+    "categories": ["biscuits", "free from", "cookies and cream", "gluten free", "sweet snacks"]
+  },
+  {
+    "name": "Bramwells Hot Honey",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["honey", "hot honey", "spicy", "sweeteners", "condiments"]
+  },
+  {
+    "name": "Bramwells Honey with Lime & Ginger",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["honey", "lime", "ginger", "sweeteners", "condiments"]
+  },
+  {
+    "name": "Bramwells Honey with Miso",
+    "price": 179,
+    "unit": "100 G",
+    "pricePerUnit": 53,
+    "categories": ["honey", "miso", "sweeteners", "condiments", "japanese inspired"]
+  },
+  {
+    "name": "Specially Selected Black Cherry Conserve",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 42,
+    "categories": ["jam", "conserve", "black cherry", "spreads", "premium"]
+  },
+  {
+    "name": "Specially Selected Blueberry Conserve",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 42,
+    "categories": ["jam", "conserve", "blueberry", "spreads", "premium"]
+  },
+  {
+    "name": "Specially Selected Apple & Blackcurrant Conserve",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 42,
+    "categories": ["jam", "conserve", "apple", "blackcurrant", "spreads", "premium"]
+  },
+  {
+    "name": "Grandessa Smooth Sweet & Salty Smooth Peanut Butter",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["peanut butter", "nut butter", "sweet and salty", "smooth", "spreads"]
+  },
+  {
+    "name": "Grandessa Crunchy Sweet & Salty Crunchy Peanut Butter",
+    "price": 189,
+    "unit": "100 G",
+    "pricePerUnit": 56,
+    "categories": ["peanut butter", "nut butter", "sweet and salty", "crunchy", "spreads"]
+  },
+  {
+    "name": "Heinz Beanz in a Rich Tomato Sauce Snap Pots 4 Pack",
+    "price": 315,
+    "unit": "100 G",
+    "pricePerUnit": 39,
+    "categories": ["beans", "baked beans", "tomato sauce", "snap pots", "ready meal", "multipack"]
+  },
+  {
+    "name": "Nestle Golden Nuggets",
+    "price": 249,
+    "unit": "100 G",
+    "pricePerUnit": 66,
+    "categories": ["cereal", "breakfast", "golden nuggets", "sweet cereal"]
+  },
+  {
+    "name": "Heinz Hoops in a Juicy Tomato Sauce Snap Pots 4 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 12,
+    "categories": ["pasta", "spaghetti hoops", "tomato sauce", "snap pots", "ready meal", "multipack"]
+  },
+  {
+    "name": "Heinz No Added Sugar Beanz in a Rich Tomato Sauce Snap Pots 4 Pack",
+    "price": 315,
+    "unit": "100 G",
+    "pricePerUnit": 39,
+    "categories": ["beans", "baked beans", "no added sugar", "tomato sauce", "snap pots", "ready meal", "multipack"]
+  },
+  {
+    "name": "Weetabix Weetabix Cereal 72 Pack",
+    "price": 645,
+    "unit": "1 Each",
+    "pricePerUnit": 9,
+    "categories": ["cereal", "breakfast", "weetabix", "whole grain", "wheat", "family size"]
+  },
+  {
+    "name": "Great Baking Spotty Cupcake Cases",
+    "price": 99,
+    "unit": "1 Each",
+    "pricePerUnit": 1,
+    "categories": ["baking", "cupcake cases", "spotty pattern", "cake decorating"]
+  },
+  {
+    "name": "Snackrite Ridge Steak Crisps 6 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 66,
+    "categories": ["crisps", "potato chips", "ridged", "steak flavor", "savory snacks", "multipack"]
+  },
+  {
+    "name": "Savour Bakes Cheese & Onion Twists",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 63,
+    "categories": ["snacks", "twists", "cheese", "onion", "savory snacks"]
+  },
+  {
+    "name": "Savour Bakes Cheese & Chive Twists",
+    "price": 79,
+    "unit": "100 G",
+    "pricePerUnit": 63,
+    "categories": ["snacks", "twists", "cheese", "chive", "savory snacks"]
+  },
+  {
+    "name": "The Deli Sliced Beetroot",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["vegetables", "beetroot", "sliced beetroot", "pickled", "condiments"]
+  },
+  {
+    "name": "The Deli Baby Beetroot",
+    "price": 89,
+    "unit": "100 G",
+    "pricePerUnit": 20,
+    "categories": ["vegetables", "beetroot", "baby beetroot", "pickled", "condiments"]
+  },
+  {
+    "name": "Specially Selected Hollandaise Pour Over Sauces Mix",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 85,
+    "categories": ["sauce mix", "hollandaise", "pour over sauce", "cooking ingredients", "premium"]
+  },
+  {
+    "name": "Snackrite Tomato Snaps",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 127,
+    "categories": ["snacks", "tomato snaps", "savory snacks"]
+  },
+  {
+    "name": "Snackrite Prawn Cocktail Melts",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 127,
+    "categories": ["snacks", "prawn cocktail", "melts", "savory snacks"]
+  },
+  {
+    "name": "Harvest Morn Chocolate Protein Porridge Sachet",
+    "price": 159,
+    "unit": "100 G",
+    "pricePerUnit": 51,
+    "categories": ["porridge", "breakfast", "chocolate", "protein", "porridge sachet"]
+  },
+  {
+    "name": "Harvest Morn Golden Syrup Protein Porridge Sachet",
+    "price": 159,
+    "unit": "100 G",
+    "pricePerUnit": 51,
+    "categories": ["porridge", "breakfast", "golden syrup", "protein", "porridge sachet"]
+  },
+  {
+    "name": "Four Seasons Sliced Mushrooms",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 38,
+    "categories": ["vegetables", "mushrooms", "sliced mushrooms", "canned vegetables"]
+  },
+  {
+    "name": "Four Seasons Whole Button Mushrooms",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 38,
+    "categories": ["vegetables", "mushrooms", "button mushrooms", "canned vegetables"]
+  },
+  {
+    "name": "Harvest Morn Raspberry & White Chocolate Crisp Cereal",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 34,
+    "categories": ["cereal", "breakfast", "raspberry", "white chocolate", "crisp cereal"]
+  },
+  {
+    "name": "Harvest Morn Maple Nut Crisp Cereal",
+    "price": 169,
+    "unit": "100 G",
+    "pricePerUnit": 34,
+    "categories": ["cereal", "breakfast", "maple", "nut", "crisp cereal"]
+  },
+  {
+    "name": "Haribo Super Mini Mix 21 Pack",
+    "price": 199,
+    "unit": "100 G",
+    "pricePerUnit": 59,
+    "categories": ["sweets", "candy", "haribo", "mini mix", "gummy sweets", "confectionery", "multipack"]
+  },
+  {
+    "name": "Ready, Set…cook! Parsley",
+    "price": 65,
+    "unit": "10 G",
+    "pricePerUnit": 81,
+    "categories": ["herbs", "parsley", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Cumin",
+    "price": 65,
+    "unit": "10 G",
+    "pricePerUnit": 16,
+    "categories": ["spices", "cumin", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Table Salt",
+    "price": 65,
+    "unit": "10 G",
+    "pricePerUnit": 1,
+    "categories": ["salt", "table salt", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Basil",
+    "price": 69,
+    "unit": "10 G",
+    "pricePerUnit": 46,
+    "categories": ["herbs", "basil", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Delicious Desserts Ready to Serve Custard",
+    "price": 59,
+    "unit": "100 G",
+    "pricePerUnit": 12,
+    "categories": ["dessert", "custard", "ready to serve", "sweet sauce"]
+  },
+  {
+    "name": "Ready, Set…cook! Crushed Chillies",
+    "price": 79,
+    "unit": "10 G",
+    "pricePerUnit": 27,
+    "categories": ["spices", "crushed chillies", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Garlic Granules",
+    "price": 69,
+    "unit": "10 G",
+    "pricePerUnit": 13,
+    "categories": ["spices", "garlic", "garlic granules", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Ground Cinnamon",
+    "price": 89,
+    "unit": "10 G",
+    "pricePerUnit": 22,
+    "categories": ["spices", "cinnamon", "ground cinnamon", "cooking ingredients", "seasoning", "baking"]
+  },
+  {
+    "name": "Ready, Set…cook! Mixed Herbs",
+    "price": 59,
+    "unit": "10 G",
+    "pricePerUnit": 54,
+    "categories": ["herbs", "mixed herbs", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Chilli Powder",
+    "price": 79,
+    "unit": "10 G",
+    "pricePerUnit": 20,
+    "categories": ["spices", "chilli powder", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Ready, Set…cook! Cajun Seasoning",
+    "price": 65,
+    "unit": "10 G",
+    "pricePerUnit": 14,
+    "categories": ["spices", "cajun", "seasoning blend", "cooking ingredients"]
+  },
+  {
+    "name": "Ready, Set…cook! Chicken Seasoning",
+    "price": 89,
+    "unit": "10 G",
+    "pricePerUnit": 17,
+    "categories": ["spices", "chicken seasoning", "seasoning blend", "cooking ingredients"]
+  },
+  {
+    "name": "Ye Olde Oak Hot Dogs in Brine 8 Pack",
+    "price": 99,
+    "unit": "100 G",
+    "pricePerUnit": 54,
+    "categories": ["hot dogs", "canned meat", "sausages", "ready to eat", "multipack"]
+  },
+  {
+    "name": "Cadbury Twirl 5 Pack",
+    "price": 165,
+    "unit": "100 G",
+    "pricePerUnit": 153,
+    "categories": ["chocolate", "chocolate bars", "cadbury", "twirl", "confectionery", "multipack"]
+  },
+  {
+    "name": "Kinder Kinder Snack Bar 6 Pack",
+    "price": 165,
+    "unit": "100 G",
+    "pricePerUnit": 131,
+    "categories": ["chocolate", "kinder", "snack bars", "confectionery", "kids snacks", "multipack"]
+  },
+  {
+    "name": "Weetabix Weetabix Cereal 36 Pack",
+    "price": 399,
+    "unit": "1 Each",
+    "pricePerUnit": 11,
+    "categories": ["cereal", "breakfast", "weetabix", "whole grain", "wheat"]
+  },
+  {
+    "name": "Ready, Set…cook! Italian Mixed Herbs",
+    "price": 69,
+    "unit": "10 G",
+    "pricePerUnit": 53,
+    "categories": ["herbs", "italian herbs", "mixed herbs", "cooking ingredients", "seasoning"]
+  },
+  {
+    "name": "Kellogg's Crunchy Nut Cereal",
+    "price": 225,
+    "unit": "100 G",
+    "pricePerUnit": 75,
+    "categories": ["cereal", "breakfast", "crunchy nut", "kellogg's", "sweet cereal"]
+  },
+  {
+    "name": "Jaffa Cakes Jaffa Cake Triple",
+    "price": 275,
+    "unit": "100 G",
+    "pricePerUnit": 83,
+    "categories": ["jaffa cakes", "biscuits", "orange jelly", "sweet snacks"]
+  }
+]
