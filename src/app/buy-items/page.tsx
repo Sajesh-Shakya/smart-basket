@@ -201,7 +201,6 @@ export default function ListView() {
                               size="sm"
                               variant="ghost"
                               colorPalette="red"
-
                               onClick={e => {
                                 e.stopPropagation()
                                 handleDeleteItem(storeItem.store.id, product.id)
