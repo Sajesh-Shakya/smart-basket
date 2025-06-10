@@ -1,67 +1,37 @@
-import products from "./products.json"
-
 import { PrismaClient } from "../generated/prisma"
-import { faker } from "@faker-js/faker"
 
-// [storeName, minPrice, maxPrice]
-const storesRange: [string, number, number][] = [
-  ["waitrose", 5_00, 10_00],
-  ["tesco", 3_00, 8_00],
-  ["sainsbury's", 4_00, 9_00],
-  ["asda", 2_50, 7_50],
-  ["aldi", 1_50, 6_50],
-  ["morrisons", 2_00, 7_00],
-  ["co-op", 2_20, 6_20],
-  ["lidl", 1_80, 5_80],
+interface Product {
+  name: string
+  price: number // in pence
+  unit: string // e.g., "100g", "1L"
+  pricePerUnit: number // in pence per unit
+  categories: string[] // e.g., ["Fruits", "Vegetables"]
+}
+
+// Stores with data in ./productData
+const stores = [
+  { name: "Aldi", latitude: 51.480247, longitude: -0.194231 },
+  { name: "Tesco", latitude: 51.492867, longitude: -0.201305 },
+  { name: "Waitrose", latitude: 51.494529, longitude: -0.182863 },
 ]
-
-type ProductsObject = {
-  [key: string]: string[] | ProductsObject
-}
-
-const objectPaths = (object: ProductsObject, path: string[] = []): string[][] => {
-  return Object.entries(object).flatMap(([key, value]) => {
-    const newPath = [...path, key]
-    if (Array.isArray(value)) {
-      return value.map(item => [...newPath, item])
-    } else if (typeof value === "object" && value !== null) {
-      return objectPaths(value, newPath)
-    }
-    return []
-  })
-}
 
 export const prisma = new PrismaClient()
 async function main() {
   console.log("Seeding database...")
 
-  const nameCategories: { name: string; categories: string[] }[] = objectPaths(products).map(path => ({
-    name: path.at(-1)!,
-    categories: path,
-  }))
+  for (const store of stores) {
+    const { default: products }: { default: Product[] } = await import(`./productData/${store.name.toLowerCase()}.json`)
 
-  for (const [storeName, minPrice, maxPrice] of storesRange) {
-    const storeProducts = faker.helpers
-      .arrayElements(nameCategories, Math.round(nameCategories.length * 0.8)) // each shop has 80% of the products
-      .map(({ name, categories }) => ({
-        name,
-        price: faker.number.int({ min: minPrice, max: maxPrice }),
-        unit: "100g",
-        pricePerUnit: faker.number.int({ min: minPrice / 5, max: maxPrice / 5 }),
-        categories: categories,
-      }))
+    if (!products) {
+      throw new Error(`Product data for ${store.name} not found.`)
+    }
 
     await prisma.store.create({
       data: {
-        name: storeName,
-        latitude: faker.location.latitude(),
-        longitude: faker.location.longitude(),
+        ...store,
         products: {
-          create: storeProducts.map(product => ({
-            name: `${faker.company.buzzAdjective()} ${product.name}`,
-            price: product.price,
-            unit: product.unit,
-            pricePerUnit: product.pricePerUnit,
+          create: products.map((product: Product) => ({
+            ...product,
             categories: {
               connectOrCreate: product.categories.map(categoryName => ({
                 where: { name: categoryName },

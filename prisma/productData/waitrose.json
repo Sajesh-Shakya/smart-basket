@@ -1,0 +1,6782 @@
+[
+  {
+    "name": "Essential Cucumber",
+    "price": 90,
+    "unit": "each",
+    "pricePerUnit": 90,
+    "categories": ["vegetables", "cucumber", "fresh produce"]
+  },
+  {
+    "name": "Essential Fairtrade Bananas",
+    "price": 100,
+    "unit": "each",
+    "pricePerUnit": 20,
+    "categories": ["fruit", "bananas", "fresh produce"]
+  },
+  {
+    "name": "Perfectly Ripe Avocados",
+    "price": 190,
+    "unit": "each",
+    "pricePerUnit": 95,
+    "categories": ["fruit", "avocados", "ripe", "ready to eat", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Perfectly Ripe Avocado",
+    "price": 120,
+    "unit": "each",
+    "pricePerUnit": 120,
+    "categories": ["fruit", "avocado", "ripe", "ready to eat", "fresh produce"]
+  },
+  {
+    "name": "Essential Free Range White Eggs",
+    "price": 145,
+    "unit": "each",
+    "pricePerUnit": 24,
+    "categories": ["eggs", "free range", "white eggs", "protein"]
+  },
+  {
+    "name": "Waitrose Raspberries",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 1734,
+    "categories": ["fruit", "berries", "raspberries", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Small Fairtrade Bananas",
+    "price": 125,
+    "unit": "each",
+    "pricePerUnit": 18,
+    "categories": ["fruit", "bananas", "small", "fresh produce"]
+  },
+  {
+    "name": "Essential Baked Beans in Tomato Sauce",
+    "price": 55,
+    "unit": "kg",
+    "pricePerUnit": 131,
+    "categories": ["canned food", "beans", "baked beans", "tomato sauce"]
+  },
+  {
+    "name": "Essential Little Gem Lettuce",
+    "price": 90,
+    "unit": "each",
+    "pricePerUnit": 45,
+    "categories": ["vegetables", "lettuce", "little gem", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Classic Vine Tomatoes",
+    "price": 230,
+    "unit": "kg",
+    "pricePerUnit": 512,
+    "categories": ["vegetables", "tomatoes", "vine tomatoes", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Raspberries",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 1667,
+    "categories": ["fruit", "berries", "raspberries", "fresh produce"]
+  },
+  {
+    "name": "Duchy Organic Fairtrade Bananas",
+    "price": 195,
+    "unit": "each",
+    "pricePerUnit": 32,
+    "categories": ["fruit", "bananas", "organic", "fresh produce"]
+  },
+  {
+    "name": "No.1 Red Choice Tomatoes",
+    "price": 270,
+    "unit": "kg",
+    "pricePerUnit": 900,
+    "categories": ["vegetables", "tomatoes", "fresh produce"]
+  },
+  {
+    "name": "Essential Natural Greek Style Yogurt",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 24,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy"]
+  },
+  {
+    "name": "Essential Frozen Blueberries",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 625,
+    "categories": ["fruit", "berries", "blueberries", "frozen"]
+  },
+  {
+    "name": "Essential Salad Mixed",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 95,
+    "categories": ["vegetables", "salad", "mixed salad", "fresh produce", "prepared"]
+  },
+  {
+    "name": "Essential Cherry Tomatoes",
+    "price": 155,
+    "unit": "kg",
+    "pricePerUnit": 310,
+    "categories": ["vegetables", "tomatoes", "cherry tomatoes", "fresh produce"]
+  },
+  {
+    "name": "Essential Still Natural Mineral Water",
+    "price": 200,
+    "unit": "100ml",
+    "pricePerUnit": 2,
+    "categories": ["drinks", "water", "still water", "mineral water"]
+  },
+  {
+    "name": "Waitrose Baby Spinach",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 134,
+    "categories": ["vegetables", "spinach", "baby spinach", "fresh produce"]
+  },
+  {
+    "name": "Essential Iceberg Lettuce",
+    "price": 95,
+    "unit": "each",
+    "pricePerUnit": 95,
+    "categories": ["vegetables", "lettuce", "iceberg lettuce", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Slower Reared 2 Chicken Breast Fillets",
+    "price": 440,
+    "unit": "kg",
+    "pricePerUnit": 1158,
+    "categories": ["meat", "chicken", "chicken breast", "slower reared"]
+  },
+  {
+    "name": "Waitrose 2 Mediterranean Sea Bass Fillets",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 3056,
+    "categories": ["fish", "sea bass", "fillets", "seafood"]
+  },
+  {
+    "name": "Essential Frozen Raspberries",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 715,
+    "categories": ["fruit", "berries", "raspberries", "frozen"]
+  },
+  {
+    "name": "Waitrose Baby Beetroot",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["vegetables", "beetroot", "baby beetroot", "fresh produce"]
+  },
+  {
+    "name": "Arla Lactofree Lactose Free Semi-Skimmed Milk Alternative",
+    "price": 195,
+    "unit": "litre",
+    "pricePerUnit": 195,
+    "categories": ["milk", "lactose free", "semi-skimmed milk", "dairy alternatives", "arla"]
+  },
+  {
+    "name": "Waitrose Wild Rocket",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["vegetables", "rocket", "wild rocket", "salad", "fresh produce"]
+  },
+  {
+    "name": "Essential Chickpeas in Water",
+    "price": 65,
+    "unit": "kg",
+    "pricePerUnit": 271,
+    "categories": ["canned food", "beans", "chickpeas", "legumes"]
+  },
+  {
+    "name": "Waitrose Smooth Orange Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "orange juice", "drinks", "smooth"]
+  },
+  {
+    "name": "Waitrose Romaine Lettuce",
+    "price": 140,
+    "unit": "each",
+    "pricePerUnit": 70,
+    "categories": ["vegetables", "lettuce", "romaine lettuce", "fresh produce"]
+  },
+  {
+    "name": "Duchy Organic Babyleaf & Rocket Salad",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 260,
+    "categories": ["vegetables", "salad", "mixed salad", "organic", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Butterhead & Spinach Salad",
+    "price": 190,
+    "unit": "100g",
+    "pricePerUnit": 159,
+    "categories": ["vegetables", "salad", "mixed salad", "butterhead", "spinach", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Trimmed Baby Sprouts",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 120,
+    "categories": ["vegetables", "sprouts", "baby sprouts", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Babyleaf Salad",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["vegetables", "salad", "babyleaf", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Watercress",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["vegetables", "watercress", "salad", "fresh produce"]
+  },
+  {
+    "name": "Duchy Organic Raspberries",
+    "price": 290,
+    "unit": "kg",
+    "pricePerUnit": 2320,
+    "categories": ["fruit", "berries", "raspberries", "organic", "fresh produce"]
+  },
+  {
+    "name": "Essential Coconut Milk",
+    "price": 100,
+    "unit": "litre",
+    "pricePerUnit": 250,
+    "categories": ["cooking ingredients", "coconut milk", "asian", "pantry"]
+  },
+  {
+    "name": "Waitrose Extra Virgin Olive Oil Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "olive oil", "vegetarian"]
+  },
+  {
+    "name": "Waitrose 6 Cumberland Pork Sausages",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["meat", "pork", "sausages", "cumberland"]
+  },
+  {
+    "name": "Waitrose Trimmed Tenderstem Broccoli",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["vegetables", "broccoli", "tenderstem", "fresh produce"]
+  },
+  {
+    "name": "Oatly Oat Drink Barista Edition Long Life",
+    "price": 230,
+    "unit": "litre",
+    "pricePerUnit": 230,
+    "categories": ["milk alternatives", "oat milk", "barista", "dairy free", "plant based", "long life", "oatly"]
+  },
+  {
+    "name": "Essential Chopped Tomatoes in Natural Juice",
+    "price": 220,
+    "unit": "kg",
+    "pricePerUnit": 138,
+    "categories": ["canned food", "tomatoes", "chopped tomatoes", "cooking ingredients"]
+  },
+  {
+    "name": "Essential Long Life Semi-Skimmed Milk",
+    "price": 120,
+    "unit": "litre",
+    "pricePerUnit": 120,
+    "categories": ["milk", "semi-skimmed milk", "long life", "uht"]
+  },
+  {
+    "name": "Essential Galia Melon",
+    "price": 220,
+    "unit": "each",
+    "pricePerUnit": 220,
+    "categories": ["fruit", "melon", "galia melon", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Croissants",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 50,
+    "categories": ["bakery", "croissants", "breakfast", "french", "pastries"]
+  },
+  {
+    "name": "Waitrose Pressed Apple Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "apple juice", "drinks", "pressed"]
+  },
+  {
+    "name": "Waitrose Sweet Cos",
+    "price": 155,
+    "unit": "each",
+    "pricePerUnit": 78,
+    "categories": ["vegetables", "lettuce", "cos lettuce", "sweet cos", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Orange Juice with Bits",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "orange juice", "drinks", "with bits"]
+  },
+  {
+    "name": "Yeo Valley Organic Natural Greek Style Yogurt",
+    "price": 235,
+    "unit": "100g",
+    "pricePerUnit": 52,
+    "categories": ["yogurt", "greek yogurt", "organic", "natural yogurt", "dairy", "yeo valley"]
+  },
+  {
+    "name": "Heinz Baked Beans Single Serve",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["canned food", "beans", "baked beans", "single serve"]
+  },
+  {
+    "name": "Essential Mini Apples",
+    "price": 120,
+    "unit": "each",
+    "pricePerUnit": 20,
+    "categories": ["fruit", "apples", "mini apples", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Egg Noodles",
+    "price": 125,
+    "unit": "kg",
+    "pricePerUnit": 455,
+    "categories": ["pasta", "noodles", "egg noodles", "asian"]
+  },
+  {
+    "name": "No. 1 Freshly Squeezed Orange Juice with Bits",
+    "price": 350,
+    "unit": "100ml",
+    "pricePerUnit": 35,
+    "categories": ["juice", "orange juice", "drinks", "freshly squeezed", "with bits"]
+  },
+  {
+    "name": "Charlie Bigham's Fish Pie for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 1912,
+    "categories": ["ready meals", "fish pie", "fish", "seafood", "individual portion"]
+  },
+  {
+    "name": "Waitrose Watercress Spinach Rocket Salad",
+    "price": 220,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["vegetables", "salad", "mixed salad", "watercress", "spinach", "rocket", "fresh produce"]
+  },
+  {
+    "name": "Evian Still Mineral Water",
+    "price": 450,
+    "unit": "100ml",
+    "pricePerUnit": 5,
+    "categories": ["drinks", "water", "still water", "mineral water", "evian"]
+  },
+  {
+    "name": "Essential 6 Wholemeal Pitta",
+    "price": 75,
+    "unit": "each",
+    "pricePerUnit": 12,
+    "categories": ["bread", "pitta", "wholemeal", "bakery"]
+  },
+  {
+    "name": "Essential Chopped Tomatoes in Natural Juice",
+    "price": 60,
+    "unit": "kg",
+    "pricePerUnit": 150,
+    "categories": ["canned food", "tomatoes", "chopped tomatoes", "cooking ingredients"]
+  },
+  {
+    "name": "Essential Oat Milk Unsweetened Dairy Free Milk Alternative",
+    "price": 140,
+    "unit": "litre",
+    "pricePerUnit": 140,
+    "categories": ["milk alternatives", "oat milk", "dairy free", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Waitrose Cantaloupe Melon",
+    "price": 295,
+    "unit": "each",
+    "pricePerUnit": 295,
+    "categories": ["fruit", "melon", "cantaloupe", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Extra Virgin Olive Oil & Roasted Garlic Flatbread",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 162,
+    "categories": ["bread", "flatbread", "olive oil", "garlic", "bakery"]
+  },
+  {
+    "name": "Waitrose Baby Sugar Snaps",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["vegetables", "sugar snaps", "baby vegetables", "fresh produce"]
+  },
+  {
+    "name": "Tyrrells Furrows Sea Salted Crisps",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["snacks", "crisps", "potato crisps", "sea salt", "tyrrells"]
+  },
+  {
+    "name": "Waitrose Belgian Dark Chocolate 72%",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 145,
+    "categories": ["confectionery", "chocolate", "dark chocolate", "belgian"]
+  },
+  {
+    "name": "Green & Black's Organic 85% Dark Chocolate Bar",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 278,
+    "categories": ["confectionery", "chocolate", "dark chocolate", "organic", "green & black's"]
+  },
+  {
+    "name": "Waitrose Tzatziki Dip",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["dips", "tzatziki", "greek", "yogurt dip"]
+  },
+  {
+    "name": "Waitrose Lambs Lettuce",
+    "price": 210,
+    "unit": "100g",
+    "pricePerUnit": 234,
+    "categories": ["vegetables", "lettuce", "lambs lettuce", "salad", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Ready Washed Spinach",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 85,
+    "categories": ["vegetables", "spinach", "washed", "prepared", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Sliced Runner Beans",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["vegetables", "beans", "runner beans", "sliced", "prepared", "fresh produce"]
+  },
+  {
+    "name": "Essential Frozen Dark Sweet Pitted Cherries",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 625,
+    "categories": ["fruit", "cherries", "pitted cherries", "frozen"]
+  },
+  {
+    "name": "Essential Long Life Skimmed Milk",
+    "price": 120,
+    "unit": "litre",
+    "pricePerUnit": 120,
+    "categories": ["milk", "skimmed milk", "long life", "uht"]
+  },
+  {
+    "name": "Waitrose Mango Chunks",
+    "price": 365,
+    "unit": "kg",
+    "pricePerUnit": 1304,
+    "categories": ["fruit", "mango", "mango chunks", "prepared fruit"]
+  },
+  {
+    "name": "Essential Iceberg Lettuce",
+    "price": 85,
+    "unit": "100g",
+    "pricePerUnit": 34,
+    "categories": ["vegetables", "lettuce", "iceberg lettuce", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Mini Watermelon",
+    "price": 355,
+    "unit": "each",
+    "pricePerUnit": 355,
+    "categories": ["fruit", "watermelon", "mini watermelon", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Cooked Flamegrilled Chicken Pieces",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 292,
+    "categories": ["meat", "chicken", "cooked chicken", "flamegrilled", "ready to eat"]
+  },
+  {
+    "name": "Heinz Baked Beans",
+    "price": 140,
+    "unit": "kg",
+    "pricePerUnit": 338,
+    "categories": ["canned food", "beans", "baked beans"]
+  },
+  {
+    "name": "Activia Rhubarb Gut Health Yogurts",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "rhubarb", "gut health", "probiotic", "dairy", "activia"]
+  },
+  {
+    "name": "Highland Spring Still Water",
+    "price": 365,
+    "unit": "100ml",
+    "pricePerUnit": 4,
+    "categories": ["drinks", "water", "still water", "mineral water", "highland spring"]
+  },
+  {
+    "name": "Waitrose Roast Chicken Breast Fillets 2",
+    "price": 540,
+    "unit": "kg",
+    "pricePerUnit": 2250,
+    "categories": ["meat", "chicken", "chicken breast", "cooked chicken", "ready to eat"]
+  },
+  {
+    "name": "Yorkshire Provender Roast Chicken Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "chicken soup", "roast chicken", "prepared food"]
+  },
+  {
+    "name": "Waitrose Wholemeal Farmhouse Medium Sliced",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 19,
+    "categories": ["bread", "wholemeal bread", "medium sliced", "farmhouse", "bakery"]
+  },
+  {
+    "name": "Fage Total 5% Fat Natural Greek Yogurt Large",
+    "price": 480,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "full fat", "dairy", "fage", "large size"]
+  },
+  {
+    "name": "Essential Porridge Oats 1kg",
+    "price": 125,
+    "unit": "100g",
+    "pricePerUnit": 12,
+    "categories": ["breakfast", "cereals", "oats", "porridge", "large size"]
+  },
+  {
+    "name": "Waitrose Red Chicory",
+    "price": 175,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["vegetables", "chicory", "red chicory", "fresh produce"]
+  },
+  {
+    "name": "No.1 British Free Range 6 Pork Sausages",
+    "price": 316,
+    "unit": "kg",
+    "pricePerUnit": 790,
+    "categories": ["meat", "pork", "sausages", "british", "free range"]
+  },
+  {
+    "name": "Waitrose Caesar Salad",
+    "price": 235,
+    "unit": "100g",
+    "pricePerUnit": 94,
+    "categories": ["prepared food", "salad", "caesar salad", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Pomegranate",
+    "price": 295,
+    "unit": "kg",
+    "pricePerUnit": 1405,
+    "categories": ["fruit", "pomegranate", "fresh produce"]
+  },
+  {
+    "name": "No.1 British Free Range 12 Pork Sausages",
+    "price": 600,
+    "unit": "kg",
+    "pricePerUnit": 834,
+    "categories": ["meat", "pork", "sausages", "british", "free range", "large pack"]
+  },
+  {
+    "name": "No.1 British Free Range 12 Pork Chipolatas",
+    "price": 316,
+    "unit": "kg",
+    "pricePerUnit": 843,
+    "categories": ["meat", "pork", "chipolatas", "british", "free range"]
+  },
+  {
+    "name": "Essential Mackerel Fillets in Spring Water",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 122,
+    "categories": ["fish", "mackerel", "mackerel fillets", "canned fish", "seafood"]
+  },
+  {
+    "name": "Waitrose Smooth Orange Juice Large",
+    "price": 360,
+    "unit": "100ml",
+    "pricePerUnit": 21,
+    "categories": ["juice", "orange juice", "drinks", "smooth", "large size"]
+  },
+  {
+    "name": "Waitrose 2 Lightly Smoked Salmon Fillets",
+    "price": 750,
+    "unit": "kg",
+    "pricePerUnit": 3125,
+    "categories": ["fish", "salmon", "smoked salmon", "fillets", "seafood"]
+  },
+  {
+    "name": "Essential Soya Unsweetened Milk Alternative",
+    "price": 130,
+    "unit": "litre",
+    "pricePerUnit": 130,
+    "categories": ["milk alternatives", "soya milk", "dairy free", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Waitrose Pains Au Chocolat",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 50,
+    "categories": ["bakery", "pains au chocolat", "chocolate", "pastries", "breakfast"]
+  },
+  {
+    "name": "Essential Wholewheat Biscuits 24s",
+    "price": 225,
+    "unit": "each",
+    "pricePerUnit": 9,
+    "categories": ["breakfast", "cereals", "wholewheat biscuits"]
+  },
+  {
+    "name": "Essential Thin & Crispy Cheese & Tomato Pizza",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 1057,
+    "categories": ["frozen food", "pizza", "cheese", "tomato", "thin crust"]
+  },
+  {
+    "name": "Waitrose Stonebaked Margherita Pizza",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1405,
+    "categories": ["frozen food", "pizza", "margherita", "stonebaked"]
+  },
+  {
+    "name": "Waitrose Wild Rocket",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["vegetables", "rocket", "wild rocket", "salad", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Mediterranean Inspired Vegetable Quiche",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 94,
+    "categories": ["quiche", "vegetable quiche", "savory pastry", "vegetarian"]
+  },
+  {
+    "name": "Green & Black's Organic 70% Dark Chocolate Bar",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 278,
+    "categories": ["confectionery", "chocolate", "dark chocolate", "organic", "green & black's"]
+  },
+  {
+    "name": "Yeo Valley Organic Kefir Natural Yogurt",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["yogurt", "kefir", "natural yogurt", "organic", "dairy", "gut health", "yeo valley"]
+  },
+  {
+    "name": "Tyrrells Mature Cheddar & Chive Crisps",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["snacks", "crisps", "potato crisps", "cheese", "chive", "tyrrells"]
+  },
+  {
+    "name": "Essential Still Natural Mineral Water 6x500ml",
+    "price": 170,
+    "unit": "100ml",
+    "pricePerUnit": 6,
+    "categories": ["drinks", "water", "still water", "mineral water", "multipack"]
+  },
+  {
+    "name": "Essential 2 Garlic Baguettes",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 48,
+    "categories": ["bread", "garlic bread", "baguettes", "frozen"]
+  },
+  {
+    "name": "Essential Pure Orange Juice",
+    "price": 200,
+    "unit": "100ml",
+    "pricePerUnit": 20,
+    "categories": ["juice", "orange juice", "drinks", "pure"]
+  },
+  {
+    "name": "Waitrose Guacamole Dip",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 109,
+    "categories": ["dips", "guacamole", "avocado", "mexican"]
+  },
+  {
+    "name": "Waitrose Prepared Vegetable Trio",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["vegetables", "prepared vegetables", "vegetable mix", "fresh produce"]
+  },
+  {
+    "name": "Heinz Tomato Ketchup",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 54,
+    "categories": ["condiments", "ketchup", "tomato", "sauce"]
+  },
+  {
+    "name": "Essential Apple Juice",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 15,
+    "categories": ["juice", "apple juice", "drinks"]
+  },
+  {
+    "name": "Waitrose 4 Scottish Salmon Fillets",
+    "price": 1050,
+    "unit": "kg",
+    "pricePerUnit": 2188,
+    "categories": ["fish", "salmon", "salmon fillets", "scottish", "seafood"]
+  },
+  {
+    "name": "Waitrose Pitted Medjool Dates",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1819,
+    "categories": ["fruit", "dates", "medjool dates", "dried fruit", "pitted"]
+  },
+  {
+    "name": "Waitrose Multi-Seeded Farmhouse Bread",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 20,
+    "categories": ["bread", "seeded bread", "farmhouse", "bakery"]
+  },
+  {
+    "name": "Waitrose Babyleaf Herb Salad",
+    "price": 210,
+    "unit": "100g",
+    "pricePerUnit": 210,
+    "categories": ["vegetables", "salad", "babyleaf", "herb", "fresh produce"]
+  },
+  {
+    "name": "Yeo Valley Bio Live Organic Natural Yogurt",
+    "price": 380,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["yogurt", "natural yogurt", "bio live", "organic", "dairy", "yeo valley"]
+  },
+  {
+    "name": "Activia Strawberry Gut Health Yogurts",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "strawberry", "gut health", "probiotic", "dairy", "activia"]
+  },
+  {
+    "name": "Waitrose 2 Almond Croissants",
+    "price": 250,
+    "unit": "each",
+    "pricePerUnit": 125,
+    "categories": ["bakery", "croissants", "almond", "pastries", "breakfast"]
+  },
+  {
+    "name": "Waitrose Roasted Red Pepper Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "red pepper", "vegetarian"]
+  },
+  {
+    "name": "Alpro No Added Sugar Chilled Dairy Free Almond Milk Alternative",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": [
+      "milk alternatives",
+      "almond milk",
+      "dairy free",
+      "no added sugar",
+      "chilled",
+      "plant based",
+      "alpro"
+    ]
+  },
+  {
+    "name": "Waitrose Beetroot Salad",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 115,
+    "categories": ["vegetables", "salad", "beetroot", "prepared", "fresh produce"]
+  },
+  {
+    "name": "Muller Corner Red Cherry Yogurt Single",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 70,
+    "categories": ["yogurt", "cherry", "fruit yogurt", "dairy"]
+  },
+  {
+    "name": "Duchy Organic Chickpeas in Water",
+    "price": 115,
+    "unit": "kg",
+    "pricePerUnit": 468,
+    "categories": ["canned food", "beans", "chickpeas", "organic", "legumes"]
+  },
+  {
+    "name": "Essential Pure Apple Juice",
+    "price": 160,
+    "unit": "100ml",
+    "pricePerUnit": 16,
+    "categories": ["juice", "apple juice", "drinks", "pure"]
+  },
+  {
+    "name": "Essential Honeydew Melon",
+    "price": 220,
+    "unit": "each",
+    "pricePerUnit": 220,
+    "categories": ["fruit", "melon", "honeydew melon", "fresh produce"]
+  },
+  {
+    "name": "The Tofoo Co. Naked Tofu",
+    "price": 240,
+    "unit": "kg",
+    "pricePerUnit": 858,
+    "categories": ["vegetarian", "vegan", "tofu", "plant protein", "plant based", "the tofoo co."]
+  },
+  {
+    "name": "Essential Frozen Strawberries",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 625,
+    "categories": ["fruit", "berries", "strawberries", "frozen"]
+  },
+  {
+    "name": "Waitrose Cream of Tomato Soup",
+    "price": 65,
+    "unit": "100g",
+    "pricePerUnit": 16,
+    "categories": ["soup", "tomato soup", "prepared food"]
+  },
+  {
+    "name": "Sweet & Tender Vegetable Stir Fry",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 129,
+    "categories": ["vegetables", "stir fry", "prepared vegetables", "fresh produce"]
+  },
+  {
+    "name": "Tyrrells Sweet Chilli & Red Pepper Crisps",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["snacks", "crisps", "potato crisps", "sweet chilli", "red pepper", "tyrrells"]
+  },
+  {
+    "name": "Waitrose British Baby Potatoes",
+    "price": 120,
+    "unit": "kg",
+    "pricePerUnit": 600,
+    "categories": ["vegetables", "potatoes", "baby potatoes", "british", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Pork & Caramelised Onion Sausages",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["meat", "pork", "sausages", "caramelised onion"]
+  },
+  {
+    "name": "Waitrose Blacktail Free Range Very Large Eggs",
+    "price": 310,
+    "unit": "each",
+    "pricePerUnit": 52,
+    "categories": ["eggs", "free range", "large eggs", "blacktail", "protein"]
+  },
+  {
+    "name": "Essential Houmous",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["dips", "hummus", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Whole Roast Chicken",
+    "price": 700,
+    "unit": "kg",
+    "pricePerUnit": 700,
+    "categories": ["meat", "chicken", "whole chicken", "cooked chicken", "ready to eat"]
+  },
+  {
+    "name": "The Collective Strawberry Suckies Kids Yogurts",
+    "price": 75,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["yogurt", "kids yogurt", "strawberry", "dairy", "pouch"]
+  },
+  {
+    "name": "Essential Tomato Ketchup",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 20,
+    "categories": ["condiments", "ketchup", "tomato", "sauce"]
+  },
+  {
+    "name": "Minor Figures Oat Barista Organic Milk Alternative",
+    "price": 155,
+    "unit": "litre",
+    "pricePerUnit": 155,
+    "categories": ["milk alternatives", "oat milk", "barista", "organic", "dairy free", "plant based", "minor figures"]
+  },
+  {
+    "name": "Essential Frozen Mango Chunks",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 556,
+    "categories": ["fruit", "mango", "mango chunks", "frozen"]
+  },
+  {
+    "name": "Waitrose Broccoli, Spinach & Ricotta Quiche",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 94,
+    "categories": ["quiche", "broccoli", "spinach", "ricotta", "savory pastry", "vegetarian"]
+  },
+  {
+    "name": "Essential Mashed Potatoes",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 250,
+    "categories": ["prepared food", "potatoes", "mashed potatoes", "side dish"]
+  },
+  {
+    "name": "Waitrose Frites",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 867,
+    "categories": ["frozen food", "potatoes", "fries", "french fries", "side dish"]
+  },
+  {
+    "name": "Rachel's Organic Divine Rice Pudding",
+    "price": 235,
+    "unit": "100g",
+    "pricePerUnit": 78,
+    "categories": ["dessert", "rice pudding", "organic", "dairy", "rachel's"]
+  },
+  {
+    "name": "Waitrose Marinated Chargrilled Italian Artichokes",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["antipasti", "artichokes", "chargrilled", "marinated"]
+  },
+  {
+    "name": "Waitrose Fresh Beetroot Pouch",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["vegetables", "beetroot", "fresh beetroot", "prepared", "pouch"]
+  },
+  {
+    "name": "Waitrose Italian Macaroni Cheese for 1",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 938,
+    "categories": ["ready meals", "macaroni cheese", "pasta", "individual portion"]
+  },
+  {
+    "name": "Essential Wholemeal Baps",
+    "price": 95,
+    "unit": "each",
+    "pricePerUnit": 16,
+    "categories": ["bread", "baps", "wholemeal", "bakery"]
+  },
+  {
+    "name": "Waitrose Tomato Salsa Dip",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "salsa", "tomato", "mexican"]
+  },
+  {
+    "name": "Activia Cherry No Added Sugar Gut Health Yogurt Multipack",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "cherry", "no added sugar", "gut health", "probiotic", "dairy", "multipack", "activia"]
+  },
+  {
+    "name": "Essential Fruit & Nut Muesli 1kg",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 30,
+    "categories": ["breakfast", "cereals", "muesli", "fruit", "nuts", "large size"]
+  },
+  {
+    "name": "Activia Peach No Added Sugar Gut Health Yogurt Multipack",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "peach", "no added sugar", "gut health", "probiotic", "dairy", "multipack", "activia"]
+  },
+  {
+    "name": "Essential 8 Large Wholemeal Tortilla Wraps",
+    "price": 155,
+    "unit": "each",
+    "pricePerUnit": 19,
+    "categories": ["bread", "tortillas", "wraps", "wholemeal", "mexican"]
+  },
+  {
+    "name": "Charlie Bigham's Fish Pie for 2",
+    "price": 840,
+    "unit": "kg",
+    "pricePerUnit": 1283,
+    "categories": ["ready meals", "fish pie", "fish", "seafood", "sharing portion"]
+  },
+  {
+    "name": "Innocent Pure Smooth Orange Fruit Juice Large",
+    "price": 460,
+    "unit": "100ml",
+    "pricePerUnit": 34,
+    "categories": ["juice", "orange juice", "drinks", "smooth", "large size", "innocent"]
+  },
+  {
+    "name": "Essential Lentils in Water",
+    "price": 65,
+    "unit": "kg",
+    "pricePerUnit": 250,
+    "categories": ["canned food", "lentils", "legumes"]
+  },
+  {
+    "name": "No. 1 Freshly Squeezed Smooth Orange Juice",
+    "price": 350,
+    "unit": "100ml",
+    "pricePerUnit": 35,
+    "categories": ["juice", "orange juice", "drinks", "freshly squeezed", "smooth"]
+  },
+  {
+    "name": "Waitrose Essential Pitted Green Olives",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 167,
+    "categories": ["antipasti", "olives", "green olives", "pitted"]
+  },
+  {
+    "name": "Waitrose 2 Mediterranean Sea Bream Fillets",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 3056,
+    "categories": ["fish", "sea bream", "fillets", "seafood"]
+  },
+  {
+    "name": "Waitrose Mediterranean Nocellara Kalamata & Gordal Olives",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 276,
+    "categories": ["antipasti", "olives", "mixed olives"]
+  },
+  {
+    "name": "Essential Cooked Chicken Breast Pieces",
+    "price": 325,
+    "unit": "100g",
+    "pricePerUnit": 136,
+    "categories": ["meat", "chicken", "chicken breast", "cooked chicken", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Mixed Seeds",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 110,
+    "categories": ["seeds", "mixed seeds", "health foods", "snacks"]
+  },
+  {
+    "name": "Fage Total 0% Fat Free Natural Greek Yogurt Large",
+    "price": 480,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "fat free", "dairy", "fage", "large size"]
+  },
+  {
+    "name": "Weetabix 48 pack 48s",
+    "price": 450,
+    "unit": "each",
+    "pricePerUnit": 9,
+    "categories": ["breakfast", "cereals", "wheat biscuits", "weetabix", "large pack"]
+  },
+  {
+    "name": "Essential MSC Tuna Chunks in Spring Water",
+    "price": 475,
+    "unit": "100g",
+    "pricePerUnit": 107,
+    "categories": ["fish", "tuna", "canned fish", "msc certified", "seafood"]
+  },
+  {
+    "name": "Essential Long Life Whole Milk",
+    "price": 120,
+    "unit": "litre",
+    "pricePerUnit": 120,
+    "categories": ["milk", "whole milk", "long life", "uht"]
+  },
+  {
+    "name": "Waitrose Medjool Dates",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1188,
+    "categories": ["fruit", "dates", "medjool dates", "dried fruit"]
+  },
+  {
+    "name": "Duchy Organic Avocado",
+    "price": 140,
+    "unit": "each",
+    "pricePerUnit": 140,
+    "categories": ["fruit", "avocado", "organic", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Super Bright Pan Fry",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 67,
+    "categories": ["vegetables", "stir fry", "prepared vegetables", "fresh produce"]
+  },
+  {
+    "name": "Biomel Belgian Dark Chocolate Milk Alternative Shot",
+    "price": 125,
+    "unit": "100ml",
+    "pricePerUnit": 100,
+    "categories": ["milk alternatives", "plant based drinks", "chocolate", "belgian", "dairy free", "biomel"]
+  },
+  {
+    "name": "Essential Basmati Rice",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 250,
+    "categories": ["rice", "basmati rice", "cooking ingredients"]
+  },
+  {
+    "name": "Essential Plain White Flour",
+    "price": 85,
+    "unit": "kg",
+    "pricePerUnit": 57,
+    "categories": ["baking", "flour", "plain flour", "white flour"]
+  },
+  {
+    "name": "Waitrose Pink Grapefruit Fruit Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "grapefruit juice", "pink grapefruit", "drinks"]
+  },
+  {
+    "name": "Waitrose Mango Chunks",
+    "price": 450,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["fruit", "mango", "mango chunks", "prepared fruit"]
+  },
+  {
+    "name": "Essential Bran Flakes 750g",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 20,
+    "categories": ["breakfast", "cereals", "bran flakes", "large size"]
+  },
+  {
+    "name": "Waitrose Almonds",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["nuts", "almonds", "snacks"]
+  },
+  {
+    "name": "Waitrose Clementine Fruit Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "clementine juice", "drinks"]
+  },
+  {
+    "name": "No. 1 Sicilian Blood Orange Juice",
+    "price": 350,
+    "unit": "100ml",
+    "pricePerUnit": 35,
+    "categories": ["juice", "blood orange juice", "sicilian", "drinks"]
+  },
+  {
+    "name": "Waitrose Ricotta Stuffed Cherry Peppers",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 297,
+    "categories": ["antipasti", "peppers", "cherry peppers", "ricotta", "stuffed"]
+  },
+  {
+    "name": "Essential Spinach & Ricotta Tortelloni",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 667,
+    "categories": ["pasta", "tortelloni", "spinach", "ricotta", "vegetarian"]
+  },
+  {
+    "name": "Tyrrells Veg Crisps with Sea Salt",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 160,
+    "categories": ["snacks", "crisps", "vegetable crisps", "sea salt", "tyrrells"]
+  },
+  {
+    "name": "Essential Side Salad",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 96,
+    "categories": ["vegetables", "salad", "side salad", "fresh produce"]
+  },
+  {
+    "name": "Duchy Organic Strong White Bread Flour",
+    "price": 160,
+    "unit": "kg",
+    "pricePerUnit": 107,
+    "categories": ["baking", "flour", "bread flour", "white flour", "strong", "organic"]
+  },
+  {
+    "name": "Waitrose Cooked Flamegrilled Chicken Pieces",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 213,
+    "categories": ["meat", "chicken", "cooked chicken", "flamegrilled", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Tomato Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "tomato juice", "drinks", "vegetable juice"]
+  },
+  {
+    "name": "Essential 10 Frozen Cod Fish Fingers MSC",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 867,
+    "categories": ["frozen food", "fish", "cod", "fish fingers", "msc certified"]
+  },
+  {
+    "name": "Waitrose Walnuts",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["nuts", "walnuts", "snacks"]
+  },
+  {
+    "name": "Solero Exotic Ice cream Lolly",
+    "price": 290,
+    "unit": "100ml",
+    "pricePerUnit": 108,
+    "categories": ["ice cream", "ice lollies", "fruit", "frozen desserts"]
+  },
+  {
+    "name": "Waitrose Orange Juice with Bits Large",
+    "price": 360,
+    "unit": "100ml",
+    "pricePerUnit": 21,
+    "categories": ["juice", "orange juice", "drinks", "with bits", "large size"]
+  },
+  {
+    "name": "The Collective Cultured Kefir Natural Yogurt",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 69,
+    "categories": ["yogurt", "kefir", "natural yogurt", "dairy", "gut health"]
+  },
+  {
+    "name": "Rodda's Classic Cornish Clotted Cream",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 133,
+    "categories": ["cream", "clotted cream", "dairy", "cornish", "rodda's"]
+  },
+  {
+    "name": "Tilda Pure Basmati Rice",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 660,
+    "categories": ["rice", "basmati rice", "cooking ingredients", "tilda"]
+  },
+  {
+    "name": "Waitrose Gnocchi",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["pasta", "gnocchi", "potato"]
+  },
+  {
+    "name": "Charlie Bigham's Lasagne for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 1831,
+    "categories": ["ready meals", "lasagne", "pasta", "individual portion"]
+  },
+  {
+    "name": "Waitrose British Pork, Bramley Apple Sausages",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["meat", "pork", "sausages", "apple", "british"]
+  },
+  {
+    "name": "Heinz Baked Beans No Added Sugar Single Serve",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["canned food", "beans", "baked beans", "no added sugar", "single serve"]
+  },
+  {
+    "name": "Oatly Oat Drink Whole Chilled",
+    "price": 230,
+    "unit": "litre",
+    "pricePerUnit": 230,
+    "categories": ["milk alternatives", "oat milk", "whole", "dairy free", "plant based", "chilled", "oatly"]
+  },
+  {
+    "name": "Waitrose Italian Stone In Nocellara Olives",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 267,
+    "categories": ["antipasti", "olives", "nocellara olives"]
+  },
+  {
+    "name": "No.1 2 Sicilian Lemon Tarts",
+    "price": 475,
+    "unit": "100g",
+    "pricePerUnit": 317,
+    "categories": ["dessert", "tarts", "lemon tarts", "sicilian", "pastry"]
+  },
+  {
+    "name": "Waitrose Chilli Beetroot",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["vegetables", "beetroot", "chilli", "prepared"]
+  },
+  {
+    "name": "Crosta Mollica 2 Frozen Margherita Sourdough Pizzas",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 1262,
+    "categories": ["frozen food", "pizza", "margherita", "sourdough", "crosta mollica"]
+  },
+  {
+    "name": "Erdinger Weissbräu Alcohol Free Wheat Beer",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 420,
+    "categories": ["drinks", "beer", "alcohol free", "wheat beer", "german", "erdinger"]
+  },
+  {
+    "name": "Waitrose Orange, Mango & Passionfruit Fruit Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "mixed juice", "orange", "mango", "passion fruit", "drinks"]
+  },
+  {
+    "name": "Waitrose Moroccan Style Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "moroccan", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Sun-Dried Tomatoes",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1539,
+    "categories": ["antipasti", "tomatoes", "sun-dried tomatoes"]
+  },
+  {
+    "name": "Adnams Ghost Ship 0.5% Low Alcohol Beer",
+    "price": 175,
+    "unit": "litre",
+    "pricePerUnit": 350,
+    "categories": ["drinks", "beer", "low alcohol", "craft beer", "adnams"]
+  },
+  {
+    "name": "Waitrose Green Pesto with Basil",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 190,
+    "categories": ["cooking sauces", "pesto", "basil"]
+  },
+  {
+    "name": "Waitrose Cooked Tikka Chicken Pieces",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 292,
+    "categories": ["meat", "chicken", "tikka", "cooked chicken", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Lentil Protein Noodles",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 546,
+    "categories": ["pasta", "noodles", "lentil", "protein", "plant based"]
+  },
+  {
+    "name": "Essential Vegetable Oil",
+    "price": 200,
+    "unit": "100ml",
+    "pricePerUnit": 20,
+    "categories": ["cooking ingredients", "oil", "vegetable oil"]
+  },
+  {
+    "name": "Waitrose Easter 4 Hot Cross Buns",
+    "price": 125,
+    "unit": "each",
+    "pricePerUnit": 31,
+    "categories": ["bakery", "hot cross buns", "easter", "seasonal"]
+  },
+  {
+    "name": "Essential Plum Tomatoes",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 330,
+    "categories": ["canned food", "tomatoes", "plum tomatoes", "cooking ingredients"]
+  },
+  {
+    "name": "Waitrose Wild Rocket Salad",
+    "price": 190,
+    "unit": "100g",
+    "pricePerUnit": 173,
+    "categories": ["vegetables", "salad", "rocket", "wild rocket", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Spanish Manzanilla Olives & Manchego",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 267,
+    "categories": ["antipasti", "olives", "manzanilla olives", "manchego cheese", "spanish"]
+  },
+  {
+    "name": "Arla Lactofree Whole Dairy Drink",
+    "price": 195,
+    "unit": "litre",
+    "pricePerUnit": 195,
+    "categories": ["milk", "lactose free", "whole milk", "dairy alternatives", "arla"]
+  },
+  {
+    "name": "Waitrose 6 Frozen Breaded Cod Fingers",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1213,
+    "categories": ["frozen food", "fish", "cod", "fish fingers", "breaded"]
+  },
+  {
+    "name": "Waitrose Large Passion Fruit",
+    "price": 250,
+    "unit": "each",
+    "pricePerUnit": 125,
+    "categories": ["fruit", "passion fruit", "exotic fruit", "fresh produce"]
+  },
+  {
+    "name": "Bio-tiful Dairy Original Kefir Drink",
+    "price": 370,
+    "unit": "100ml",
+    "pricePerUnit": 37,
+    "categories": ["yogurt drink", "kefir", "probiotic", "dairy", "gut health"]
+  },
+  {
+    "name": "Duchy Organic Medjool Dates",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1667,
+    "categories": ["fruit", "dates", "medjool dates", "dried fruit", "organic"]
+  },
+  {
+    "name": "Essential Mackerel Fillets in Olive Oil",
+    "price": 125,
+    "unit": "100g",
+    "pricePerUnit": 153,
+    "categories": ["fish", "mackerel", "mackerel fillets", "olive oil", "canned fish", "seafood"]
+  },
+  {
+    "name": "Duchy Organic Frozen Berry Mix",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 1167,
+    "categories": ["fruit", "berries", "mixed berries", "frozen", "organic"]
+  },
+  {
+    "name": "Weetabix",
+    "price": 355,
+    "unit": "each",
+    "pricePerUnit": 15,
+    "categories": ["breakfast", "cereals", "wheat biscuits", "weetabix"]
+  },
+  {
+    "name": "Alpro Organic Soya Long Life No Sugar Dairy Free Milk Alternative",
+    "price": 220,
+    "unit": "litre",
+    "pricePerUnit": 220,
+    "categories": [
+      "milk alternatives",
+      "soya milk",
+      "organic",
+      "no sugar",
+      "dairy free",
+      "plant based",
+      "long life",
+      "alpro"
+    ]
+  },
+  {
+    "name": "Muller Fruit Corner Vanilla with Chocolate Balls Yogurt Single",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 77,
+    "categories": ["yogurt", "vanilla", "chocolate", "dessert", "dairy"]
+  },
+  {
+    "name": "Fage Total 0% Fat Free Natural Greek Yogurt",
+    "price": 370,
+    "unit": "100g",
+    "pricePerUnit": 82,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "fat free", "dairy", "fage"]
+  },
+  {
+    "name": "Biotiful Gut Health Original Kefir Yogurt",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["yogurt", "kefir", "gut health", "probiotic", "dairy"]
+  },
+  {
+    "name": "Essential Carrot, Swede & Potato Mash",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 413,
+    "categories": ["prepared food", "mash", "vegetables", "carrot", "swede", "potato", "side dish"]
+  },
+  {
+    "name": "Waitrose Garlic & Jalapeño Greek Halikidiki Olives",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 267,
+    "categories": ["antipasti", "olives", "halkidiki olives", "garlic", "jalapeño", "greek"]
+  },
+  {
+    "name": "Duchy Organic Chopped Tomatoes in Juice",
+    "price": 130,
+    "unit": "kg",
+    "pricePerUnit": 325,
+    "categories": ["canned food", "tomatoes", "chopped tomatoes", "organic", "cooking ingredients"]
+  },
+  {
+    "name": "Alpro Oat No Sugar Chilled Dairy Free Drink",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": ["milk alternatives", "oat milk", "no sugar", "dairy free", "plant based", "chilled", "alpro"]
+  },
+  {
+    "name": "Charlie Bigham's Cottage Pie for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 2000,
+    "categories": ["ready meals", "cottage pie", "beef", "individual portion", "british"]
+  },
+  {
+    "name": "Oatly Oat Drink Semi Chilled",
+    "price": 230,
+    "unit": "litre",
+    "pricePerUnit": 230,
+    "categories": ["milk alternatives", "oat milk", "semi", "dairy free", "plant based", "chilled", "oatly"]
+  },
+  {
+    "name": "Essential Carrot Batons",
+    "price": 130,
+    "unit": "kg",
+    "pricePerUnit": 325,
+    "categories": ["vegetables", "carrots", "carrot batons", "prepared", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Greek Style Side Salad",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 140,
+    "categories": ["vegetables", "salad", "greek style", "side salad", "fresh produce"]
+  },
+  {
+    "name": "Essential Original Blend 160 Tea Bags",
+    "price": 230,
+    "unit": "100g",
+    "pricePerUnit": 46,
+    "categories": ["tea", "black tea", "tea bags", "large pack"]
+  },
+  {
+    "name": "Waitrose Walnuts",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 1834,
+    "categories": ["nuts", "walnuts", "snacks"]
+  },
+  {
+    "name": "Mutti Finely Chopped Tomatoes",
+    "price": 575,
+    "unit": "kg",
+    "pricePerUnit": 360,
+    "categories": ["canned food", "tomatoes", "chopped tomatoes", "cooking ingredients", "mutti"]
+  },
+  {
+    "name": "Arla Lactofree Lactose Free Skimmed Milk Alternative",
+    "price": 195,
+    "unit": "litre",
+    "pricePerUnit": 195,
+    "categories": ["milk", "lactose free", "skimmed milk", "dairy alternatives", "arla"]
+  },
+  {
+    "name": "Waitrose Mediterranean Style Vegetables",
+    "price": 235,
+    "unit": "kg",
+    "pricePerUnit": 588,
+    "categories": ["vegetables", "mediterranean vegetables", "mixed vegetables", "fresh produce"]
+  },
+  {
+    "name": "Waitrose Mixed Bean Salad",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 109,
+    "categories": ["vegetables", "beans", "mixed beans", "salad", "fresh produce"]
+  },
+  {
+    "name": "Vadasz Kimchi",
+    "price": 495,
+    "unit": "100g",
+    "pricePerUnit": 124,
+    "categories": ["vegetables", "fermented", "kimchi", "korean", "probiotic", "vadasz"]
+  },
+  {
+    "name": "Muller Rice Original Low Fat Pudding",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 56,
+    "categories": ["dessert", "rice pudding", "low fat", "dairy"]
+  },
+  {
+    "name": "Vita Coco Original Coconut Water Large",
+    "price": 420,
+    "unit": "100ml",
+    "pricePerUnit": 42,
+    "categories": ["drinks", "coconut water", "hydration", "natural", "large size", "vita coco"]
+  },
+  {
+    "name": "Essential Self Raising White Wheat Flour",
+    "price": 85,
+    "unit": "kg",
+    "pricePerUnit": 57,
+    "categories": ["baking", "flour", "self raising flour", "white flour"]
+  },
+  {
+    "name": "Strong Roots Oven Baked Sweet Potato Fries",
+    "price": 255,
+    "unit": "kg",
+    "pricePerUnit": 510,
+    "categories": ["frozen food", "vegetables", "sweet potato", "fries", "side dish", "strong roots"]
+  },
+  {
+    "name": "Waitrose Mediterranean Olives with Herbes De Provence",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 276,
+    "categories": ["antipasti", "olives", "herbs de provence"]
+  },
+  {
+    "name": "Waitrose Fairtrade Golden Caster Sugar",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 300,
+    "categories": ["baking", "sugar", "caster sugar", "golden"]
+  },
+  {
+    "name": "Essential Mixed Bean Salad in Water",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 371,
+    "categories": ["canned food", "beans", "mixed beans", "salad"]
+  },
+  {
+    "name": "Waitrose Mushroom Stir Fry",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 550,
+    "categories": ["vegetables", "mushrooms", "stir fry", "prepared vegetables", "fresh produce"]
+  },
+  {
+    "name": "Essential Frozen Berries",
+    "price": 420,
+    "unit": "kg",
+    "pricePerUnit": 420,
+    "categories": ["fruit", "berries", "mixed berries", "frozen"]
+  },
+  {
+    "name": "Waitrose Easter 9 Richly Fruited Mini Hot Cross Buns",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 22,
+    "categories": ["bakery", "hot cross buns", "mini", "fruited", "easter", "seasonal"]
+  },
+  {
+    "name": "Waitrose Pressed Apple Juice Large",
+    "price": 360,
+    "unit": "100ml",
+    "pricePerUnit": 21,
+    "categories": ["juice", "apple juice", "drinks", "pressed", "large size"]
+  },
+  {
+    "name": "Waitrose Hearty Chicken & Vegetable Broth",
+    "price": 232,
+    "unit": "100g",
+    "pricePerUnit": 39,
+    "categories": ["soup", "chicken soup", "vegetable", "broth", "prepared food"]
+  },
+  {
+    "name": "Muller Corner Peach & Apricot Yogurt Single",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 70,
+    "categories": ["yogurt", "peach", "apricot", "fruit yogurt", "dairy"]
+  },
+  {
+    "name": "Tilda Pure Basmati Rice",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["rice", "basmati rice", "cooking ingredients", "tilda"]
+  },
+  {
+    "name": "Alpro Soya No Sugar Dairy Free Yogurt Alternative",
+    "price": 240,
+    "unit": "100g",
+    "pricePerUnit": 48,
+    "categories": ["yogurt alternatives", "soya yogurt", "no sugar", "dairy free", "plant based", "alpro"]
+  },
+  {
+    "name": "Essential Salad Bowl",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 95,
+    "categories": ["vegetables", "salad", "mixed salad", "fresh produce"]
+  },
+  {
+    "name": "Essential Garlic Baguette",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 52,
+    "categories": ["bread", "garlic bread", "baguette", "frozen"]
+  },
+  {
+    "name": "Essential Original Blend Decaf 80 Tea Bags",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 74,
+    "categories": ["tea", "decaf tea", "black tea", "tea bags"]
+  },
+  {
+    "name": "Waitrose Pineapple",
+    "price": 280,
+    "unit": "kg",
+    "pricePerUnit": 1019,
+    "categories": ["fruit", "pineapple", "fresh produce"]
+  },
+  {
+    "name": "Duchy Organic Wholemeal Seeded Half Bloomer",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["bread", "bloomer", "wholemeal", "seeded", "organic", "bakery"]
+  },
+  {
+    "name": "Essential Almond Unsweetened Milk Alternative",
+    "price": 130,
+    "unit": "litre",
+    "pricePerUnit": 130,
+    "categories": ["milk alternatives", "almond milk", "unsweetened", "dairy free", "plant based"]
+  },
+  {
+    "name": "Waitrose Mixed Pepper Stir Fry",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 550,
+    "categories": ["vegetables", "peppers", "stir fry", "prepared vegetables", "fresh produce"]
+  },
+  {
+    "name": "Kellogg's Crunchy Nut Breakfast Cereal 460g",
+    "price": 285,
+    "unit": "100g",
+    "pricePerUnit": 62,
+    "categories": ["breakfast", "cereals", "crunchy nut", "kellogg's"]
+  },
+  {
+    "name": "Waitrose Greek Kalamata Olives",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 276,
+    "categories": ["antipasti", "olives", "kalamata olives", "greek"]
+  },
+  {
+    "name": "Waitrose Crispy Potato Slices",
+    "price": 235,
+    "unit": "kg",
+    "pricePerUnit": 672,
+    "categories": ["frozen food", "potatoes", "potato slices", "side dish"]
+  },
+  {
+    "name": "Good4U Super Greens Super Sprouts",
+    "price": 155,
+    "unit": "100g",
+    "pricePerUnit": 259,
+    "categories": ["vegetables", "sprouts", "superfoods", "fresh produce", "good4u"]
+  },
+  {
+    "name": "Gran Luchito 10 Mexican Soft Taco Wraps",
+    "price": 220,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["bread", "tortillas", "wraps", "tacos", "mexican", "gran luchito"]
+  },
+  {
+    "name": "Ocean Spray Cranberry Classic Light",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 15,
+    "categories": ["juice", "cranberry juice", "drinks", "reduced sugar", "light", "ocean spray"]
+  },
+  {
+    "name": "The Collective Gourmet Mango Yogurt",
+    "price": 310,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["yogurt", "mango", "fruit yogurt", "dairy", "gourmet"]
+  },
+  {
+    "name": "Essential Wholemeal Medium Sliced Bread",
+    "price": 75,
+    "unit": "100g",
+    "pricePerUnit": 9,
+    "categories": ["bread", "wholemeal bread", "medium sliced", "bakery"]
+  },
+  {
+    "name": "Waitrose Cooked Lemon And Herb Chicken Pieces",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 292,
+    "categories": ["meat", "chicken", "lemon", "herb", "cooked chicken", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Rice, Quinoa & Vegetable Stir Fry",
+    "price": 255,
+    "unit": "kg",
+    "pricePerUnit": 850,
+    "categories": ["vegetables", "rice", "quinoa", "stir fry", "prepared food"]
+  },
+  {
+    "name": "Essential Peach Slices in Grape Juice",
+    "price": 120,
+    "unit": "kg",
+    "pricePerUnit": 484,
+    "categories": ["canned food", "fruit", "peaches", "peach slices", "in juice"]
+  },
+  {
+    "name": "Waitrose Chocolate Coated Raisins",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 149,
+    "categories": ["confectionery", "chocolate", "raisins", "chocolate coated", "snacks"]
+  },
+  {
+    "name": "Waitrose 8 Chocolate Chip Brioche Rolls",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 25,
+    "categories": ["bakery", "brioche", "chocolate chip", "rolls", "breakfast"]
+  },
+  {
+    "name": "Waitrose 2 Breaded Haddock Fillets",
+    "price": 420,
+    "unit": "kg",
+    "pricePerUnit": 1400,
+    "categories": ["frozen food", "fish", "haddock", "breaded fish", "seafood"]
+  },
+  {
+    "name": "Innocent Kids Strawberries, Raspberries & Apples Fruit Smoothies",
+    "price": 380,
+    "unit": "100ml",
+    "pricePerUnit": 63,
+    "categories": ["smoothies", "kids drinks", "strawberry", "raspberry", "apple", "fruit drinks", "innocent"]
+  },
+  {
+    "name": "Bright & Colourful Vegetable Stir Fry",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 129,
+    "categories": ["vegetables", "stir fry", "mixed vegetables", "prepared vegetables", "fresh produce"]
+  },
+  {
+    "name": "Essential Sunflower Oil",
+    "price": 210,
+    "unit": "100ml",
+    "pricePerUnit": 21,
+    "categories": ["cooking ingredients", "oil", "sunflower oil"]
+  },
+  {
+    "name": "Waitrose Caramelised Onion Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "caramelised onion", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Fresh Fusilli",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["pasta", "fusilli", "fresh pasta"]
+  },
+  {
+    "name": "Waitrose Essential Pitted Black Olives",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 167,
+    "categories": ["antipasti", "olives", "black olives", "pitted"]
+  },
+  {
+    "name": "Duchy Organic Jumbo Rolled Oats 1kg",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 28,
+    "categories": ["breakfast", "cereals", "oats", "jumbo oats", "organic", "large size"]
+  },
+  {
+    "name": "Waitrose Wholemeal Farmhouse Thick Sliced",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 28,
+    "categories": ["bread", "wholemeal bread", "thick sliced", "farmhouse", "bakery"]
+  },
+  {
+    "name": "Waitrose Soft Apricots",
+    "price": 295,
+    "unit": "100g",
+    "pricePerUnit": 118,
+    "categories": ["fruit", "apricots", "dried fruit", "soft dried"]
+  },
+  {
+    "name": "Essential Mackerel Fillets in Tomato Sauce",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["fish", "mackerel", "mackerel fillets", "tomato sauce", "canned fish", "seafood"]
+  },
+  {
+    "name": "Waitrose Popped Garden Peas",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["snacks", "peas", "popped peas", "vegetable snacks", "healthy snacks"]
+  },
+  {
+    "name": "Waitrose Fruit & Fibre Wheat Flakes 750g",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 25,
+    "categories": ["breakfast", "cereals", "fruit & fibre", "wheat flakes"]
+  },
+  {
+    "name": "Alpro Plain Soya Dairy Free Greek Style Yogurt Alternative",
+    "price": 240,
+    "unit": "100g",
+    "pricePerUnit": 60,
+    "categories": ["yogurt alternatives", "soya yogurt", "greek style", "plain", "dairy free", "plant based", "alpro"]
+  },
+  {
+    "name": "Charlie Bigham's Lasagne for 2",
+    "price": 795,
+    "unit": "kg",
+    "pricePerUnit": 1153,
+    "categories": ["ready meals", "lasagne", "pasta", "sharing portion"]
+  },
+  {
+    "name": "Waitrose Roast Chicken Thighs",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["meat", "chicken", "chicken thighs", "cooked chicken", "ready to eat"]
+  },
+  {
+    "name": "McCain Frozen 4 Baked Jacket Potatoes",
+    "price": 390,
+    "unit": "kg",
+    "pricePerUnit": 488,
+    "categories": ["frozen food", "potatoes", "jacket potatoes", "side dish"]
+  },
+  {
+    "name": "Yakult Original Fat Free Yogurt Drinks",
+    "price": 395,
+    "unit": "100ml",
+    "pricePerUnit": 76,
+    "categories": ["yogurt drink", "probiotic", "fat free", "dairy"]
+  },
+  {
+    "name": "Waitrose Dried Cranberries",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 1945,
+    "categories": ["fruit", "cranberries", "dried fruit"]
+  },
+  {
+    "name": "The Collective Peach & Apricot Suckies Kids Yogurts",
+    "price": 75,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["yogurt", "kids yogurt", "peach", "apricot", "dairy", "pouch"]
+  },
+  {
+    "name": "Nairn's Oat Cakes Fine Milled",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["crackers", "oatcakes", "fine milled", "scottish"]
+  },
+  {
+    "name": "Waitrose Pomegranate",
+    "price": 395,
+    "unit": "kg",
+    "pricePerUnit": 1129,
+    "categories": ["fruit", "pomegranate", "fresh produce"]
+  },
+  {
+    "name": "Plenish Almond Long Life Organic Unsweetened Milk Alternative",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": [
+      "milk alternatives",
+      "almond milk",
+      "organic",
+      "unsweetened",
+      "dairy free",
+      "plant based",
+      "long life"
+    ]
+  },
+  {
+    "name": "Essential Borlotti Beans",
+    "price": 65,
+    "unit": "kg",
+    "pricePerUnit": 271,
+    "categories": ["canned food", "beans", "borlotti beans", "legumes"]
+  },
+  {
+    "name": "Pizza Express Classic Margherita, Mozzarella",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1225,
+    "categories": ["frozen food", "pizza", "margherita", "pizza express"]
+  },
+  {
+    "name": "Crosta & Mollica Torinesi Grissini",
+    "price": 125,
+    "unit": "100g",
+    "pricePerUnit": 105,
+    "categories": ["snacks", "grissini", "breadsticks"]
+  },
+  {
+    "name": "Waitrose Extra Large Perfectly Ripe Avocado",
+    "price": 180,
+    "unit": "each",
+    "pricePerUnit": 180,
+    "categories": ["fruit", "avocado", "extra large", "ripe", "ready to eat", "fresh produce"]
+  },
+  {
+    "name": "Duchy Organic Agen Prunes",
+    "price": 415,
+    "unit": "kg",
+    "pricePerUnit": 1660,
+    "categories": ["fruit", "prunes", "agen prunes", "dried fruit", "organic"]
+  },
+  {
+    "name": "Waitrose Essential ASC Raw King Prawns",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1900,
+    "categories": ["seafood", "prawns", "king prawns", "raw", "asc certified"]
+  },
+  {
+    "name": "The Collective Banana Suckies Kids Yogurts",
+    "price": 75,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["yogurt", "kids yogurt", "banana", "dairy", "pouch"]
+  },
+  {
+    "name": "No.1 Colombia Reserve Ground Coffee",
+    "price": 450,
+    "unit": "100g",
+    "pricePerUnit": 199,
+    "categories": ["coffee", "ground coffee", "colombian"]
+  },
+  {
+    "name": "Waitrose 6 Pork Sausages with Pepper & Nutmeg",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["meat", "pork", "sausages", "pepper", "nutmeg"]
+  },
+  {
+    "name": "Bio-tiful Dairy Natural Kefir Drink",
+    "price": 275,
+    "unit": "100ml",
+    "pricePerUnit": 55,
+    "categories": ["yogurt drink", "kefir", "natural", "probiotic", "dairy", "gut health"]
+  },
+  {
+    "name": "Activia Vanilla No Added Sugar Gut Health Yogurt Multipack",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "vanilla", "no added sugar", "gut health", "probiotic", "dairy", "multipack", "activia"]
+  },
+  {
+    "name": "No.1 2 Wild Alaskan Sockeye Salmon Fillets",
+    "price": 895,
+    "unit": "kg",
+    "pricePerUnit": 4069,
+    "categories": ["fish", "salmon", "sockeye salmon", "wild caught", "alaskan", "fillets", "seafood"]
+  },
+  {
+    "name": "Waitrose Low Alcohol Cider",
+    "price": 175,
+    "unit": "litre",
+    "pricePerUnit": 350,
+    "categories": ["drinks", "cider", "low alcohol"]
+  },
+  {
+    "name": "Waitrose Cashew Nuts",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["nuts", "cashews", "snacks"]
+  },
+  {
+    "name": "Waitrose Roast Chicken Breast Fillets 4",
+    "price": 888,
+    "unit": "kg",
+    "pricePerUnit": 1850,
+    "categories": ["meat", "chicken", "chicken breast", "cooked chicken", "ready to eat", "large pack"]
+  },
+  {
+    "name": "Waitrose Fresh Tagliatelle",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["pasta", "tagliatelle", "fresh pasta"]
+  },
+  {
+    "name": "The Collective Raspberry Suckies Kids Yogurts",
+    "price": 75,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["yogurt", "kids yogurt", "raspberry", "dairy", "pouch"]
+  },
+  {
+    "name": "Kallo Lightly Salted Wholegrain Low Fat",
+    "price": 170,
+    "unit": "100g",
+    "pricePerUnit": 131,
+    "categories": ["snacks", "rice cakes", "lightly salted", "wholegrain", "low fat"]
+  },
+  {
+    "name": "Muller Corner Milk Chocolate Digestives Yogurt Single",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 77,
+    "categories": ["yogurt", "chocolate", "digestives", "dessert", "dairy"]
+  },
+  {
+    "name": "Waitrose Mashed Potato",
+    "price": 270,
+    "unit": "kg",
+    "pricePerUnit": 600,
+    "categories": ["prepared food", "mashed potato", "side dish"]
+  },
+  {
+    "name": "Alpro Almond Long Life No Sugar Dairy Free Milk Alternative",
+    "price": 220,
+    "unit": "litre",
+    "pricePerUnit": 220,
+    "categories": ["milk alternatives", "almond milk", "no sugar", "dairy free", "plant based", "long life", "alpro"]
+  },
+  {
+    "name": "Scott's Porage Original Porridge Oats 1kg",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 32,
+    "categories": ["breakfast", "cereals", "oats", "porridge", "scott's", "large size"]
+  },
+  {
+    "name": "Crosta & Mollica Wholeblend Flatbreads",
+    "price": 215,
+    "unit": "each",
+    "pricePerUnit": 54,
+    "categories": ["bread", "flatbread", "wholeblend", "bakery"]
+  },
+  {
+    "name": "Essential Waitrose Peanuts Roasted & Salted",
+    "price": 220,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["nuts", "peanuts", "roasted", "salted", "snacks"]
+  },
+  {
+    "name": "HECK Chicken Italia Gluten Free Chipolata Sausages 10 pack",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 1103,
+    "categories": ["meat", "chicken", "sausages", "chipolatas", "gluten free"]
+  },
+  {
+    "name": "Essential Frozen Pineapple Chunks",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["fruit", "pineapple", "pineapple chunks", "frozen"]
+  },
+  {
+    "name": "Innocent Pure Apple Fruit Juice Large",
+    "price": 460,
+    "unit": "100ml",
+    "pricePerUnit": 34,
+    "categories": ["juice", "apple juice", "drinks"]
+  },
+  {
+    "name": "Heinz Baked Beans 6 Pack",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 221,
+    "categories": ["beans", "baked beans", "canned food"]
+  },
+  {
+    "name": "Real Olive Co. Wild Garlic & Basil Olives",
+    "price": 345,
+    "unit": "100g",
+    "pricePerUnit": 230,
+    "categories": ["olives", "garlic", "basil", "mediterranean"]
+  },
+  {
+    "name": "Waitrose Rough Oatcakes",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 44,
+    "categories": ["crackers", "oatcakes", "scottish", "snacks"]
+  },
+  {
+    "name": "Essential Apricot Halves in Fruit Juice",
+    "price": 115,
+    "unit": "kg",
+    "pricePerUnit": 480,
+    "categories": ["fruit", "apricots", "canned fruit"]
+  },
+  {
+    "name": "Waitrose Cauliflower Cheese",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 778,
+    "categories": ["ready meals", "side dish", "cauliflower", "cheese"]
+  },
+  {
+    "name": "Waitrose ASC Cooked Jumbo King Prawns",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 2750,
+    "categories": ["seafood", "prawns", "cooked"]
+  },
+  {
+    "name": "Waitrose Moroccan Spiced Fruity Couscous",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 111,
+    "categories": ["grains", "couscous", "moroccan", "side dish"]
+  },
+  {
+    "name": "Muller Light Smooth Toffee Yogurt Single",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 59,
+    "categories": ["yogurt", "toffee", "low fat", "dairy"]
+  },
+  {
+    "name": "Waitrose Feta & Honey Filo Rolls",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 334,
+    "categories": ["pastry", "filo", "feta", "honey", "greek", "party food"]
+  },
+  {
+    "name": "Waitrose Edamame Bean salad",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 137,
+    "categories": ["salad", "edamame", "beans", "vegetarian"]
+  },
+  {
+    "name": "Tilda Wholegrain Basmati Rice",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 660,
+    "categories": ["rice", "basmati", "wholegrain"]
+  },
+  {
+    "name": "Kellogg's Corn Flakes Breakfast Cereal Large Pack 670g",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 52,
+    "categories": ["cereal", "corn flakes", "breakfast"]
+  },
+  {
+    "name": "Lancashire Farm Authentic Paneer Soft Cheese",
+    "price": 210,
+    "unit": "kg",
+    "pricePerUnit": 930,
+    "categories": ["cheese", "paneer", "soft cheese", "indian", "dairy"]
+  },
+  {
+    "name": "Waitrose Belgian Milk Chocolate",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 145,
+    "categories": ["chocolate", "milk chocolate", "confectionery"]
+  },
+  {
+    "name": "Essential Pure Juice Apple",
+    "price": 255,
+    "unit": "100ml",
+    "pricePerUnit": 21,
+    "categories": ["juice", "apple juice", "drinks"]
+  },
+  {
+    "name": "Essential Tomato & Basil Sauce",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 57,
+    "categories": ["cooking sauces", "pasta sauce", "tomato", "basil", "italian"]
+  },
+  {
+    "name": "Volvic Still Mineral Water",
+    "price": 515,
+    "unit": "100ml",
+    "pricePerUnit": 6,
+    "categories": ["water", "still water", "drinks"]
+  },
+  {
+    "name": "Nestlé Shreddies The Original 460g",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 49,
+    "categories": ["cereal", "breakfast", "whole grain"]
+  },
+  {
+    "name": "Essential MSC Tuna Chunks in Spring Water",
+    "price": 125,
+    "unit": "100g",
+    "pricePerUnit": 112,
+    "categories": ["fish", "tuna", "canned fish", "msc certified", "seafood"]
+  },
+  {
+    "name": "Yeo Valley Organic Greek Recipe 5% Strained Natural Yogurt",
+    "price": 262,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy"]
+  },
+  {
+    "name": "Charlie Bigham's Chicken Tikka Masala & Pilau Rice for 2",
+    "price": 995,
+    "unit": "kg",
+    "pricePerUnit": 1237,
+    "categories": ["ready meals", "indian", "chicken tikka masala", "rice"]
+  },
+  {
+    "name": "Innocent Kids Oranges, Mangoes & Pineapples Fruit Smoothies",
+    "price": 380,
+    "unit": "100ml",
+    "pricePerUnit": 63,
+    "categories": ["smoothies", "kids drinks", "fruit drinks", "orange", "mango", "pineapple"]
+  },
+  {
+    "name": "HECK 97% Pork Gluten Free Sausages 6 pack",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 938,
+    "categories": ["meat", "sausages", "pork", "gluten free"]
+  },
+  {
+    "name": "Heinz Baked Beans 4 Pack",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 241,
+    "categories": ["beans", "baked beans", "canned food"]
+  },
+  {
+    "name": "Evian Still Mineral Water",
+    "price": 500,
+    "unit": "100ml",
+    "pricePerUnit": 127,
+    "categories": ["drinks", "water", "still water", "mineral water", "evian"]
+  },
+  {
+    "name": "Buxton Still Natural Mineral Water",
+    "price": 450,
+    "unit": "100ml",
+    "pricePerUnit": 5,
+    "categories": ["water", "still water", "drinks"]
+  },
+  {
+    "name": "Essential Wholemeal Giant Baps",
+    "price": 95,
+    "unit": "each",
+    "pricePerUnit": 24,
+    "categories": ["bread", "baps", "wholemeal", "bakery"]
+  },
+  {
+    "name": "Yorkshire Provender Pea & Spinach Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "pea", "spinach", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Wholewheat Fusilli",
+    "price": 190,
+    "unit": "kg",
+    "pricePerUnit": 380,
+    "categories": ["pasta", "fusilli", "wholewheat", "italian"]
+  },
+  {
+    "name": "Waitrose Wholewheat Spaghetti",
+    "price": 190,
+    "unit": "kg",
+    "pricePerUnit": 380,
+    "categories": ["pasta", "spaghetti", "wholewheat", "italian"]
+  },
+  {
+    "name": "Borough Broth Organic Free Range Chicken Bone Broth",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1544,
+    "categories": ["soup", "broth", "chicken", "bone broth"]
+  },
+  {
+    "name": "HP Brown Sauce",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 56,
+    "categories": ["sauces", "condiments", "brown sauce"]
+  },
+  {
+    "name": "Crosta & Mollica Pizza Base with Tomato Sauce",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 963,
+    "categories": ["pizza", "pizza base", "tomato sauce", "italian"]
+  },
+  {
+    "name": "Waitrose Roasted Beetroot & Mint Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "beetroot", "mint", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Pecans",
+    "price": 295,
+    "unit": "100g",
+    "pricePerUnit": 197,
+    "categories": ["nuts", "pecans", "snacks", "baking"]
+  },
+  {
+    "name": "Birds Eye The Original Potato Waffles 10s",
+    "price": 245,
+    "unit": "kg",
+    "pricePerUnit": 433,
+    "categories": ["frozen food", "potato", "waffles", "side dish"]
+  },
+  {
+    "name": "Essential Soya Original Milk Alternative",
+    "price": 130,
+    "unit": "litre",
+    "pricePerUnit": 130,
+    "categories": ["milk alternatives", "soya milk", "plant based"]
+  },
+  {
+    "name": "Waitrose Cashew Nuts",
+    "price": 550,
+    "unit": "100g",
+    "pricePerUnit": 138,
+    "categories": ["nuts", "cashews", "snacks"]
+  },
+  {
+    "name": "Waitrose 12 British Pork & Herb Chipolatas",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1067,
+    "categories": ["meat", "sausages", "pork", "herbs"]
+  },
+  {
+    "name": "Waitrose Spinach & Ricotta Ravioli",
+    "price": 380,
+    "unit": "kg",
+    "pricePerUnit": 1226,
+    "categories": ["pasta", "ravioli", "spinach", "ricotta", "italian"]
+  },
+  {
+    "name": "Waitrose Pumpkin Seeds",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 115,
+    "categories": ["seeds", "pumpkin seeds", "snacks"]
+  },
+  {
+    "name": "Waitrose Roasted Garlic Flatbread",
+    "price": 325,
+    "unit": "100g",
+    "pricePerUnit": 136,
+    "categories": ["bread", "flatbread", "garlic", "bakery"]
+  },
+  {
+    "name": "Waitrose Dolce Verde Lettuce Hearts",
+    "price": 195,
+    "unit": "each",
+    "pricePerUnit": 98,
+    "categories": ["vegetables", "lettuce", "salad"]
+  },
+  {
+    "name": "Waitrose Cooked Smokey Chipotle & Lime Chicken Pieces",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 292,
+    "categories": ["meat", "chicken", "chipotle", "lime", "ready to eat"]
+  },
+  {
+    "name": "Essential Reduced Fat Houmous",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["dips", "hummus", "vegetarian", "reduced fat"]
+  },
+  {
+    "name": "Waitrose Couscous & Roasted Vegetable Salad",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 130,
+    "categories": ["salad", "couscous", "vegetables"]
+  },
+  {
+    "name": "Waitrose Spinach & Carrot Rice",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 834,
+    "categories": ["rice", "spinach", "carrot", "side dish"]
+  },
+  {
+    "name": "Bio-tiful Dairy Organic Natural Kefir Drink",
+    "price": 295,
+    "unit": "100ml",
+    "pricePerUnit": 59,
+    "categories": ["kefir", "probiotic", "dairy drink", "gut health"]
+  },
+  {
+    "name": "The Collective Gourmet Raspberry Yogurt",
+    "price": 310,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["yogurt", "raspberry", "dairy", "dessert"]
+  },
+  {
+    "name": "Heinz Baked Beans Small",
+    "price": 80,
+    "unit": "kg",
+    "pricePerUnit": 534,
+    "categories": ["beans", "baked beans", "canned food"]
+  },
+  {
+    "name": "Waitrose Mixed Nuts",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 1375,
+    "categories": ["nuts", "mixed nuts", "snacks"]
+  },
+  {
+    "name": "Actimel Immunity Multifruit Live Yogurt Drinks Large Pack",
+    "price": 475,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["yogurt drink", "probiotic", "fruit", "dairy"]
+  },
+  {
+    "name": "Kallo Organic Dark Chocolate Rice Cake Thins",
+    "price": 208,
+    "unit": "100g",
+    "pricePerUnit": 278,
+    "categories": ["rice cakes", "chocolate", "dark chocolate", "snacks"]
+  },
+  {
+    "name": "Waitrose Pimento Stuffed Greek Halkidiki Olives",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 267,
+    "categories": ["olives", "stuffed olives", "pimento", "greek"]
+  },
+  {
+    "name": "Waitrose 6 Chorizo Style Pork Sausages",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["meat", "sausages", "pork", "chorizo", "spanish"]
+  },
+  {
+    "name": "Waitrose Pressed Apple & Mango Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "apple juice", "mango juice", "drinks"]
+  },
+  {
+    "name": "Waitrose Roasted Garlic Aioli Dip",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "aioli", "garlic", "mediterranean"]
+  },
+  {
+    "name": "Charlie Bigham's Thai Green Chicken Curry For 2",
+    "price": 995,
+    "unit": "kg",
+    "pricePerUnit": 1237,
+    "categories": ["ready meals", "thai", "curry", "chicken"]
+  },
+  {
+    "name": "Dorset Cereals Simply Fruity Muesli Breakfast Cereal",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "muesli", "fruit", "breakfast"]
+  },
+  {
+    "name": "Charlie Bigham's Moussaka for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 1912,
+    "categories": ["ready meals", "mediterranean", "moussaka", "greek"]
+  },
+  {
+    "name": "Waitrose Tiramisu",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 70,
+    "categories": ["dessert", "tiramisu", "italian", "coffee"]
+  },
+  {
+    "name": "Biomel Natural Coconut Milk Alternative Shot",
+    "price": 125,
+    "unit": "100ml",
+    "pricePerUnit": 100,
+    "categories": ["milk alternatives", "coconut milk", "plant based", "probiotic"]
+  },
+  {
+    "name": "Essential Plain White Flour",
+    "price": 45,
+    "unit": "kg",
+    "pricePerUnit": 90,
+    "categories": ["baking", "flour", "plain flour", "white flour"]
+  },
+  {
+    "name": "Waitrose British Venison Frying Steak",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 3704,
+    "categories": ["meat", "venison", "steak", "game"]
+  },
+  {
+    "name": "Waitrose 8 Seeded Tortilla Wraps",
+    "price": 155,
+    "unit": "each",
+    "pricePerUnit": 19,
+    "categories": ["bread", "wraps", "tortilla", "seeded", "mexican"]
+  },
+  {
+    "name": "Green & Black's Organic Ginger Dark Chocolate Bar",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 278,
+    "categories": ["chocolate", "dark chocolate", "ginger", "confectionery"]
+  },
+  {
+    "name": "Crosta & Mollica Torinesi Breadsticks",
+    "price": 125,
+    "unit": "100g",
+    "pricePerUnit": 105,
+    "categories": ["snacks", "breadsticks", "italian", "bakery"]
+  },
+  {
+    "name": "Waitrose Melon Slices",
+    "price": 280,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["fruit", "melon", "prepared fruit"]
+  },
+  {
+    "name": "Waitrose Cherry Tomato & Basil Sauce",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 86,
+    "categories": ["cooking sauces", "pasta sauce", "tomato", "cherry tomato", "basil", "italian"]
+  },
+  {
+    "name": "Waitrose Essential Pear Halves in Juice",
+    "price": 120,
+    "unit": "kg",
+    "pricePerUnit": 522,
+    "categories": ["fruit", "pears", "canned fruit"]
+  },
+  {
+    "name": "Essential 30% Reduced Fat Extra Mature Cheddar Cheese Strength 6",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 715,
+    "categories": ["cheese", "cheddar", "mature cheddar", "reduced fat", "dairy"]
+  },
+  {
+    "name": "Peroni Nastro Azzurro 0.0% Alcohol Free Lager Bottle",
+    "price": 550,
+    "unit": "litre",
+    "pricePerUnit": 417,
+    "categories": ["beer", "lager", "alcohol free", "drinks"]
+  },
+  {
+    "name": "Crosta Mollica Pizzeria Margherita Pizza",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1241,
+    "categories": ["pizza", "margherita", "italian", "ready meals"]
+  },
+  {
+    "name": "Sacla' Italia Basil Pesto",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 132,
+    "categories": ["cooking sauces", "pesto", "basil", "italian"]
+  },
+  {
+    "name": "Waitrose Duchy Organic Raw King Prawns",
+    "price": 575,
+    "unit": "kg",
+    "pricePerUnit": 3195,
+    "categories": ["seafood", "prawns", "raw"]
+  },
+  {
+    "name": "Sabra Houmous Extra",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 133,
+    "categories": ["dips", "hummus", "middle eastern", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Cooked Chicken Breast Slices",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 213,
+    "categories": ["meat", "chicken", "chicken breast", "cooked", "ready to eat"]
+  },
+  {
+    "name": "Dorset Cereals Simply Nutty Muesli No Added Sugar Breakfast Cereal",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 45,
+    "categories": ["cereal", "muesli", "nuts", "breakfast", "no added sugar"]
+  },
+  {
+    "name": "Waitrose Frozen Breaded Chicken Breast Chunks",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["meat", "chicken", "chicken breast", "breaded", "frozen"]
+  },
+  {
+    "name": "Waitrose Lemon & Coriander Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "lemon", "coriander", "middle eastern"]
+  },
+  {
+    "name": "Crosta & Mollica Tarallini Fennel Seed",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["snacks", "tarallini", "fennel seed", "italian"]
+  },
+  {
+    "name": "Quaker Rolled Porridge Oats 1kg",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 32,
+    "categories": ["cereal", "oats", "porridge", "breakfast"]
+  },
+  {
+    "name": "Kellogg's Special K Original Breakfast Cereal Large Pack 750g",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["cereal", "breakfast", "low fat"]
+  },
+  {
+    "name": "Waitrose Pork Chipolatas with Pepper & Nutmeg",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1067,
+    "categories": ["meat", "sausages", "pork", "pepper", "nutmeg"]
+  },
+  {
+    "name": "Waitrose Indian Aloo Gobi Saag",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["ready meals", "indian", "aloo gobi", "spinach", "vegetarian"]
+  },
+  {
+    "name": "Yorkshire Provender Tomato Red Pepper Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "tomato", "red pepper", "vegetarian"]
+  },
+  {
+    "name": "Essential Frozen Chicken Steaks 4",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 658,
+    "categories": ["meat", "chicken", "chicken steaks", "frozen"]
+  },
+  {
+    "name": "Whole Earth Crunchy Peanut Butter",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 66,
+    "categories": ["spreads", "peanut butter", "crunchy", "nut butter"]
+  },
+  {
+    "name": "Mixed Romano Peppers",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 1375,
+    "categories": ["vegetables", "peppers", "romano peppers"]
+  },
+  {
+    "name": "Waitrose Sweet Potato Falafels",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 244,
+    "categories": ["vegetarian", "falafels", "sweet potato", "middle eastern"]
+  },
+  {
+    "name": "Waitrose Sun-Drenched Tomatoes, Mozzarella & Pesto",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["ready to eat", "tomatoes", "mozzarella", "pesto", "italian"]
+  },
+  {
+    "name": "Waitrose Singapore Rice Noodles",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 546,
+    "categories": ["noodles", "rice noodles", "asian", "singapore", "ready meals"]
+  },
+  {
+    "name": "Oatly Oat Drink Organic Long Life",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": ["milk alternatives", "oat milk", "plant based"]
+  },
+  {
+    "name": "Activia Fusion Prune Gut Health Yogurts",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 42,
+    "categories": ["yogurt", "prune", "gut health", "probiotic", "dairy"]
+  },
+  {
+    "name": "Waitrose Spinach",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["vegetables", "spinach", "leafy greens"]
+  },
+  {
+    "name": "Waitrose Fairtrade Golden Granulated Sugar",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 260,
+    "categories": ["baking", "sugar", "granulated sugar", "pantry"]
+  },
+  {
+    "name": "No.1 Whipped Feta Dip with Sunblush Tomatoes",
+    "price": 220,
+    "unit": "100g",
+    "pricePerUnit": 123,
+    "categories": ["dips", "feta", "whipped cheese", "tomatoes", "mediterranean"]
+  },
+  {
+    "name": "Lindahls Kvarg Raspberry High Protein Yogurt Single",
+    "price": 85,
+    "unit": "100g",
+    "pricePerUnit": 57,
+    "categories": ["yogurt", "kvarg", "raspberry", "high protein", "dairy"]
+  },
+  {
+    "name": "Solero Red Berries Ice cream Lolly",
+    "price": 290,
+    "unit": "100ml",
+    "pricePerUnit": 108,
+    "categories": ["ice cream", "lolly", "red berries", "dessert"]
+  },
+  {
+    "name": "Essential Cherry Tomatoes",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["vegetables", "tomatoes", "cherry tomatoes", "fresh produce"]
+  },
+  {
+    "name": "Sharwood's Plain Poppadoms",
+    "price": 235,
+    "unit": "each",
+    "pricePerUnit": 29,
+    "categories": ["snacks", "poppadoms", "indian"]
+  },
+  {
+    "name": "Essential 50% Reduced Fat Soft Cheese Strength 1",
+    "price": 195,
+    "unit": "kg",
+    "pricePerUnit": 780,
+    "categories": ["cheese", "soft cheese", "reduced fat", "dairy"]
+  },
+  {
+    "name": "Proper Corn Sweet & Salty Popcorn",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 268,
+    "categories": ["snacks", "popcorn", "sweet and salty"]
+  },
+  {
+    "name": "Heinz Baked Beans Value 4 Pack",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 438,
+    "categories": ["beans", "baked beans", "canned food"]
+  },
+  {
+    "name": "Charlie Bigham's Moussaka for 2",
+    "price": 995,
+    "unit": "kg",
+    "pricePerUnit": 1520,
+    "categories": ["ready meals", "mediterranean", "moussaka", "greek"]
+  },
+  {
+    "name": "Duchy Organic Plain White Flour",
+    "price": 160,
+    "unit": "kg",
+    "pricePerUnit": 107,
+    "categories": ["baking", "flour", "white flour", "pantry"]
+  },
+  {
+    "name": "No.1 Dark Chocolate 90%",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 275,
+    "categories": ["chocolate", "dark chocolate", "confectionery", "high cocoa"]
+  },
+  {
+    "name": "Arla Lactofree Lactose Free Mature Cheddar Cheese",
+    "price": 265,
+    "unit": "kg",
+    "pricePerUnit": 1325,
+    "categories": ["cheese", "cheddar", "mature cheddar", "lactose free", "dairy"]
+  },
+  {
+    "name": "Charlie Bigham's Chicken Tikka Masala Curry & Pilau Rice For 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 1613,
+    "categories": ["ready meals", "indian", "chicken tikka masala", "rice"]
+  },
+  {
+    "name": "Cooks' Ingredients Tahini",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 107,
+    "categories": ["cooking ingredients", "tahini", "sesame paste", "middle eastern"]
+  },
+  {
+    "name": "Waitrose Greek Conservolia & Kalamata Olives with Feta",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 276,
+    "categories": ["olives", "greek olives", "kalamata", "feta", "mediterranean"]
+  },
+  {
+    "name": "Waitrose Mango Fingers",
+    "price": 470,
+    "unit": "kg",
+    "pricePerUnit": 784,
+    "categories": ["fruit", "mango", "prepared fruit"]
+  },
+  {
+    "name": "Waitrose Summer 2 Chilli Halloumi Burgers",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 2000,
+    "categories": ["vegetarian", "halloumi", "burgers", "chilli", "cheese"]
+  },
+  {
+    "name": "Essential Tomato and Mascarpone Sauce",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 57,
+    "categories": ["cooking sauces", "pasta sauce", "tomato", "mascarpone", "italian"]
+  },
+  {
+    "name": "Waitrose Arrabbiata Sauce",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 86,
+    "categories": ["cooking sauces", "pasta sauce", "arrabbiata", "spicy", "italian"]
+  },
+  {
+    "name": "Quorn Vegetarian Mince",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 917,
+    "categories": ["vegetarian", "meat alternatives", "mince", "plant protein"]
+  },
+  {
+    "name": "Waitrose Sunflower Seeds",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 1143,
+    "categories": ["seeds", "sunflower seeds", "snacks"]
+  },
+  {
+    "name": "Isey Skyr Strawberry Icelandic High Protein Fat Free Yogurt",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 88,
+    "categories": ["yogurt", "skyr", "strawberry", "high protein", "fat free", "dairy"]
+  },
+  {
+    "name": "Waitrose Watermelon Fingers",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 875,
+    "categories": ["fruit", "watermelon", "prepared fruit"]
+  },
+  {
+    "name": "Waitrose Baby Beetroot with Horseradish",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["vegetables", "beetroot", "horseradish"]
+  },
+  {
+    "name": "Rowse Runny Honey Squeezy",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 93,
+    "categories": ["honey", "spreads", "natural sweetener"]
+  },
+  {
+    "name": "Waitrose Fairtrade French Style Ground Coffee",
+    "price": 325,
+    "unit": "100g",
+    "pricePerUnit": 144,
+    "categories": ["coffee", "ground coffee", "french style", "drinks"]
+  },
+  {
+    "name": "Waitrose Fruit & Nut Mix",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 120,
+    "categories": ["nuts", "dried fruit", "trail mix", "snacks"]
+  },
+  {
+    "name": "Waitrose Chicory",
+    "price": 215,
+    "unit": "kg",
+    "pricePerUnit": 860,
+    "categories": ["vegetables", "chicory", "salad"]
+  },
+  {
+    "name": "Epicure Organic Black Beans",
+    "price": 120,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["beans", "black beans", "pulses", "canned food"]
+  },
+  {
+    "name": "Cooks' Ingredients Peeled Garlic Cloves",
+    "price": 130,
+    "unit": "100g",
+    "pricePerUnit": 260,
+    "categories": ["vegetables", "garlic", "cooking ingredients"]
+  },
+  {
+    "name": "Actimel Immunity 0% Added Sugar Fat Free Live Yogurt Drinks Large Pack",
+    "price": 475,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["yogurt drink", "probiotic", "no added sugar", "fat free", "dairy"]
+  },
+  {
+    "name": "Waitrose Apple Juice with Ginger",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "apple juice", "ginger", "drinks"]
+  },
+  {
+    "name": "Essential Crème Caramel",
+    "price": 145,
+    "unit": "100g",
+    "pricePerUnit": 36,
+    "categories": ["dessert", "crème caramel", "custard", "caramel"]
+  },
+  {
+    "name": "Cauldron Middle Eastern Falafels",
+    "price": 270,
+    "unit": "kg",
+    "pricePerUnit": 1350,
+    "categories": ["vegetarian", "falafels", "middle eastern", "plant based"]
+  },
+  {
+    "name": "Essential Coconut Cream",
+    "price": 110,
+    "unit": "100ml",
+    "pricePerUnit": 69,
+    "categories": ["cooking ingredients", "coconut cream", "asian", "baking"]
+  },
+  {
+    "name": "Waitrose Wild Red Salmon",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 165,
+    "categories": ["fish", "salmon", "red salmon", "seafood"]
+  },
+  {
+    "name": "Waitrose Aberdeen Angus Beef Chipolatas",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1177,
+    "categories": ["meat", "beef", "sausages", "chipolatas"]
+  },
+  {
+    "name": "The Tofoo Co. Smoked Tofu",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1334,
+    "categories": ["vegetarian", "vegan", "tofu", "plant protein"]
+  },
+  {
+    "name": "Müller Rice Apple Low Fat Pudding",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 56,
+    "categories": ["dessert", "rice pudding", "apple", "low fat", "dairy"]
+  },
+  {
+    "name": "Weetabix Oatibix Biscuits 24s",
+    "price": 300,
+    "unit": "each",
+    "pricePerUnit": 12,
+    "categories": ["cereal", "oat cereal", "breakfast", "whole grain"]
+  },
+  {
+    "name": "Almond Breeze Life Unsweetened Milk Alternative",
+    "price": 133,
+    "unit": "litre",
+    "pricePerUnit": 133,
+    "categories": ["milk alternatives", "almond milk", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Waitrose 6 Breaded Haddock Fingers",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1213,
+    "categories": ["fish", "haddock", "fish fingers", "breaded", "frozen"]
+  },
+  {
+    "name": "Strong Roots Crispy Skinny Fries",
+    "price": 395,
+    "unit": "kg",
+    "pricePerUnit": 527,
+    "categories": ["vegetables", "potatoes", "fries", "frozen", "side dish"]
+  },
+  {
+    "name": "Waitrose Pistachio Nut Kernels",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 300,
+    "categories": ["nuts", "pistachios", "snacks", "baking"]
+  },
+  {
+    "name": "Charlie Bigham's Spanish Chicken & Roasted Potatoes for 2",
+    "price": 995,
+    "unit": "kg",
+    "pricePerUnit": 1284,
+    "categories": ["ready meals", "spanish", "chicken", "potatoes"]
+  },
+  {
+    "name": "Heinz Classic Cream of Tomato Soup",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 44,
+    "categories": ["soup", "tomato soup", "cream soup", "canned food"]
+  },
+  {
+    "name": "Alesis Filo Spinach Twist Pie",
+    "price": 360,
+    "unit": "kg",
+    "pricePerUnit": 900,
+    "categories": ["pastry", "pie", "spinach", "filo", "greek", "vegetarian"]
+  },
+  {
+    "name": "Cook's Ingredients Sweet Potato & Butternut",
+    "price": 170,
+    "unit": "100g",
+    "pricePerUnit": 49,
+    "categories": ["vegetables", "sweet potato", "butternut squash"]
+  },
+  {
+    "name": "Rebel Kitchen 100% Organic Coconut Water",
+    "price": 393,
+    "unit": "100ml",
+    "pricePerUnit": 52,
+    "categories": ["drinks", "coconut water", "hydration"]
+  },
+  {
+    "name": "Waitrose Soft Dates",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 93,
+    "categories": ["fruit", "dates", "dried fruit"]
+  },
+  {
+    "name": "Waitrose Belgian Dark Chocolate 54%",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 145,
+    "categories": ["chocolate", "dark chocolate", "confectionery", "baking"]
+  },
+  {
+    "name": "Waitrose Sweet Kingdom Orange Mini Carrots",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 52,
+    "categories": ["vegetables", "carrots", "mini carrots"]
+  },
+  {
+    "name": "Heinz Baked Five Beans",
+    "price": 140,
+    "unit": "kg",
+    "pricePerUnit": 338,
+    "categories": ["beans", "baked beans", "mixed beans", "canned food"]
+  },
+  {
+    "name": "No.1 Free Range 6 Cumberland Pork Sausages",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1188,
+    "categories": ["meat", "sausages", "pork", "cumberland"]
+  },
+  {
+    "name": "Branston Baked Beans",
+    "price": 80,
+    "unit": "kg",
+    "pricePerUnit": 364,
+    "categories": ["beans", "baked beans", "canned food"]
+  },
+  {
+    "name": "Alpro Soya Chilled No Sugar Dairy Free Milk Alternative",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": ["milk alternatives", "soya milk", "no sugar", "plant based"]
+  },
+  {
+    "name": "Activia Raspberry No Added Sugar Gut Health Yogurt Multipack",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "raspberry", "no added sugar", "gut health", "probiotic", "dairy"]
+  },
+  {
+    "name": "Crosta & Mollica Pane Pugliese",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 68,
+    "categories": ["bread", "pugliese", "italian", "bakery"]
+  },
+  {
+    "name": "Waitrose Chinese Leaf",
+    "price": 160,
+    "unit": "each",
+    "pricePerUnit": 160,
+    "categories": ["vegetables", "chinese leaf", "cabbage"]
+  },
+  {
+    "name": "Waitrose Roast Potatoes",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 778,
+    "categories": ["vegetables", "potatoes", "roast potatoes", "frozen", "side dish"]
+  },
+  {
+    "name": "No.1 Wood-fired Chargrilled Vegetable & Pesto Sourdough Pizza",
+    "price": 625,
+    "unit": "kg",
+    "pricePerUnit": 1253,
+    "categories": ["pizza", "sourdough", "vegetable", "pesto", "italian"]
+  },
+  {
+    "name": "Kellogg's Corn Flakes Breakfast Cereal 450g",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 56,
+    "categories": ["cereal", "corn flakes", "breakfast"]
+  },
+  {
+    "name": "Tropicana Pure Smooth Orange Juice Large",
+    "price": 350,
+    "unit": "100ml",
+    "pricePerUnit": 23,
+    "categories": ["juice", "orange juice", "drinks"]
+  },
+  {
+    "name": "La Famiglia Rana Basil & Pine Nut Tortelloni",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1200,
+    "categories": ["pasta", "tortelloni", "basil", "pine nut", "italian"]
+  },
+  {
+    "name": "Waitrose Sweet Kingdom Mini Carrots",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["vegetables", "carrots", "mini carrots"]
+  },
+  {
+    "name": "Waitrose MSC Peeled Prawns",
+    "price": 575,
+    "unit": "kg",
+    "pricePerUnit": 2300,
+    "categories": ["seafood", "prawns", "peeled prawns", "frozen"]
+  },
+  {
+    "name": "Heinz Tomato Ketchup",
+    "price": 390,
+    "unit": "100g",
+    "pricePerUnit": 56,
+    "categories": ["condiments", "ketchup", "tomato", "sauce"]
+  },
+  {
+    "name": "Soreen The Original Malt Loaf",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 69,
+    "categories": ["bread", "malt loaf", "fruit loaf", "bakery", "snacks"]
+  },
+  {
+    "name": "Waitrose Pumpkin Seeds",
+    "price": 240,
+    "unit": "100g",
+    "pricePerUnit": 120,
+    "categories": ["seeds", "pumpkin seeds", "snacks"]
+  },
+  {
+    "name": "Waitrose Spinach & Feta Parcels",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 358,
+    "categories": ["pastry", "spinach", "feta", "greek", "vegetarian"]
+  },
+  {
+    "name": "Waitrose Boneless Wild Red Salmon",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["fish", "salmon", "red salmon", "seafood"]
+  },
+  {
+    "name": "Philadelphia Light Mini Soft Cheese Tubs",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 1429,
+    "categories": ["cheese", "soft cheese", "cream cheese", "light", "dairy"]
+  },
+  {
+    "name": "Crosta & Mollica Black Olive Grissini",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 118,
+    "categories": ["snacks", "grissini", "breadsticks", "black olive", "italian"]
+  },
+  {
+    "name": "Tilda Basmati & Quinoa Wholegrain Rice",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["rice", "basmati", "quinoa", "wholegrain", "mixed grains"]
+  },
+  {
+    "name": "Calippo Mini Orange & Lemon-Lime Ice Cream Lollies",
+    "price": 300,
+    "unit": "100ml",
+    "pricePerUnit": 75,
+    "categories": ["ice cream", "lollies", "orange", "lemon-lime", "dessert"]
+  },
+  {
+    "name": "Kallo Belgian Milk Chocolate Rice Cake Minis",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 358,
+    "categories": ["rice cakes", "chocolate", "milk chocolate", "snacks"]
+  },
+  {
+    "name": "Bio-tiful Dairy Morello Cherry Kefir Drink",
+    "price": 275,
+    "unit": "100ml",
+    "pricePerUnit": 55,
+    "categories": ["kefir", "cherry", "probiotic", "dairy drink", "gut health"]
+  },
+  {
+    "name": "Little Jude's Milk Lollies",
+    "price": 310,
+    "unit": "100ml",
+    "pricePerUnit": 111,
+    "categories": ["ice cream", "milk lollies", "dessert"]
+  },
+  {
+    "name": "Merchant Gourmet Puy & Green Lentils",
+    "price": 225,
+    "unit": "kg",
+    "pricePerUnit": 900,
+    "categories": ["pulses", "lentils", "puy lentils", "green lentils"]
+  },
+  {
+    "name": "Weetabix 12 pack 12s",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 17,
+    "categories": ["cereal", "breakfast", "whole grain"]
+  },
+  {
+    "name": "Waitrose Mango Chutney",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["condiments", "chutney", "mango chutney", "indian"]
+  },
+  {
+    "name": "Gran Luchito Tortilla Chips Lightly Salted",
+    "price": 285,
+    "unit": "100g",
+    "pricePerUnit": 168,
+    "categories": ["snacks", "tortilla chips", "lightly salted", "mexican"]
+  },
+  {
+    "name": "Waitrose Summer Triple Tex-Mex Layered Dip",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 177,
+    "categories": ["dips", "tex-mex", "mexican"]
+  },
+  {
+    "name": "Actimel Immunity Strawberry Live Yogurt Drinks Large Pack",
+    "price": 475,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["yogurt drink", "strawberry", "probiotic", "immunity", "dairy"]
+  },
+  {
+    "name": "Alpro Soya Blueberry & Cherry Dairy Free Yogurt Alternative",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 35,
+    "categories": ["yogurt alternatives", "soya yogurt", "blueberry", "cherry", "plant based"]
+  },
+  {
+    "name": "Dorset Cereals Simply Delicious Muesli No Added Sugar Breakfast Cereal",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 38,
+    "categories": ["cereal", "muesli", "breakfast", "no added sugar"]
+  },
+  {
+    "name": "No.1 2 Pains au Chocolat",
+    "price": 250,
+    "unit": "each",
+    "pricePerUnit": 125,
+    "categories": ["pastry", "pain au chocolat", "french", "breakfast", "bakery"]
+  },
+  {
+    "name": "Essential Oat Milk Chilled Unsweetened Dairy Free Milk Alternative",
+    "price": 150,
+    "unit": "litre",
+    "pricePerUnit": 150,
+    "categories": ["milk alternatives", "oat milk", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Higgidy Cheddar & Caramelised Onion Chutney Rolls",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 157,
+    "categories": ["pastry", "rolls", "cheddar", "caramelised onion", "chutney"]
+  },
+  {
+    "name": "Cooks' Ingredients Dark Chocolate Chips",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 2000,
+    "categories": ["baking", "chocolate chips", "dark chocolate"]
+  },
+  {
+    "name": "Waitrose Smoked Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dips", "hummus", "smoked", "vegetarian"]
+  },
+  {
+    "name": "Kellogg's All-Bran Original Breakfast Cereal Large Pack 750g",
+    "price": 340,
+    "unit": "100g",
+    "pricePerUnit": 45,
+    "categories": ["cereal", "bran cereal", "high fiber", "breakfast"]
+  },
+  {
+    "name": "Waitrose Red Grape Fruit Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "grape juice", "red grape", "drinks"]
+  },
+  {
+    "name": "Heinz Baked Beans No Added Sugar",
+    "price": 140,
+    "unit": "kg",
+    "pricePerUnit": 338,
+    "categories": ["beans", "baked beans", "no added sugar", "canned food"]
+  },
+  {
+    "name": "Waitrose Stonebaked Garlic Mushroom & Spinach Pizza",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1266,
+    "categories": ["pizza", "garlic mushroom", "spinach", "vegetarian", "italian"]
+  },
+  {
+    "name": "Waitrose Fresh Spaghetti",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["pasta", "spaghetti", "fresh pasta", "italian"]
+  },
+  {
+    "name": "Birra Moretti Zero Alcohol Free Lager Beer Bottle x4 Multipack",
+    "price": 550,
+    "unit": "litre",
+    "pricePerUnit": 417,
+    "categories": ["beer", "lager", "alcohol free", "italian", "drinks"]
+  },
+  {
+    "name": "Waitrose Frozen Breaded Chicken Breast Mini Fillets",
+    "price": 420,
+    "unit": "kg",
+    "pricePerUnit": 1106,
+    "categories": ["meat", "chicken", "chicken breast", "breaded", "frozen"]
+  },
+  {
+    "name": "Waitrose Peas, Cabbage & Tenderstem Layers",
+    "price": 245,
+    "unit": "100g",
+    "pricePerUnit": 100,
+    "categories": ["vegetables", "peas", "cabbage", "tenderstem"]
+  },
+  {
+    "name": "Essential Pure Set Honey",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 38,
+    "categories": ["honey", "spreads", "natural sweetener"]
+  },
+  {
+    "name": "DA-SH Water Raspberry Infused Sparkling Water",
+    "price": 475,
+    "unit": "100ml",
+    "pricePerUnit": 36,
+    "categories": ["water", "sparkling water", "raspberry", "infused water", "drinks"]
+  },
+  {
+    "name": "Waitrose Carrot, Broccoli & Fine Green Beans",
+    "price": 215,
+    "unit": "100g",
+    "pricePerUnit": 67,
+    "categories": ["vegetables", "carrots", "broccoli", "green beans"]
+  },
+  {
+    "name": "Waitrose Flaked Almonds",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 1750,
+    "categories": ["nuts", "almonds", "flaked almonds", "baking"]
+  },
+  {
+    "name": "Kellogg's Special K Red Berries Breakfast Cereal 500g",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 75,
+    "categories": ["cereal", "breakfast", "red berries"]
+  },
+  {
+    "name": "Waitrose 2 Battered Cod Fillets",
+    "price": 465,
+    "unit": "kg",
+    "pricePerUnit": 1550,
+    "categories": ["fish", "cod", "battered fish", "frozen", "seafood"]
+  },
+  {
+    "name": "Cooks' Ingredients Butternut Squash Slices",
+    "price": 170,
+    "unit": "kg",
+    "pricePerUnit": 442,
+    "categories": ["vegetables", "butternut squash"]
+  },
+  {
+    "name": "Waitrose Decaf Gold Roast Instant Coffee",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 350,
+    "categories": ["coffee", "instant coffee", "decaf", "drinks"]
+  },
+  {
+    "name": "The Collective Gourmet Passionfruit Yogurt",
+    "price": 310,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["yogurt", "passionfruit", "dairy", "dessert"]
+  },
+  {
+    "name": "The Collective Gourmet Morello Cherry Yogurt",
+    "price": 310,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["yogurt", "cherry", "morello cherry", "dairy", "dessert"]
+  },
+  {
+    "name": "Waitrose MSC Tuna Steak In Spring Water",
+    "price": 700,
+    "unit": "100g",
+    "pricePerUnit": 117,
+    "categories": ["fish", "tuna", "tuna steak", "canned fish", "seafood"]
+  },
+  {
+    "name": "Yeo Valley Organic Greek Recipe 0% Strained Natural Yogurt",
+    "price": 262,
+    "unit": "100g",
+    "pricePerUnit": 58,
+    "categories": ["yogurt", "greek yogurt", "fat free", "natural yogurt", "dairy"]
+  },
+  {
+    "name": "John West MSC No Drain Tuna Steak in Spring Water",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 167,
+    "categories": ["fish", "tuna", "tuna steak", "canned fish", "seafood", "no drain"]
+  },
+  {
+    "name": "Waitrose Italian Style Instant Coffee",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 400,
+    "categories": ["coffee", "instant coffee", "italian style", "drinks"]
+  },
+  {
+    "name": "Essential Tomato & Mozzarella Tortelloni",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 667,
+    "categories": ["pasta", "tortelloni", "tomato", "mozzarella", "italian"]
+  },
+  {
+    "name": "Waitrose 12 Belgian Chocolate Profiteroles",
+    "price": 318,
+    "unit": "100g",
+    "pricePerUnit": 139,
+    "categories": ["dessert", "profiteroles", "chocolate", "pastry"]
+  },
+  {
+    "name": "Heineken 0.0% Alcohol Free Lager Beer Can x6 Multipack",
+    "price": 450,
+    "unit": "litre",
+    "pricePerUnit": 228,
+    "categories": ["beer", "lager", "alcohol free", "drinks"]
+  },
+  {
+    "name": "Nairn's Stem Ginger Oat Biscuits 4x5",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 88,
+    "categories": ["biscuits", "oat biscuits", "stem ginger", "snacks"]
+  },
+  {
+    "name": "Clearspring Organic Tofu",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 62,
+    "categories": ["vegetarian", "vegan", "tofu", "plant protein"]
+  },
+  {
+    "name": "Crosta & Mollica Grissini Classic",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 118,
+    "categories": ["snacks", "grissini", "breadsticks", "italian"]
+  },
+  {
+    "name": "Essential Cheese Sauce",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 57,
+    "categories": ["cooking sauces", "cheese sauce"]
+  },
+  {
+    "name": "Waitrose Mint Assortment",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 75,
+    "categories": ["confectionery", "mints", "sweets"]
+  },
+  {
+    "name": "Clipper Fairtrade Organic Decaf Instant Coffee 100g",
+    "price": 520,
+    "unit": "100g",
+    "pricePerUnit": 520,
+    "categories": ["coffee", "instant coffee", "decaf", "drinks"]
+  },
+  {
+    "name": "Waitrose Fresh Penne",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["pasta", "penne", "fresh pasta", "italian"]
+  },
+  {
+    "name": "Deliciously Ella Gluten Free & Vegan Apple, Raisin Oat Bars",
+    "price": 280,
+    "unit": "100g",
+    "pricePerUnit": 187,
+    "categories": ["snack bars", "oat bars", "apple", "raisin", "gluten free", "vegan"]
+  },
+  {
+    "name": "Waitrose 4 Wholemeal Seeded Rolls",
+    "price": 150,
+    "unit": "each",
+    "pricePerUnit": 38,
+    "categories": ["bread", "rolls", "wholemeal", "seeded", "bakery"]
+  },
+  {
+    "name": "Waitrose Berry Medley",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1305,
+    "categories": ["fruit", "berries", "mixed berries"]
+  },
+  {
+    "name": "Waitrose Essential ASC Cooked King Prawn",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1900,
+    "categories": ["seafood", "prawns", "cooked", "ready to eat"]
+  },
+  {
+    "name": "Lindahls Kvarg Vanilla High Protein Yogurt Single",
+    "price": 85,
+    "unit": "100g",
+    "pricePerUnit": 57,
+    "categories": ["yogurt", "kvarg", "vanilla", "high protein", "dairy"]
+  },
+  {
+    "name": "Charlie Bigham's Shepherd's Pie for 1",
+    "price": 650,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["ready meals", "shepherd's pie", "british"]
+  },
+  {
+    "name": "Waitrose Easter 4 Apple and Cinnamon Hot Cross Buns",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 50,
+    "categories": ["bread", "hot cross buns", "apple", "cinnamon", "easter", "bakery"]
+  },
+  {
+    "name": "Innocent Pure Smooth Orange Fruit Juice",
+    "price": 200,
+    "unit": "100ml",
+    "pricePerUnit": 22,
+    "categories": ["juice", "orange juice", "drinks"]
+  },
+  {
+    "name": "Waitrose Frozen 2 Breaded Cod Fillets",
+    "price": 465,
+    "unit": "kg",
+    "pricePerUnit": 1550,
+    "categories": ["fish", "cod", "breaded", "frozen", "seafood"]
+  },
+  {
+    "name": "Knorr Gluten Free Chicken Stock Pot",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 143,
+    "categories": ["stock", "chicken stock", "gluten free", "cooking ingredients"]
+  },
+  {
+    "name": "The Tofoo Co. Naked Tofu XL",
+    "price": 355,
+    "unit": "kg",
+    "pricePerUnit": 789,
+    "categories": ["tofu", "vegetarian", "vegan", "plant protein"]
+  },
+  {
+    "name": "Rude Health Coconut Long Life Unsweetened Organic Milk Alternative",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": ["milk alternatives", "coconut milk", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Yeo Valley Mango & Passionfruit Organic Kefir Yogurt",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["yogurt", "kefir", "mango", "passionfruit", "probiotic", "dairy"]
+  },
+  {
+    "name": "Innocent Pure Orange Fruit Juice with Bits Large",
+    "price": 460,
+    "unit": "100ml",
+    "pricePerUnit": 34,
+    "categories": ["juice", "orange juice", "with bits", "drinks"]
+  },
+  {
+    "name": "Heinz Baked Beans Snap Pots No Added Sugar",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 438,
+    "categories": ["beans", "baked beans", "no added sugar", "canned food", "portion packs"]
+  },
+  {
+    "name": "Essential Wild Pink Salmon",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 84,
+    "categories": ["fish", "salmon", "pink salmon", "seafood"]
+  },
+  {
+    "name": "Waitrose PlantLiving Organic Firm Tofu",
+    "price": 195,
+    "unit": "100g",
+    "pricePerUnit": 65,
+    "categories": ["tofu", "firm tofu", "vegetarian", "vegan", "plant protein"]
+  },
+  {
+    "name": "Yakult Balance Fat Free Yogurt Drinks",
+    "price": 395,
+    "unit": "100ml",
+    "pricePerUnit": 76,
+    "categories": ["yogurt drink", "probiotic", "fat free", "dairy"]
+  },
+  {
+    "name": "Waitrose Pineapple",
+    "price": 385,
+    "unit": "kg",
+    "pricePerUnit": 770,
+    "categories": ["fruit", "pineapple", "fresh produce"]
+  },
+  {
+    "name": "GoVeggie: Vegetarian Aubergine & Feta Burgers",
+    "price": 295,
+    "unit": "kg",
+    "pricePerUnit": 1405,
+    "categories": ["vegetarian", "burgers", "aubergine", "feta", "meat alternatives"]
+  },
+  {
+    "name": "Waitrose Pumpkin & Pine Nut Fiorelli",
+    "price": 380,
+    "unit": "kg",
+    "pricePerUnit": 1520,
+    "categories": ["pasta", "fiorelli", "pumpkin", "pine nut", "italian"]
+  },
+  {
+    "name": "Activia Rhubarb & Mixed Fruit Gut Health Yogurt Multipack",
+    "price": 440,
+    "unit": "100g",
+    "pricePerUnit": 48,
+    "categories": ["yogurt", "rhubarb", "mixed fruit", "gut health", "probiotic", "dairy"]
+  },
+  {
+    "name": "Waitrose 4 Multigrain Rolls",
+    "price": 150,
+    "unit": "each",
+    "pricePerUnit": 38,
+    "categories": ["bread", "rolls", "multigrain", "bakery"]
+  },
+  {
+    "name": "Weetabix Oatibix Flakes 550g",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 54,
+    "categories": ["cereal", "oat cereal", "breakfast"]
+  },
+  {
+    "name": "Swedish Glace Dairy Free Vegan Vanilla Ice Cream Tub",
+    "price": 340,
+    "unit": "100ml",
+    "pricePerUnit": 45,
+    "categories": ["ice cream", "vanilla", "dairy free", "vegan", "dessert"]
+  },
+  {
+    "name": "Alpro Oat Milk Long Life No Sugar Dairy Free Milk Alternative",
+    "price": 220,
+    "unit": "litre",
+    "pricePerUnit": 220,
+    "categories": ["milk alternatives", "oat milk", "no sugar", "plant based"]
+  },
+  {
+    "name": "Waitrose British Lean Pork Mince 5% Fat",
+    "price": 430,
+    "unit": "kg",
+    "pricePerUnit": 860,
+    "categories": ["meat", "pork", "mince", "lean", "low fat"]
+  },
+  {
+    "name": "Waitrose Couscous",
+    "price": 125,
+    "unit": "kg",
+    "pricePerUnit": 250,
+    "categories": ["grains", "couscous", "pantry"]
+  },
+  {
+    "name": "Rude Health Oat Milk Long Life Organic Milk Alternative",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": ["milk alternatives", "oat milk", "plant based"]
+  },
+  {
+    "name": "Waitrose Millionaire Mini Bites",
+    "price": 390,
+    "unit": "100g",
+    "pricePerUnit": 136,
+    "categories": ["dessert", "chocolate", "caramel", "biscuit", "sweet treats"]
+  },
+  {
+    "name": "No.1 Wood-fired Mushroom & Truffle Sourdough Pizza",
+    "price": 625,
+    "unit": "kg",
+    "pricePerUnit": 1421,
+    "categories": ["pizza", "mushroom", "truffle", "sourdough", "italian"]
+  },
+  {
+    "name": "Waitrose Potato Croquettes",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["potatoes", "croquettes", "side dish"]
+  },
+  {
+    "name": "No.1 Free Range 6 Lincolnshire Pork Sausages",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1188,
+    "categories": ["meat", "sausages", "pork", "lincolnshire"]
+  },
+  {
+    "name": "Tyrrells Naked-No Salt Crisps",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["crisps", "no salt", "potato chips", "snacks"]
+  },
+  {
+    "name": "Kellogg's Fruit 'n Fibre Breakfast Cereal Large Pack 700g",
+    "price": 370,
+    "unit": "100g",
+    "pricePerUnit": 53,
+    "categories": ["cereal", "fruit", "fiber", "breakfast"]
+  },
+  {
+    "name": "Waitrose Mango, Pineapple & Passion Fruit",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 1167,
+    "categories": ["fruit", "mango", "pineapple", "passion fruit", "prepared fruit"]
+  },
+  {
+    "name": "Waitrose MSC Tuna Steak in Spring Water",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["fish", "tuna", "tuna steak", "canned fish", "seafood"]
+  },
+  {
+    "name": "Waitrose Chicken Caesar Salad",
+    "price": 430,
+    "unit": "100g",
+    "pricePerUnit": 192,
+    "categories": ["salad", "chicken", "caesar salad", "ready to eat"]
+  },
+  {
+    "name": "GOOD TO GO Pomegranate Seeds",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 1667,
+    "categories": ["fruit", "pomegranate", "seeds", "prepared fruit"]
+  },
+  {
+    "name": "Waitrose Indian Chicken Jalfrezi Curry for 2",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 1500,
+    "categories": ["ready meals", "curry", "jalfrezi", "chicken", "indian"]
+  },
+  {
+    "name": "Waitrose Nuts & Raisins",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["nuts", "raisins", "dried fruit", "trail mix", "snacks"]
+  },
+  {
+    "name": "Waitrose Creamy Butternut Squash & Tarragon Soup",
+    "price": 232,
+    "unit": "100g",
+    "pricePerUnit": 39,
+    "categories": ["soup", "butternut squash", "tarragon", "vegetarian"]
+  },
+  {
+    "name": "No.1 Fairtrade Madagascar Dark Chocolate",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 275,
+    "categories": ["chocolate", "dark chocolate", "confectionery"]
+  },
+  {
+    "name": "Waitrose Wild Pacific Red Salmon",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 258,
+    "categories": ["fish", "salmon", "red salmon", "seafood"]
+  },
+  {
+    "name": "Waitrose Frozen 6 Battered Haddock Fish Fingers",
+    "price": 400,
+    "unit": "kg",
+    "pricePerUnit": 1213,
+    "categories": ["fish", "haddock", "fish fingers", "battered", "frozen", "seafood"]
+  },
+  {
+    "name": "Waitrose Mint Creams",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 175,
+    "categories": ["confectionery", "chocolate", "mint", "sweets"]
+  },
+  {
+    "name": "Waitrose ASC Raw Jumbo King Prawns",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 2625,
+    "categories": ["seafood", "prawns", "raw", "king prawns"]
+  },
+  {
+    "name": "Volvic Touch of Lemon & Lime Sugar Free Flavoured Water",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 10,
+    "categories": ["water", "flavored water", "lemon", "lime", "sugar free", "drinks"]
+  },
+  {
+    "name": "Essential Reduced Fat Houmous",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 62,
+    "categories": ["dips", "hummus", "vegetarian", "reduced fat"]
+  },
+  {
+    "name": "Minor Figures Oat Barista Dairy Free Standard Milk Alternative",
+    "price": 145,
+    "unit": "litre",
+    "pricePerUnit": 145,
+    "categories": ["milk alternatives", "oat milk", "barista", "plant based"]
+  },
+  {
+    "name": "Waitrose Essential MSC Peeled Prawns",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1584,
+    "categories": ["seafood", "prawns", "peeled prawns"]
+  },
+  {
+    "name": "Tilda Lime & Coriander Basmati Rice",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["rice", "basmati", "lime", "coriander", "flavored rice"]
+  },
+  {
+    "name": "Nestlé Shreddies The Original 630g",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["cereal", "breakfast", "whole grain"]
+  },
+  {
+    "name": "Clipper Organic Fairtrade Everyday 160 Tea Bags",
+    "price": 540,
+    "unit": "100g",
+    "pricePerUnit": 117,
+    "categories": ["tea", "tea bags", "drinks"]
+  },
+  {
+    "name": "Tyrrells Smoked Paprika Crisps",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["crisps", "smoked paprika", "potato chips", "snacks"]
+  },
+  {
+    "name": "Waitrose Seeded Oatcakes",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 44,
+    "categories": ["crackers", "oatcakes", "seeded", "snacks"]
+  },
+  {
+    "name": "Heinz Classic Cream of Soup Mushroom",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 44,
+    "categories": ["soup", "mushroom soup", "cream soup", "canned food"]
+  },
+  {
+    "name": "Natracare Moist Tissues",
+    "price": 225,
+    "unit": "100 sheets",
+    "pricePerUnit": 750,
+    "categories": ["personal care", "wet wipes", "tissues"]
+  },
+  {
+    "name": "The Coconut Collab Natural Coconut Yogurt Alternative",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 57,
+    "categories": ["yogurt alternatives", "coconut yogurt", "plant based", "dairy free"]
+  },
+  {
+    "name": "Waitrose Watermelon",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["fruit", "watermelon", "fresh produce"]
+  },
+  {
+    "name": "Clipper Organic Fairtrade 80 Tea Bags",
+    "price": 395,
+    "unit": "100g",
+    "pricePerUnit": 171,
+    "categories": ["tea", "tea bags", "drinks"]
+  },
+  {
+    "name": "Jordans Frusli Juicy Blueberries Cereal Bars 180g",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["cereal bars", "blueberry", "breakfast", "snacks"]
+  },
+  {
+    "name": "Heinz Cream of Tomato Soup",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 25,
+    "categories": ["soup", "tomato soup", "cream soup", "canned food"]
+  },
+  {
+    "name": "Equinox Kombucha Ginger Organic Fruit Juice",
+    "price": 475,
+    "unit": "100ml",
+    "pricePerUnit": 63,
+    "categories": ["kombucha", "ginger", "fermented", "gut health", "drinks"]
+  },
+  {
+    "name": "GOOD TO GO Coconut Chunks",
+    "price": 115,
+    "unit": "kg",
+    "pricePerUnit": 1438,
+    "categories": ["fruit", "coconut", "prepared fruit"]
+  },
+  {
+    "name": "Higgidy Beechwood Smoked Bacon & Mature Cheddar Quiche",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 88,
+    "categories": ["quiche", "bacon", "cheddar", "savory pastry"]
+  },
+  {
+    "name": "Levantine Table Tabbouleh Salad",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 146,
+    "categories": ["salad", "tabbouleh", "middle eastern", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Fairtrade Demerara Sugar",
+    "price": 170,
+    "unit": "kg",
+    "pricePerUnit": 340,
+    "categories": ["sugar", "demerara sugar", "baking", "pantry"]
+  },
+  {
+    "name": "Tilda Lemon & Herbs Basmati Rice",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["rice", "basmati", "lemon", "herbs", "flavored rice"]
+  },
+  {
+    "name": "Alpro Soya Long Life No Sugar Dairy Free Milk Alternative",
+    "price": 220,
+    "unit": "litre",
+    "pricePerUnit": 220,
+    "categories": ["milk alternatives", "soya milk", "no sugar", "plant based"]
+  },
+  {
+    "name": "Innocent Mangoes, Passionfruits & Apples Fruit Smoothie Large",
+    "price": 370,
+    "unit": "100ml",
+    "pricePerUnit": 49,
+    "categories": ["smoothies", "mango", "passionfruit", "apple", "fruit drinks"]
+  },
+  {
+    "name": "Higgidy Spinach, Feta & Red Pepper Quiche",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 88,
+    "categories": ["quiche", "spinach", "feta", "red pepper", "vegetarian", "savory pastry"]
+  },
+  {
+    "name": "Tilda Basmati & Wild Wholegrain Rice",
+    "price": 185,
+    "unit": "kg",
+    "pricePerUnit": 740,
+    "categories": ["rice", "basmati", "wild rice", "wholegrain", "mixed rice"]
+  },
+  {
+    "name": "Waitrose Carrot, Cauliflower & Broccoli",
+    "price": 125,
+    "unit": "100g",
+    "pricePerUnit": 52,
+    "categories": ["vegetables", "carrots", "cauliflower", "broccoli", "mixed vegetables"]
+  },
+  {
+    "name": "Mister Free'd Gluten Free Tortilla Chips Blue",
+    "price": 155,
+    "unit": "100g",
+    "pricePerUnit": 115,
+    "categories": ["tortilla chips", "gluten free", "blue corn", "snacks"]
+  },
+  {
+    "name": "Waitrose Parmentier Potatoes",
+    "price": 240,
+    "unit": "kg",
+    "pricePerUnit": 600,
+    "categories": ["potatoes", "parmentier potatoes", "side dish"]
+  },
+  {
+    "name": "Kellogg's Bran Flakes Breakfast Cereal Large Pack 750g",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 43,
+    "categories": ["cereal", "bran flakes", "high fiber", "breakfast"]
+  },
+  {
+    "name": "Jordans Simply Granola with a Hint of Honey Breakfast Cereal",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "granola", "honey", "breakfast"]
+  },
+  {
+    "name": "Crosta Mollica 2 Frozen Stromboli Sourdough Pizzas",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 1268,
+    "categories": ["pizza", "stromboli", "sourdough", "frozen", "italian"]
+  },
+  {
+    "name": "Rude Health Almond Long Life Organic Milk Alternative",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": ["milk alternatives", "almond milk", "plant based"]
+  },
+  {
+    "name": "Waitrose Caramel Panna Cotta",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 94,
+    "categories": ["dessert", "panna cotta", "caramel", "italian"]
+  },
+  {
+    "name": "Waitrose Fresh Linguine",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["pasta", "linguine", "fresh pasta", "italian"]
+  },
+  {
+    "name": "Kallo Organic Vegetable Low Salt Stock Cubes",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 167,
+    "categories": ["stock", "vegetable stock", "low salt", "cooking ingredients"]
+  },
+  {
+    "name": "Waitrose Strawberry Jam & Cream Doughnuts",
+    "price": 250,
+    "unit": "each",
+    "pricePerUnit": 125,
+    "categories": ["pastry", "doughnuts", "strawberry", "jam", "cream", "sweet treats"]
+  },
+  {
+    "name": "Kallo Protein Packed Lentil Cakes",
+    "price": 235,
+    "unit": "100g",
+    "pricePerUnit": 235,
+    "categories": ["rice cakes", "lentil cakes", "high protein", "snacks"]
+  },
+  {
+    "name": "Waitrose Tex Mex Dip Selection",
+    "price": 235,
+    "unit": "100g",
+    "pricePerUnit": 98,
+    "categories": ["dips", "tex-mex", "mexican", "party food"]
+  },
+  {
+    "name": "Jacob's High Fibre Cream Crackers",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 90,
+    "categories": ["crackers", "cream crackers", "high fiber", "snacks"]
+  },
+  {
+    "name": "Waitrose Chunky Chips",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 650,
+    "categories": ["potatoes", "chips", "frozen", "side dish"]
+  },
+  {
+    "name": "Waitrose Gold 80 Tea Bags",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 100,
+    "categories": ["tea", "tea bags", "drinks"]
+  },
+  {
+    "name": "Waitrose Belgian Dark Choc with Hazelnuts",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 145,
+    "categories": ["chocolate", "dark chocolate", "hazelnuts", "confectionery"]
+  },
+  {
+    "name": "Waitrose Chocolate Mini Rolls",
+    "price": 390,
+    "unit": "each",
+    "pricePerUnit": 23,
+    "categories": ["cakes", "chocolate", "mini rolls", "sweet treats"]
+  },
+  {
+    "name": "Essential Self-Raising White Flour",
+    "price": 45,
+    "unit": "kg",
+    "pricePerUnit": 90,
+    "categories": ["flour", "self-raising flour", "baking", "pantry"]
+  },
+  {
+    "name": "The Heart of Nature Pure Grain Gluten Free Bread",
+    "price": 365,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["bread", "gluten free", "grain bread", "bakery"]
+  },
+  {
+    "name": "Soreen 5 Lunchbox Loaves",
+    "price": 190,
+    "unit": "100g",
+    "pricePerUnit": 127,
+    "categories": ["bread", "malt loaf", "fruit loaf", "snacks", "lunchbox"]
+  },
+  {
+    "name": "Waitrose Wholewheat Penne",
+    "price": 190,
+    "unit": "kg",
+    "pricePerUnit": 380,
+    "categories": ["pasta", "penne", "wholewheat", "italian"]
+  },
+  {
+    "name": "Waitrose Belgian White Chocolate",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 145,
+    "categories": ["chocolate", "white chocolate", "confectionery", "baking"]
+  },
+  {
+    "name": "Soreen 5 Lunchbox Loaves Banana",
+    "price": 190,
+    "unit": "each",
+    "pricePerUnit": 38,
+    "categories": ["bread", "malt loaf", "banana", "fruit loaf", "snacks", "lunchbox"]
+  },
+  {
+    "name": "Charlie Bigham's Cottage Pie for 2",
+    "price": 995,
+    "unit": "kg",
+    "pricePerUnit": 1531,
+    "categories": ["ready meals", "cottage pie", "beef", "british"]
+  },
+  {
+    "name": "Yeo Valley Organic Natural Kefir Drink",
+    "price": 206,
+    "unit": "100ml",
+    "pricePerUnit": 41,
+    "categories": ["kefir", "probiotic", "dairy drink", "gut health"]
+  },
+  {
+    "name": "Waitrose Ground Almonds",
+    "price": 310,
+    "unit": "kg",
+    "pricePerUnit": 1550,
+    "categories": ["nuts", "almonds", "ground almonds", "baking"]
+  },
+  {
+    "name": "Waitrose Toasted Flaked Almonds",
+    "price": 195,
+    "unit": "kg",
+    "pricePerUnit": 1950,
+    "categories": ["nuts", "almonds", "flaked almonds", "toasted", "baking"]
+  },
+  {
+    "name": "Charlie Bigham's Macaroni Cheese for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 1912,
+    "categories": ["ready meals", "macaroni cheese", "pasta", "cheese"]
+  },
+  {
+    "name": "Waitrose Rice Noodles",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 546,
+    "categories": ["pasta", "noodles", "rice noodles", "asian"]
+  },
+  {
+    "name": "Yorkshire Provender Cauliflower Cheese Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "cauliflower", "cheese", "vegetarian"]
+  },
+  {
+    "name": "Naturya Organic Chia Seeds",
+    "price": 335,
+    "unit": "100g",
+    "pricePerUnit": 192,
+    "categories": ["seeds", "chia seeds", "superfoods"]
+  },
+  {
+    "name": "Yorkshire Provender Thai Green Chicken Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "thai", "green curry", "chicken"]
+  },
+  {
+    "name": "Kallo Belgian Dark Chocolate Rice Cake Minis",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 358,
+    "categories": ["rice cakes", "chocolate", "dark chocolate", "snacks"]
+  },
+  {
+    "name": "Volvic Touch of Mango Passion Sugar Free Flavoured Water",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 10,
+    "categories": ["water", "flavored water", "mango", "passion fruit", "sugar free", "drinks"]
+  },
+  {
+    "name": "Jordans Frusli Juicy Red Berry Chewy Cereal Bars 180g",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["cereal bars", "red berry", "breakfast", "snacks"]
+  },
+  {
+    "name": "Quorn Vegetarian Pieces",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 917,
+    "categories": ["vegetarian", "meat alternatives", "protein pieces", "plant protein"]
+  },
+  {
+    "name": "Real Foods Corn Thins Original",
+    "price": 145,
+    "unit": "100g",
+    "pricePerUnit": 97,
+    "categories": ["rice cakes", "corn thins", "snacks"]
+  },
+  {
+    "name": "TREK Cocoa Oat Protein Flapjacks Multipack",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 167,
+    "categories": ["flapjacks", "cocoa", "oat", "high protein", "snack bars"]
+  },
+  {
+    "name": "Waitrose Marinated Sun-Drenched Tomatoes",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["vegetables", "tomatoes", "marinated", "antipasti"]
+  },
+  {
+    "name": "Holy Moly Guacamole Original",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["dips", "guacamole", "avocado", "mexican"]
+  },
+  {
+    "name": "Linda McCartney's 2 Frozen Vegetarian Mozzarella 1/4lb Burgers",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 1146,
+    "categories": ["vegetarian", "burgers", "mozzarella", "meat alternatives", "frozen"]
+  },
+  {
+    "name": "No.1 Fairtrade Dominican Republic Milk Chocolate",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 275,
+    "categories": ["chocolate", "milk chocolate", "confectionery"]
+  },
+  {
+    "name": "Yorkshire Provender Chicken & Lentil Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "chicken", "lentils"]
+  },
+  {
+    "name": "Lucky Saint Alcohol Free Lager",
+    "price": 480,
+    "unit": "litre",
+    "pricePerUnit": 364,
+    "categories": ["beer", "lager", "alcohol free", "drinks"]
+  },
+  {
+    "name": "Tilda Coconut Basmati Rice",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["rice", "basmati", "coconut", "flavored rice"]
+  },
+  {
+    "name": "Waitrose 2 Battered Haddock Fillets",
+    "price": 420,
+    "unit": "kg",
+    "pricePerUnit": 1400,
+    "categories": ["fish", "haddock", "battered fish", "frozen", "seafood"]
+  },
+  {
+    "name": "Kallo Organic 8 Chicken Stock Cubes",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 228,
+    "categories": ["stock", "chicken stock", "cooking ingredients"]
+  },
+  {
+    "name": "Essential 30% Reduced Fat Mature Grated Cheddar Cheese Strength 4",
+    "price": 280,
+    "unit": "kg",
+    "pricePerUnit": 1120,
+    "categories": ["cheese", "cheddar", "mature cheddar", "reduced fat", "grated cheese", "dairy"]
+  },
+  {
+    "name": "Waitrose Chopped Tomatoes with Olive Oil & Garlic",
+    "price": 85,
+    "unit": "kg",
+    "pricePerUnit": 213,
+    "categories": ["tomatoes", "chopped tomatoes", "olive oil", "garlic", "cooking ingredients", "canned food"]
+  },
+  {
+    "name": "Essential Strong Wholemeal Bread Wheat Flour",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 100,
+    "categories": ["flour", "wholemeal flour", "bread flour", "baking", "pantry"]
+  },
+  {
+    "name": "Bounce Gluten Free Millionaire Protein Ball",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["protein snacks", "millionaire", "gluten free", "energy balls"]
+  },
+  {
+    "name": "Waitrose Mixed Nuts",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 140,
+    "categories": ["nuts", "mixed nuts", "snacks"]
+  },
+  {
+    "name": "Waitrose Free From Gluten Fusilli",
+    "price": 185,
+    "unit": "kg",
+    "pricePerUnit": 370,
+    "categories": ["pasta", "fusilli", "gluten free", "italian"]
+  },
+  {
+    "name": "Fage Total 2% Fat Natural Greek Yogurt",
+    "price": 370,
+    "unit": "100g",
+    "pricePerUnit": 82,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy"]
+  },
+  {
+    "name": "Waitrose Italian Vegetarian Parmesan Cheese Strength 4",
+    "price": 230,
+    "unit": "kg",
+    "pricePerUnit": 1534,
+    "categories": ["cheese", "parmesan", "vegetarian cheese", "italian", "dairy"]
+  },
+  {
+    "name": "Jordans Crunchy Oat Granola Raisin & Almond Breakfast Cereal",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["cereal", "granola", "oat", "raisin", "almond", "breakfast"]
+  },
+  {
+    "name": "Pipers Anglesey Sea Salt Sharing Crisps",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["crisps", "sea salt", "potato chips", "snacks"]
+  },
+  {
+    "name": "Eat Natural Protein Packed Peanuts & Chocolate Multipack 3 Bars",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 225,
+    "categories": ["snack bars", "peanuts", "chocolate", "high protein"]
+  },
+  {
+    "name": "Volvic Touch of Strawberry Sugar Free Flavoured Water",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 10,
+    "categories": ["water", "flavored water", "strawberry", "sugar free", "drinks"]
+  },
+  {
+    "name": "Waitrose Wheatberries, Lentils & Green Veg",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 834,
+    "categories": ["grains", "wheatberries", "lentils", "vegetables", "side dish"]
+  },
+  {
+    "name": "Mr Organic Italian Organic Chopped Tomatoes",
+    "price": 460,
+    "unit": "kg",
+    "pricePerUnit": 288,
+    "categories": ["tomatoes", "chopped tomatoes", "cooking ingredients", "canned food", "italian"]
+  },
+  {
+    "name": "Alpro Soya Light Chilled Dairy Free Milk Alternative",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": ["milk alternatives", "soya milk", "light", "plant based"]
+  },
+  {
+    "name": "Pizza Express Dough Balls with Garlic Butter",
+    "price": 220,
+    "unit": "kg",
+    "pricePerUnit": 1100,
+    "categories": ["bread", "dough balls", "garlic butter", "italian", "party food"]
+  },
+  {
+    "name": "Lily's Kitchen Chicken & Turkey Casserole Wet Food for Dogs",
+    "price": 335,
+    "unit": "kg",
+    "pricePerUnit": 838,
+    "categories": ["pet food", "dog food", "wet food", "chicken", "turkey"]
+  },
+  {
+    "name": "Essential Red Kidney Beans in Water",
+    "price": 50,
+    "unit": "kg",
+    "pricePerUnit": 278,
+    "categories": ["beans", "kidney beans", "pulses", "canned food"]
+  },
+  {
+    "name": "Cooks' Ingredients Frozen Sliced British Bramley Apples",
+    "price": 220,
+    "unit": "kg",
+    "pricePerUnit": 629,
+    "categories": ["fruit", "apples", "bramley apples", "frozen", "baking"]
+  },
+  {
+    "name": "Muller Corner Vanilla Chocolate Balls & Banana Chocolate Flakes Yogurts",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["yogurt", "vanilla", "chocolate", "banana", "dairy", "dessert"]
+  },
+  {
+    "name": "Kallo Corn Cakes Salted Wholegrain Low Fat",
+    "price": 170,
+    "unit": "100g",
+    "pricePerUnit": 131,
+    "categories": ["rice cakes", "corn cakes", "salted", "wholegrain", "low fat", "snacks"]
+  },
+  {
+    "name": "Muller Corner Red Fruits",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 37,
+    "categories": ["yogurt", "red fruits", "dairy", "dessert"]
+  },
+  {
+    "name": "Edamame Vegetable Stir Fry",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 55,
+    "categories": ["vegetables", "edamame", "stir fry", "ready to cook", "asian"]
+  },
+  {
+    "name": "Waitrose Indian Chicken Saag Masala Curry for 2",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 1500,
+    "categories": ["ready meals", "curry", "saag", "chicken", "spinach", "indian"]
+  },
+  {
+    "name": "Jordans Super Berry Granola Breakfast Cereal 500g",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 53,
+    "categories": ["cereal", "granola", "berry", "breakfast"]
+  },
+  {
+    "name": "Waitrose Classics Roast Beef Dinner for 1",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 1347,
+    "categories": ["ready meals", "roast dinner", "beef", "british"]
+  },
+  {
+    "name": "Charlie Bigham's Meatballs Al Forno for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 2000,
+    "categories": ["ready meals", "meatballs", "pasta", "italian"]
+  },
+  {
+    "name": "Crosta & Mollica Focaccia Panini",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 157,
+    "categories": ["bread", "focaccia", "panini", "italian", "bakery"]
+  },
+  {
+    "name": "Ginsters Cheddar & Onion Pasty",
+    "price": 150,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["pastry", "pasty", "cheddar", "onion", "cornish"]
+  },
+  {
+    "name": "Waitrose Tomato & Mozzarella Salad",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 163,
+    "categories": ["salad", "tomato", "mozzarella", "italian", "ready to eat"]
+  },
+  {
+    "name": "Essential Fruit Muesli 1kg",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 30,
+    "categories": ["cereal", "muesli", "fruit", "breakfast"]
+  },
+  {
+    "name": "Crosta & Mollica Piadina Flatbreads",
+    "price": 215,
+    "unit": "each",
+    "pricePerUnit": 72,
+    "categories": ["bread", "flatbread", "piadina", "italian", "bakery"]
+  },
+  {
+    "name": "Waitrose Frozen British Raspberries",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 1167,
+    "categories": ["fruit", "raspberries", "frozen", "berries"]
+  },
+  {
+    "name": "Waitrose Pea & Ham Hock Soup",
+    "price": 232,
+    "unit": "100g",
+    "pricePerUnit": 39,
+    "categories": ["soup", "pea", "ham hock"]
+  },
+  {
+    "name": "Yorkshire Provender Rustic Veg Broth",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "vegetable", "broth", "vegetarian"]
+  },
+  {
+    "name": "Kellogg's Crunchy Nut Breakfast Cereal Large Pack 840g",
+    "price": 525,
+    "unit": "100g",
+    "pricePerUnit": 62,
+    "categories": ["cereal", "crunchy nut", "breakfast", "nuts"]
+  },
+  {
+    "name": "Quorn Cocktail Sausages",
+    "price": 146,
+    "unit": "kg",
+    "pricePerUnit": 1043,
+    "categories": ["vegetarian", "sausages", "cocktail sausages", "meat alternatives", "party food"]
+  },
+  {
+    "name": "The Collective Straight Up Greek Style Yogurt Alternative",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 33,
+    "categories": ["yogurt alternatives", "greek style", "plant based", "dairy free"]
+  },
+  {
+    "name": "Oato Fresh Barista Whole Oat Milk Alternative",
+    "price": 175,
+    "unit": "litre",
+    "pricePerUnit": 175,
+    "categories": ["milk alternatives", "oat milk", "barista", "whole", "plant based"]
+  },
+  {
+    "name": "Evian Still Mineral Water Sportscap",
+    "price": 395,
+    "unit": "100ml",
+    "pricePerUnit": 132,
+    "categories": ["water", "still water", "mineral water", "drinks"]
+  },
+  {
+    "name": "Linwoods Flaxseed",
+    "price": 660,
+    "unit": "100g",
+    "pricePerUnit": 156,
+    "categories": ["seeds", "flaxseed", "superfoods"]
+  },
+  {
+    "name": "Cadbury Dairy Milk Buttons Dessert",
+    "price": 85,
+    "unit": "100g",
+    "pricePerUnit": 114,
+    "categories": ["dessert", "chocolate", "buttons", "sweet treats"]
+  },
+  {
+    "name": "Proper Chips Lentil Chips Sea Salt",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 265,
+    "categories": ["chips", "lentil chips", "sea salt", "snacks"]
+  },
+  {
+    "name": "Actimel Immunity Strawberry & Blueberry Live Yogurt Drinks",
+    "price": 475,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["yogurt drink", "strawberry", "blueberry", "probiotic", "immunity", "dairy"]
+  },
+  {
+    "name": "Kallo Organic Very Low Salt Chicken 6 Cubes",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 209,
+    "categories": ["stock", "chicken stock", "low salt", "cooking ingredients"]
+  },
+  {
+    "name": "Unearthed Spanish Potato Tortilla Omelette",
+    "price": 340,
+    "unit": "100g",
+    "pricePerUnit": 136,
+    "categories": ["spanish", "tortilla", "potato", "egg", "ready to eat"]
+  },
+  {
+    "name": "Waitrose Freefrom Gluten Free Breaded Chicken Mini Breast Fillets",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1640,
+    "categories": ["meat", "chicken", "chicken breast", "breaded", "gluten free"]
+  },
+  {
+    "name": "Innocent Strawberries, Bananas & Apples Smoothie",
+    "price": 370,
+    "unit": "100ml",
+    "pricePerUnit": 49,
+    "categories": ["smoothies", "strawberry", "banana", "apple", "fruit drinks"]
+  },
+  {
+    "name": "Waitrose Roasted Garlic Ciabatta",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 91,
+    "categories": ["bread", "ciabatta", "garlic bread", "italian", "bakery"]
+  },
+  {
+    "name": "Quorn Picnic Eggs",
+    "price": 146,
+    "unit": "kg",
+    "pricePerUnit": 1043,
+    "categories": ["vegetarian", "picnic eggs", "scotch eggs", "meat alternatives", "snacks"]
+  },
+  {
+    "name": "Holy Moly Smashed Avocado",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["dips", "avocado", "guacamole", "ready to eat"]
+  },
+  {
+    "name": "Heinz Tomato Ketchup",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 44,
+    "categories": ["condiments", "ketchup", "tomato", "sauce"]
+  },
+  {
+    "name": "Waitrose Italian Chicken Arrabbiata for 1",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 938,
+    "categories": ["ready meals", "pasta", "chicken", "arrabbiata", "spicy", "italian"]
+  },
+  {
+    "name": "Jordans Super Nutty Granola Breakfast Cereal 500g",
+    "price": 265,
+    "unit": "100g",
+    "pricePerUnit": 53,
+    "categories": ["cereal", "granola", "nuts", "breakfast"]
+  },
+  {
+    "name": "FIX8 Ginger Turmeric Kombucha",
+    "price": 550,
+    "unit": "100ml",
+    "pricePerUnit": 55,
+    "categories": ["kombucha", "ginger", "turmeric", "fermented", "gut health", "drinks"]
+  },
+  {
+    "name": "Duchy Organic Vanilla Ice Cream",
+    "price": 360,
+    "unit": "100ml",
+    "pricePerUnit": 75,
+    "categories": ["ice cream", "vanilla", "dessert"]
+  },
+  {
+    "name": "Pieminister Moo British Beef Steak & Ale Pie",
+    "price": 480,
+    "unit": "100g",
+    "pricePerUnit": 178,
+    "categories": ["pies", "beef", "steak", "ale", "british"]
+  },
+  {
+    "name": "No.1 Sumatra Mandheling Ground Coffee",
+    "price": 450,
+    "unit": "100g",
+    "pricePerUnit": 199,
+    "categories": ["coffee", "ground coffee", "sumatra", "drinks"]
+  },
+  {
+    "name": "Waitrose Lemon Tart",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 125,
+    "categories": ["dessert", "tart", "lemon", "pastry"]
+  },
+  {
+    "name": "Waitrose Spinach Falafels",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 244,
+    "categories": ["vegetarian", "falafels", "spinach", "middle eastern"]
+  },
+  {
+    "name": "Waitrose Duchy Organic Almonds",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["nuts", "almonds", "snacks"]
+  },
+  {
+    "name": "No.1 Fairtrade Peru Dark Chocolate",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 275,
+    "categories": ["chocolate", "dark chocolate", "peruvian", "confectionery"]
+  },
+  {
+    "name": "Proper Corn Sea Salted Popcorn",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 375,
+    "categories": ["popcorn", "sea salt", "snacks"]
+  },
+  {
+    "name": "Waitrose Frozen Forest Fruit Mix",
+    "price": 265,
+    "unit": "kg",
+    "pricePerUnit": 589,
+    "categories": ["fruit", "mixed berries", "forest fruits", "frozen"]
+  },
+  {
+    "name": "Waitrose White Canadian Bread Flour",
+    "price": 230,
+    "unit": "kg",
+    "pricePerUnit": 154,
+    "categories": ["flour", "bread flour", "white flour", "baking", "pantry"]
+  },
+  {
+    "name": "Waitrose Pistachio Kernels",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 284,
+    "categories": ["nuts", "pistachios", "shelled", "snacks", "baking"]
+  },
+  {
+    "name": "Waitrose Classic Fruit Salad",
+    "price": 370,
+    "unit": "kg",
+    "pricePerUnit": 1194,
+    "categories": ["fruit", "fruit salad", "mixed fruit", "prepared fruit"]
+  },
+  {
+    "name": "Waitrose Bramley Apple Pie",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 77,
+    "categories": ["dessert", "pie", "apple pie", "bakery"]
+  },
+  {
+    "name": "Essential Unsweetened Chilled Almond Milk Drink",
+    "price": 150,
+    "unit": "litre",
+    "pricePerUnit": 150,
+    "categories": ["milk alternatives", "almond milk", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Waitrose Fresh Lasagne",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 834,
+    "categories": ["pasta", "lasagne", "fresh pasta", "italian"]
+  },
+  {
+    "name": "Waitrose Free From Sliced Seeded Cob",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 85,
+    "categories": ["bread", "cob loaf", "seeded", "gluten free", "bakery"]
+  },
+  {
+    "name": "Waitrose Seasoned Charlotte Potatoes",
+    "price": 225,
+    "unit": "kg",
+    "pricePerUnit": 600,
+    "categories": ["potatoes", "charlotte potatoes", "seasoned", "side dish"]
+  },
+  {
+    "name": "Waitrose Red Cabbage",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["vegetables", "cabbage", "red cabbage"]
+  },
+  {
+    "name": "Cauldron 6 Lincolnshire Vegetarian Sausages",
+    "price": 310,
+    "unit": "kg",
+    "pricePerUnit": 1124,
+    "categories": ["vegetarian", "sausages", "lincolnshire", "meat alternatives"]
+  },
+  {
+    "name": "Pieminister Free Ranger Chicken Ham & Leek Pie",
+    "price": 480,
+    "unit": "100g",
+    "pricePerUnit": 178,
+    "categories": ["pies", "chicken", "ham", "leek", "british"]
+  },
+  {
+    "name": "Waitrose Chargrilled Vegetable Sauce & Olives",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 86,
+    "categories": ["cooking sauces", "pasta sauce", "vegetables", "olives", "italian"]
+  },
+  {
+    "name": "Alpro Soya Chilled Dairy Free Milk Alternative",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": ["milk alternatives", "soya milk", "plant based"]
+  },
+  {
+    "name": "The Cheeky Panda Toilet Tissues",
+    "price": 800,
+    "unit": "100 sheets",
+    "pricePerUnit": 44,
+    "categories": ["household", "toilet paper", "bamboo"]
+  },
+  {
+    "name": "Innocent Plus Citrus Shield Orange & Carrot High Vitamin Fruit Juice",
+    "price": 420,
+    "unit": "100ml",
+    "pricePerUnit": 56,
+    "categories": ["juice", "orange juice", "carrot juice", "vitamin", "drinks"]
+  },
+  {
+    "name": "Waitrose Pressed Apple Juice with Elderflower",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "apple juice", "elderflower", "drinks"]
+  },
+  {
+    "name": "Linda McCartney's Frozen Vegan Sausages",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 963,
+    "categories": ["vegetarian", "vegan", "sausages", "meat alternatives", "frozen"]
+  },
+  {
+    "name": "Waitrose Ripened Tomato & Basil Soup",
+    "price": 232,
+    "unit": "100g",
+    "pricePerUnit": 39,
+    "categories": ["soup", "tomato", "basil", "vegetarian"]
+  },
+  {
+    "name": "Plenish Organic Oat Long Life Unsweetened",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": ["milk alternatives", "oat milk", "unsweetened", "plant based"]
+  },
+  {
+    "name": "Vadasz Garlic & Dill Sauerkraut",
+    "price": 495,
+    "unit": "100g",
+    "pricePerUnit": 124,
+    "categories": ["fermented", "sauerkraut", "garlic", "dill", "cabbage", "gut health"]
+  },
+  {
+    "name": "Waitrose Hazelnuts",
+    "price": 325,
+    "unit": "100g",
+    "pricePerUnit": 217,
+    "categories": ["nuts", "hazelnuts", "snacks", "baking"]
+  },
+  {
+    "name": "Cooks' Ingredients Milk Chocolate Chips",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["baking", "chocolate chips", "milk chocolate"]
+  },
+  {
+    "name": "Waitrose Indian Bombay Potato",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["indian", "potatoes", "bombay potatoes", "side dish", "spicy"]
+  },
+  {
+    "name": "Essential Fairtrade Mountain Blend Ground Coffee",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 133,
+    "categories": ["coffee", "ground coffee", "drinks"]
+  },
+  {
+    "name": "Heinz Baked Beans Snap Pots",
+    "price": 350,
+    "unit": "kg",
+    "pricePerUnit": 438,
+    "categories": ["beans", "baked beans", "canned food", "portion packs"]
+  },
+  {
+    "name": "Waitrose Indian Spinach Dal",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["indian", "dal", "lentils", "spinach", "vegetarian"]
+  },
+  {
+    "name": "Cadbury Flake Chocolate Dessert",
+    "price": 85,
+    "unit": "100g",
+    "pricePerUnit": 114,
+    "categories": ["dessert", "chocolate", "flake", "sweet treats"]
+  },
+  {
+    "name": "Kallo Low Fat Rice Cakes Wholegrain",
+    "price": 170,
+    "unit": "100g",
+    "pricePerUnit": 131,
+    "categories": ["rice cakes", "wholegrain", "low fat", "snacks"]
+  },
+  {
+    "name": "Duchy Organic Muesli with Raisins & Almonds 750g",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 50,
+    "categories": ["cereal", "muesli", "raisins", "almonds", "breakfast"]
+  },
+  {
+    "name": "Waitrose Sweetcorn Fritters",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["vegetarian", "fritters", "sweetcorn", "side dish"]
+  },
+  {
+    "name": "Dorset Cereals Gloriously Nutty Muesli No Added Sugar Breakfast Cereal",
+    "price": 420,
+    "unit": "100g",
+    "pricePerUnit": 84,
+    "categories": ["cereal", "muesli", "nuts", "no added sugar", "breakfast"]
+  },
+  {
+    "name": "Waitrose Colombian Ground Coffee Decaf",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 188,
+    "categories": ["coffee", "ground coffee", "decaf", "colombian", "drinks"]
+  },
+  {
+    "name": "Aunt Bessie Homestyle Roast Potatoes",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 43,
+    "categories": ["potatoes", "roast potatoes", "frozen", "side dish"]
+  },
+  {
+    "name": "Tilda Fragrant Jasmine Rice",
+    "price": 165,
+    "unit": "kg",
+    "pricePerUnit": 660,
+    "categories": ["rice", "jasmine rice", "asian"]
+  },
+  {
+    "name": "Cafédirect Fairtrade Machu Picchu Ground Coffee",
+    "price": 520,
+    "unit": "100g",
+    "pricePerUnit": 260,
+    "categories": ["coffee", "ground coffee", "peruvian", "drinks"]
+  },
+  {
+    "name": "Rude Health Almond Pure Organic Long Life Organic Milk Alternative",
+    "price": 175,
+    "unit": "litre",
+    "pricePerUnit": 175,
+    "categories": ["milk alternatives", "almond milk", "plant based"]
+  },
+  {
+    "name": "Nairn's Gluten Free Oatcakes",
+    "price": 210,
+    "unit": "100g",
+    "pricePerUnit": 99,
+    "categories": ["crackers", "oatcakes", "gluten free", "snacks"]
+  },
+  {
+    "name": "Frozen Breaded Scampi",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1667,
+    "categories": ["seafood", "scampi", "breaded", "frozen"]
+  },
+  {
+    "name": "Essential Pure Orange Juice",
+    "price": 290,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "orange juice", "drinks", "pure"]
+  },
+  {
+    "name": "Waitrose Soft Figs",
+    "price": 295,
+    "unit": "100g",
+    "pricePerUnit": 118,
+    "categories": ["fruit", "figs", "dried fruit", "snacks"]
+  },
+  {
+    "name": "Waitrose Mushroom & Ricotta Ravioli",
+    "price": 380,
+    "unit": "kg",
+    "pricePerUnit": 1520,
+    "categories": ["pasta", "ravioli", "mushroom", "ricotta", "italian"]
+  },
+  {
+    "name": "Essential Mackerel in Spicy Tomato Sauce",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["fish", "mackerel", "tomato sauce", "spicy", "canned fish", "seafood"]
+  },
+  {
+    "name": "McGuigan Zero Sauvignon Blanc Alcohol Free",
+    "price": 500,
+    "unit": "75cl",
+    "pricePerUnit": 500,
+    "categories": ["wine", "white wine", "sauvignon blanc", "alcohol free", "drinks"]
+  },
+  {
+    "name": "Higgidy Smoked Ham Hock & Mature Cheddar Quiche",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 204,
+    "categories": ["quiche", "ham hock", "cheddar", "savory pastry"]
+  },
+  {
+    "name": "DA-SH Water Peach Infused Sparkling Water",
+    "price": 475,
+    "unit": "100ml",
+    "pricePerUnit": 36,
+    "categories": ["water", "sparkling water", "peach", "infused water", "drinks"]
+  },
+  {
+    "name": "Borough Broth Organic Grass Fed Beef Bone Broth",
+    "price": 500,
+    "unit": "kg",
+    "pricePerUnit": 1544,
+    "categories": ["soup", "broth", "beef", "bone broth"]
+  },
+  {
+    "name": "Charlie Bigham's Steak & Ale Full Pastry Pie",
+    "price": 550,
+    "unit": "100g",
+    "pricePerUnit": 204,
+    "categories": ["pies", "steak", "ale", "pastry", "british"]
+  },
+  {
+    "name": "Essential Thin & Crispy Cheese & Tomato Pizza",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 1142,
+    "categories": ["frozen food", "pizza", "cheese", "tomato", "thin crust"]
+  },
+  {
+    "name": "The Jolly Hog 6 Black Treacle Bacon Rashers",
+    "price": 495,
+    "unit": "kg",
+    "pricePerUnit": 1650,
+    "categories": ["meat", "bacon", "treacle bacon"]
+  },
+  {
+    "name": "Nature Valley Protein Bars Peanut & Chocolate",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 197,
+    "categories": ["snack bars", "protein bars", "peanut", "chocolate", "high protein"]
+  },
+  {
+    "name": "Flora Lighter Spreadable Butter Alternative",
+    "price": 280,
+    "unit": "kg",
+    "pricePerUnit": 623,
+    "categories": ["spread", "butter alternative", "lighter", "dairy free"]
+  },
+  {
+    "name": "Sesame Snaps",
+    "price": 120,
+    "unit": "100g",
+    "pricePerUnit": 100,
+    "categories": ["snacks", "sesame", "sweet treats"]
+  },
+  {
+    "name": "Quorn Vegetarian 8 Sausages 336g",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 819,
+    "categories": ["vegetarian", "sausages", "meat alternatives"]
+  },
+  {
+    "name": "Essential Bake at Home Brown Baguettes",
+    "price": 125,
+    "unit": "each",
+    "pricePerUnit": 62,
+    "categories": ["bread", "baguettes", "brown bread", "bakery"]
+  },
+  {
+    "name": "Evian Still Mineral Water",
+    "price": 360,
+    "unit": "100ml",
+    "pricePerUnit": 120,
+    "categories": ["drinks", "water", "still water", "mineral water", "evian"]
+  },
+  {
+    "name": "Tilda Pure Basmati Rice",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 525,
+    "categories": ["rice", "basmati rice", "cooking ingredients", "tilda"]
+  },
+  {
+    "name": "Unearthed Spanish Potato Tortilla Omelette",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 85,
+    "categories": ["spanish", "tortilla", "potato", "egg", "ready to eat"]
+  },
+  {
+    "name": "Essential Peach Slices in Grape Juice",
+    "price": 80,
+    "unit": "kg",
+    "pricePerUnit": 640,
+    "categories": ["canned food", "fruit", "peaches", "peach slices", "in juice"]
+  },
+  {
+    "name": "Waitrose Medjool Dates",
+    "price": 275,
+    "unit": "kg",
+    "pricePerUnit": 1528,
+    "categories": ["fruit", "dates", "medjool dates", "dried fruit"]
+  },
+  {
+    "name": "Charlie Bigham's Chicken and Prawn Paella for 2",
+    "price": 795,
+    "unit": "kg",
+    "pricePerUnit": 994,
+    "categories": ["paella", "ready meals", "chicken", "prawns", "spanish"]
+  },
+  {
+    "name": "Nozeco Sparkling White",
+    "price": 375,
+    "unit": "75cl",
+    "pricePerUnit": 375,
+    "categories": ["wine", "sparkling wine", "alcohol free", "drinks"]
+  },
+  {
+    "name": "Hellmann's Plant Based Mayo",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 62,
+    "categories": ["mayo", "vegan", "condiments"]
+  },
+  {
+    "name": "itsu Vegetable Fusion Gyoza 20s",
+    "price": 445,
+    "unit": "kg",
+    "pricePerUnit": 1649,
+    "categories": ["gyoza", "dumplings", "vegetarian", "asian"]
+  },
+  {
+    "name": "Müller Rice Vanilla Custard Low Fat Pudding",
+    "price": 95,
+    "unit": "100g",
+    "pricePerUnit": 56,
+    "categories": ["rice pudding", "custard", "dessert", "vanilla"]
+  },
+  {
+    "name": "Corona Cero Alcohol Free Beer",
+    "price": 500,
+    "unit": "litre",
+    "pricePerUnit": 379,
+    "categories": ["beer", "alcohol free", "drinks"]
+  },
+  {
+    "name": "KIND Dark Chocolate Nuts & Sea Salt Cereal Bars",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 350,
+    "categories": ["cereal bars", "snacks", "chocolate", "nuts"]
+  },
+  {
+    "name": "No.1 Sicilian Lemon Tart",
+    "price": 700,
+    "unit": "100g",
+    "pricePerUnit": 133,
+    "categories": ["tart", "dessert", "lemon", "pastry"]
+  },
+  {
+    "name": "Bonne Maman Salted Caramel Creme Dessert",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 92,
+    "categories": ["dessert", "caramel", "custard"]
+  },
+  {
+    "name": "Kellogg's Cereal Variety 8 Pack Breakfast Cereal 196g",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 161,
+    "categories": ["cereal", "breakfast"]
+  },
+  {
+    "name": "Crosta & Mollica Mini Piadina",
+    "price": 130,
+    "unit": "100g",
+    "pricePerUnit": 130,
+    "categories": ["flatbread", "piadina", "bread", "italian"]
+  },
+  {
+    "name": "Kallo Organic Corn Flakes",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 49,
+    "categories": ["cereal", "corn flakes", "breakfast"]
+  },
+  {
+    "name": "Waitrose Brazil Nuts",
+    "price": 550,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["nuts", "brazil nuts", "snacks"]
+  },
+  {
+    "name": "Waitrose Ginger Fruit Juice Shot",
+    "price": 165,
+    "unit": "100ml",
+    "pricePerUnit": 165,
+    "categories": ["juice", "ginger", "drinks"]
+  },
+  {
+    "name": "Actimel Immunity Strawberry Flavour Live Yogurt Drinks",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 31,
+    "categories": ["yogurt drink", "strawberry", "probiotic"]
+  },
+  {
+    "name": "Flora Salted Block Butter Alternative",
+    "price": 100,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["butter", "spread", "vegan"]
+  },
+  {
+    "name": "Charlie Bigham's Chicken, Ham & Leek Full Pastry Pie",
+    "price": 550,
+    "unit": "100g",
+    "pricePerUnit": 204,
+    "categories": ["pie", "chicken", "ham", "leek", "pastry"]
+  },
+  {
+    "name": "Charlie Bigham's Chilli Con Carne & Mexican Rice for 2",
+    "price": 995,
+    "unit": "kg",
+    "pricePerUnit": 1185,
+    "categories": ["chilli", "rice", "mexican", "ready meals"]
+  },
+  {
+    "name": "Duchy Organic Stoneground Strong Wholemeal Bread Flour",
+    "price": 170,
+    "unit": "kg",
+    "pricePerUnit": 114,
+    "categories": ["flour", "bread flour", "wholemeal", "baking"]
+  },
+  {
+    "name": "Lily's Kitchen Cottage Pie Wet Food for Dogs",
+    "price": 335,
+    "unit": "kg",
+    "pricePerUnit": 838,
+    "categories": ["dog food", "pet food", "cottage pie"]
+  },
+  {
+    "name": "Nice Rice Wholegrain Basmati",
+    "price": 120,
+    "unit": "kg",
+    "pricePerUnit": 480,
+    "categories": ["rice", "basmati", "wholegrain"]
+  },
+  {
+    "name": "Lily's Kitchen Lamb Hotpot Wet Food for Dogs",
+    "price": 335,
+    "unit": "kg",
+    "pricePerUnit": 838,
+    "categories": ["dog food", "pet food", "lamb"]
+  },
+  {
+    "name": "Urban Pizza The Margherita",
+    "price": 575,
+    "unit": "kg",
+    "pricePerUnit": 1157,
+    "categories": ["pizza", "margherita", "italian"]
+  },
+  {
+    "name": "Waitrose Mixed Nuts",
+    "price": 1000,
+    "unit": "100g",
+    "pricePerUnit": 134,
+    "categories": ["nuts", "mixed nuts", "snacks"]
+  },
+  {
+    "name": "Waitrose Mixed Berry Trifle",
+    "price": 375,
+    "unit": "100g",
+    "pricePerUnit": 65,
+    "categories": ["trifle", "dessert", "berries"]
+  },
+  {
+    "name": "Clipper Fairtrade Organic House Blend Instant Coffee 100g",
+    "price": 520,
+    "unit": "100g",
+    "pricePerUnit": 520,
+    "categories": ["coffee", "instant coffee", "drinks"]
+  },
+  {
+    "name": "Essential Frozen Cheese & Tomato Pizza",
+    "price": 140,
+    "unit": "kg",
+    "pricePerUnit": 609,
+    "categories": ["pizza", "cheese", "frozen"]
+  },
+  {
+    "name": "Evian Still Mineral Water",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 10,
+    "categories": ["drinks", "water", "still water", "mineral water", "evian"]
+  },
+  {
+    "name": "Marmite Rice Cakes",
+    "price": 210,
+    "unit": "100g",
+    "pricePerUnit": 191,
+    "categories": ["rice cakes", "marmite", "snacks"]
+  },
+  {
+    "name": "Clarence Court Liquid Egg White",
+    "price": 375,
+    "unit": "kg",
+    "pricePerUnit": 750,
+    "categories": ["eggs", "egg whites"]
+  },
+  {
+    "name": "No.1 Rigatoni Fresh Pasta",
+    "price": 285,
+    "unit": "kg",
+    "pricePerUnit": 815,
+    "categories": ["pasta", "rigatoni", "fresh pasta", "italian"]
+  },
+  {
+    "name": "Muller Light Strawberry, Cherry, Raspberry & Cranberry Yogurts",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 36,
+    "categories": ["yogurt", "fruit yogurt", "dairy"]
+  },
+  {
+    "name": "Essential Frozen Chicken Livers",
+    "price": 110,
+    "unit": "kg",
+    "pricePerUnit": 440,
+    "categories": ["chicken", "liver", "offal", "frozen"]
+  },
+  {
+    "name": "innocent Blueberries, Peaches & Apples Fruit Smoothie Large",
+    "price": 370,
+    "unit": "100ml",
+    "pricePerUnit": 49,
+    "categories": ["smoothie", "fruit", "drinks"]
+  },
+  {
+    "name": "PlantLiving: Deli Style Coleslaw",
+    "price": 185,
+    "unit": "100g",
+    "pricePerUnit": 62,
+    "categories": ["coleslaw", "salad", "vegan"]
+  },
+  {
+    "name": "Waitrose 2 Bramley Apple Crumbles",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 110,
+    "categories": ["crumble", "apple", "dessert"]
+  },
+  {
+    "name": "Organix Apple Rice Cakes",
+    "price": 170,
+    "unit": "100g",
+    "pricePerUnit": 425,
+    "categories": ["rice cakes", "apple", "snacks"]
+  },
+  {
+    "name": "No.1 Organic Fairtrade Peru Decaf Ground Coffee",
+    "price": 450,
+    "unit": "100g",
+    "pricePerUnit": 199,
+    "categories": ["coffee", "decaf", "ground coffee", "drinks"]
+  },
+  {
+    "name": "Waitrose Good to Go Freshly Squeezed Orange Juice",
+    "price": 140,
+    "unit": "100ml",
+    "pricePerUnit": 56,
+    "categories": ["juice", "orange juice", "drinks"]
+  },
+  {
+    "name": "BEAR Gently Baked Mango",
+    "price": 270,
+    "unit": "100g",
+    "pricePerUnit": 270,
+    "categories": ["dried fruit", "mango", "snacks"]
+  },
+  {
+    "name": "Waitrose Mediterranean Chargrilled Vegetables",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["vegetables", "grilled vegetables", "mediterranean"]
+  },
+  {
+    "name": "Waitrose Soft Prunes",
+    "price": 385,
+    "unit": "100g",
+    "pricePerUnit": 77,
+    "categories": ["prunes", "dried fruit", "snacks"]
+  },
+  {
+    "name": "Rude Health Chilled Coconut Milk Alternative",
+    "price": 180,
+    "unit": "litre",
+    "pricePerUnit": 180,
+    "categories": ["coconut milk", "plant milk", "drinks"]
+  },
+  {
+    "name": "Waitrose Roasted Chopped Hazelnuts",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 225,
+    "categories": ["nuts", "hazelnuts", "baking"]
+  },
+  {
+    "name": "Essential Rich Roast Coffee",
+    "price": 165,
+    "unit": "100g",
+    "pricePerUnit": 165,
+    "categories": ["coffee", "drinks"]
+  },
+  {
+    "name": "Dr. Oetker Mozzarella Ristorante Pizza",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 747,
+    "categories": ["pizza", "mozzarella", "italian", "frozen"]
+  },
+  {
+    "name": "Bio-tiful Dairy Gut Health Strawberry Kefir Drink",
+    "price": 370,
+    "unit": "100ml",
+    "pricePerUnit": 37,
+    "categories": ["kefir", "strawberry", "probiotic", "drinks"]
+  },
+  {
+    "name": "Yorkshire Provender Root Veg Soup",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "vegetable soup"]
+  },
+  {
+    "name": "Strong Roots Garlic Roasted Sweet Potato",
+    "price": 273,
+    "unit": "kg",
+    "pricePerUnit": 546,
+    "categories": ["sweet potato", "garlic", "frozen", "side dish"]
+  },
+  {
+    "name": "GOOD TO GO Mango",
+    "price": 155,
+    "unit": "kg",
+    "pricePerUnit": 1193,
+    "categories": ["mango", "fruit", "snacks"]
+  },
+  {
+    "name": "Waitrose Soft Figs",
+    "price": 550,
+    "unit": "100g",
+    "pricePerUnit": 110,
+    "categories": ["fruit", "figs", "dried fruit", "snacks"]
+  },
+  {
+    "name": "Innocent Pure Tropical Fruit Juice Large",
+    "price": 460,
+    "unit": "100ml",
+    "pricePerUnit": 34,
+    "categories": ["juice", "tropical juice", "drinks"]
+  },
+  {
+    "name": "Waitrose Giant Wholewheat Couscous",
+    "price": 175,
+    "unit": "kg",
+    "pricePerUnit": 584,
+    "categories": ["couscous", "grains", "wholewheat"]
+  },
+  {
+    "name": "Waitrose Free From Gluten Spaghetti",
+    "price": 175,
+    "unit": "kg",
+    "pricePerUnit": 350,
+    "categories": ["pasta", "spaghetti", "gluten free", "italian"]
+  },
+  {
+    "name": "Bounce Gluten Free Choc Brownie Protein Ball",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 250,
+    "categories": ["protein snack", "chocolate", "snacks", "gluten free"]
+  },
+  {
+    "name": "Nestlé Shredded Wheat Biscuits 16s",
+    "price": 225,
+    "unit": "each",
+    "pricePerUnit": 14,
+    "categories": ["cereal", "shredded wheat", "breakfast"]
+  },
+  {
+    "name": "Quorn 2 Mozzarella & Pesto Escalopes",
+    "price": 340,
+    "unit": "kg",
+    "pricePerUnit": 1417,
+    "categories": ["vegetarian", "escalopes", "mozzarella", "pesto"]
+  },
+  {
+    "name": "Equinox Kombucha Raspberry & Elderflower Organic Fruit Juice Single",
+    "price": 192,
+    "unit": "100ml",
+    "pricePerUnit": 70,
+    "categories": ["kombucha", "raspberry", "elderflower", "drinks"]
+  },
+  {
+    "name": "DA-SH Water Blackcurrant Sparkling Water",
+    "price": 475,
+    "unit": "100ml",
+    "pricePerUnit": 36,
+    "categories": ["water", "sparkling water", "blackcurrant", "drinks"]
+  },
+  {
+    "name": "New Covent Garden Potato & Leek Soup",
+    "price": 212,
+    "unit": "100g",
+    "pricePerUnit": 38,
+    "categories": ["soup", "potato", "leek"]
+  },
+  {
+    "name": "Natracare Natural Panty Liners Curved",
+    "price": 172,
+    "unit": "each",
+    "pricePerUnit": 6,
+    "categories": ["panty liners", "feminine care"]
+  },
+  {
+    "name": "Pip Organic Rainbow Fruity Lollies",
+    "price": 400,
+    "unit": "100ml",
+    "pricePerUnit": 167,
+    "categories": ["ice lollies", "fruit lollies", "dessert"]
+  },
+  {
+    "name": "Quorn Vegan Smoky Ham Free Slices",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 300,
+    "categories": ["vegan", "meat alternatives", "ham alternative", "sandwich fillings"]
+  },
+  {
+    "name": "Waitrose Indian Tarka Dal",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1000,
+    "categories": ["dal", "lentils", "indian", "ready meals"]
+  },
+  {
+    "name": "Waitrose Gut Health Mixed Berry, Mango & Passionfruit Kefir Yogurts",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 40,
+    "categories": ["kefir", "yogurt", "berry", "mango", "passionfruit"]
+  },
+  {
+    "name": "Scott's Porage Old Fashioned Porridge Oats 1kg",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 32,
+    "categories": ["oats", "porridge", "breakfast"]
+  },
+  {
+    "name": "Actimel Immunity 0% Added Sugar Fat Free Live Yogurt Drinks",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 31,
+    "categories": ["yogurt drink", "probiotic"]
+  },
+  {
+    "name": "Waitrose Petit Pois with Leeks & Pancetta",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1200,
+    "categories": ["peas", "leeks", "pancetta", "side dish"]
+  },
+  {
+    "name": "Charlie Bigham's Roast Chicken & Mushroom Full Pastry Pie",
+    "price": 550,
+    "unit": "100g",
+    "pricePerUnit": 204,
+    "categories": ["pie", "chicken", "mushroom", "pastry"]
+  },
+  {
+    "name": "nakd. Blueberry Muffin Fruit & Nut Bars Multipack",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 225,
+    "categories": ["fruit bars", "snack bars", "blueberry", "snacks"]
+  },
+  {
+    "name": "Waitrose Duchy Organic Cashew Nuts",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 234,
+    "categories": ["nuts", "cashews", "snacks"]
+  },
+  {
+    "name": "Mrs Elswood Cucumber Spears with Dill",
+    "price": 230,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["pickles", "cucumber", "dill"]
+  },
+  {
+    "name": "Yorkshire Provender Moroccan Veg Tagine",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["tagine", "moroccan", "vegetables", "ready meals"]
+  },
+  {
+    "name": "Flora Sunflower Oil",
+    "price": 250,
+    "unit": "100ml",
+    "pricePerUnit": 25,
+    "categories": ["oil", "sunflower oil", "cooking"]
+  },
+  {
+    "name": "Essential Original Blend 80 Tea Bags",
+    "price": 135,
+    "unit": "100g",
+    "pricePerUnit": 54,
+    "categories": ["tea", "tea bags", "drinks"]
+  },
+  {
+    "name": "Waitrose Raspberry Jelly",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 100,
+    "categories": ["jelly", "raspberry", "dessert"]
+  },
+  {
+    "name": "Wilkin & Sons Ltd Tiptree Strawberry Conserve",
+    "price": 260,
+    "unit": "100g",
+    "pricePerUnit": 76,
+    "categories": ["jam", "strawberry", "conserve", "spreads"]
+  },
+  {
+    "name": "Ella's Kitchen Puree Prunes",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 143,
+    "categories": ["baby food", "prunes", "puree"]
+  },
+  {
+    "name": "Duchy Organic Strong Malted Grain Bread Flour",
+    "price": 190,
+    "unit": "kg",
+    "pricePerUnit": 127,
+    "categories": ["flour", "bread flour", "malted", "baking"]
+  },
+  {
+    "name": "RE:NOURISH Restore Pea Leek & Watercress Soup",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["soup", "pea", "leek", "watercress"]
+  },
+  {
+    "name": "Waitrose Goat's Cheese & Red Onion Fiorelli",
+    "price": 380,
+    "unit": "kg",
+    "pricePerUnit": 1520,
+    "categories": ["pasta", "fiorelli", "goat cheese", "italian"]
+  },
+  {
+    "name": "Waitrose Brazil Nuts",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["nuts", "brazil nuts", "snacks"]
+  },
+  {
+    "name": "Tuna Niçoise Salad",
+    "price": 430,
+    "unit": "100g",
+    "pricePerUnit": 139,
+    "categories": ["salad", "tuna", "niçoise", "ready meals"]
+  },
+  {
+    "name": "Alpro Original Chilled Dairy Free Almond Milk Drink",
+    "price": 210,
+    "unit": "litre",
+    "pricePerUnit": 210,
+    "categories": ["almond milk", "plant milk", "drinks"]
+  },
+  {
+    "name": "Rude Health Puffed Oats 175g",
+    "price": 160,
+    "unit": "100g",
+    "pricePerUnit": 91,
+    "categories": ["cereal", "oats", "breakfast"]
+  },
+  {
+    "name": "Farrington's Mellow Yellow Classic Vinaigrette",
+    "price": 275,
+    "unit": "100ml",
+    "pricePerUnit": 110,
+    "categories": ["dressing", "vinaigrette", "condiments"]
+  },
+  {
+    "name": "Tony's Chocolonely Milk Choc Caramel Sea Salt",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 167,
+    "categories": ["chocolate", "caramel", "sweets"]
+  },
+  {
+    "name": "Waitrose Pressed Apple & Pear Juice",
+    "price": 235,
+    "unit": "100ml",
+    "pricePerUnit": 24,
+    "categories": ["juice", "apple", "pear", "drinks"]
+  },
+  {
+    "name": "Kellogg's Special K Original Breakfast Cereal 440g",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["cereal", "breakfast"]
+  },
+  {
+    "name": "Duchy Organic Cocoa Powder",
+    "price": 390,
+    "unit": "100g",
+    "pricePerUnit": 217,
+    "categories": ["cocoa", "baking"]
+  },
+  {
+    "name": "Waitrose Indian Vegetable Biryani for 1",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 1167,
+    "categories": ["biryani", "indian", "vegetarian", "ready meals"]
+  },
+  {
+    "name": "Tilda Fragrant Jasmine Rice",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 500,
+    "categories": ["rice", "jasmine rice", "asian"]
+  },
+  {
+    "name": "La Famiglia Rana Aubergine Tortelloni",
+    "price": 300,
+    "unit": "kg",
+    "pricePerUnit": 1200,
+    "categories": ["pasta", "tortelloni", "aubergine", "italian"]
+  },
+  {
+    "name": "Schär Gluten Free Wholesome Seeded Loaf",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 105,
+    "categories": ["bread", "loaf", "seeded", "gluten free"]
+  },
+  {
+    "name": "Bio&Me Vanilla Kefir Live Yoghurt",
+    "price": 220,
+    "unit": "100g",
+    "pricePerUnit": 63,
+    "categories": ["kefir", "yogurt", "vanilla", "probiotic"]
+  },
+  {
+    "name": "Waitrose Soft Apricots",
+    "price": 450,
+    "unit": "100g",
+    "pricePerUnit": 90,
+    "categories": ["fruit", "apricots", "dried fruit", "soft dried"]
+  },
+  {
+    "name": "Kellogg's Coco Pops Chocolate Breakfast Cereal 420g",
+    "price": 285,
+    "unit": "100g",
+    "pricePerUnit": 68,
+    "categories": ["cereal", "chocolate cereal", "breakfast"]
+  },
+  {
+    "name": "Waitrose Chunky Minestrone Soup",
+    "price": 232,
+    "unit": "100g",
+    "pricePerUnit": 39,
+    "categories": ["soup", "minestrone", "italian"]
+  },
+  {
+    "name": "Mixed Seed Baguette",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 45,
+    "categories": ["bread", "baguette", "seeds", "bakery"]
+  },
+  {
+    "name": "Rakusen's Matzos",
+    "price": 180,
+    "unit": "100g",
+    "pricePerUnit": 60,
+    "categories": ["crackers", "matzos", "snacks", "jewish"]
+  },
+  {
+    "name": "Divine Fairtrade 70% Dark Chocolate with Raspberries",
+    "price": 240,
+    "unit": "100g",
+    "pricePerUnit": 267,
+    "categories": ["chocolate", "dark chocolate", "raspberry", "sweets"]
+  },
+  {
+    "name": "Waitrose Wholewheat Couscous",
+    "price": 150,
+    "unit": "kg",
+    "pricePerUnit": 300,
+    "categories": ["couscous", "wholewheat", "grains"]
+  },
+  {
+    "name": "Tyrrells Chips Sea Salt & Black Pepper",
+    "price": 275,
+    "unit": "100g",
+    "pricePerUnit": 184,
+    "categories": ["chips", "crisps", "salt and pepper", "snacks"]
+  },
+  {
+    "name": "Pieminister Wild Shroom Mushroom Asparagus & Cream Pie",
+    "price": 480,
+    "unit": "100g",
+    "pricePerUnit": 178,
+    "categories": ["pie", "mushroom", "asparagus", "vegetarian"]
+  },
+  {
+    "name": "Easy to Cook Chicken Parmigiana",
+    "price": 750,
+    "unit": "kg",
+    "pricePerUnit": 1667,
+    "categories": ["chicken", "parmigiana", "italian", "ready meals"]
+  },
+  {
+    "name": "Graze Chilli & Lime Protein Nut Crunch",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 175,
+    "categories": ["nuts", "chilli", "lime", "protein snack", "snacks"]
+  },
+  {
+    "name": "The Coconut Collaborative Little Choc Pots",
+    "price": 310,
+    "unit": "100g",
+    "pricePerUnit": 173,
+    "categories": ["chocolate", "dessert", "vegan"]
+  },
+  {
+    "name": "Waitrose Roast Chicken Drumsticks",
+    "price": 425,
+    "unit": "100g",
+    "pricePerUnit": 82,
+    "categories": ["chicken", "drumsticks", "roast", "ready to eat"]
+  },
+  {
+    "name": "John West Fridge Pot MSC Tuna Steak in Water",
+    "price": 600,
+    "unit": "100g",
+    "pricePerUnit": 182,
+    "categories": ["tuna", "fish", "seafood"]
+  },
+  {
+    "name": "Birds Eye Gluten Free Fish Fingers",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 695,
+    "categories": ["fish fingers", "fish", "gluten free", "frozen"]
+  },
+  {
+    "name": "Higgidy Spinach & Tomato Quiche",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 204,
+    "categories": ["quiche", "spinach", "tomato", "pastry"]
+  },
+  {
+    "name": "Clipper Organic Fairtrade Pure Green Tea Bags 80s",
+    "price": 350,
+    "unit": "100g",
+    "pricePerUnit": 219,
+    "categories": ["tea", "green tea", "drinks"]
+  },
+  {
+    "name": "Waitrose FT Italian Style Beans 454g",
+    "price": 625,
+    "unit": "100g",
+    "pricePerUnit": 138,
+    "categories": ["beans", "italian"]
+  },
+  {
+    "name": "Essential Waitrose Grapefruit Segments (in fruit juice)",
+    "price": 120,
+    "unit": "kg",
+    "pricePerUnit": 414,
+    "categories": ["grapefruit", "fruit", "canned fruit"]
+  },
+  {
+    "name": "Organix Summer Fruits Rice Cakes",
+    "price": 170,
+    "unit": "100g",
+    "pricePerUnit": 425,
+    "categories": ["rice cakes", "fruit", "snacks"]
+  },
+  {
+    "name": "Taifun Smoked Tofu",
+    "price": 540,
+    "unit": "kg",
+    "pricePerUnit": 2700,
+    "categories": ["tofu", "smoked", "vegetarian", "vegan", "meat alternative"]
+  },
+  {
+    "name": "Quaker Oat So Simple Golden Syrup Porridge Pot 57g",
+    "price": 135,
+    "unit": "100g",
+    "pricePerUnit": 237,
+    "categories": ["porridge", "oats", "golden syrup", "breakfast"]
+  },
+  {
+    "name": "Mister Free'd Gluten Free Avocado Tortilla Chips",
+    "price": 155,
+    "unit": "100g",
+    "pricePerUnit": 115,
+    "categories": ["tortilla chips", "avocado", "snacks", "gluten free"]
+  },
+  {
+    "name": "Sharwood's Peshwari Naans",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 50,
+    "categories": ["naan", "bread", "indian", "peshwari"]
+  },
+  {
+    "name": "Biotiful Gut Health Rubie Raspberry Kefir Yogurt",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 64,
+    "categories": ["kefir", "yogurt", "raspberry", "probiotic"]
+  },
+  {
+    "name": "THIS Isn't Pork Plant-Based Sausages",
+    "price": 395,
+    "unit": "kg",
+    "pricePerUnit": 1463,
+    "categories": ["sausages", "vegan", "meat alternative"]
+  },
+  {
+    "name": "Waitrose 2 Custard Slices",
+    "price": 200,
+    "unit": "each",
+    "pricePerUnit": 100,
+    "categories": ["custard slice", "pastry", "dessert"]
+  },
+  {
+    "name": "Higgidy Spinach, Greek Feta & Pine Nut Pie with Roasted Red Peppers",
+    "price": 300,
+    "unit": "100g",
+    "pricePerUnit": 150,
+    "categories": ["pie", "spinach", "feta", "pine nuts", "vegetarian"]
+  },
+  {
+    "name": "Richmond 8 Vegan Meat Free Sausages",
+    "price": 250,
+    "unit": "kg",
+    "pricePerUnit": 823,
+    "categories": ["sausages", "vegan", "meat alternative"]
+  },
+  {
+    "name": "Plenish Coconut Long Life Unsweetened Organic Milk Alternative",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": ["coconut milk", "plant milk", "drinks"]
+  },
+  {
+    "name": "Finnebrogue Naked Pork Sausages 6s 400g",
+    "price": 395,
+    "unit": "kg",
+    "pricePerUnit": 988,
+    "categories": ["sausages", "pork"]
+  },
+  {
+    "name": "Rude Health Spelt Flakes 300g",
+    "price": 240,
+    "unit": "100g",
+    "pricePerUnit": 80,
+    "categories": ["cereal", "spelt", "breakfast"]
+  },
+  {
+    "name": "Lotus Biscoff Milk Chocolate Ice Cream Sticks",
+    "price": 450,
+    "unit": "100ml",
+    "pricePerUnit": 167,
+    "categories": ["ice cream", "chocolate", "biscoff", "dessert"]
+  },
+  {
+    "name": "Deliciously Ella Gluten Free & Vegan Cacao & Almond Bars",
+    "price": 280,
+    "unit": "100g",
+    "pricePerUnit": 187,
+    "categories": ["snack bars", "cacao", "almond", "vegan", "gluten free"]
+  },
+  {
+    "name": "Waitrose Sesame Seeds",
+    "price": 125,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["seeds", "sesame", "baking"]
+  },
+  {
+    "name": "Heinz Baked Beans No Added Sugar 6 Pack",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 221,
+    "categories": ["beans", "baked beans"]
+  },
+  {
+    "name": "Alpro Dark Chocolate Dairy Free Vegan Soya Dessert",
+    "price": 210,
+    "unit": "100g",
+    "pricePerUnit": 42,
+    "categories": ["dessert", "chocolate", "soya", "vegan"]
+  },
+  {
+    "name": "Innocent Plus Berry Set Go Raspberry & Cherry High Vitamin Fruit Juice Large",
+    "price": 420,
+    "unit": "100ml",
+    "pricePerUnit": 56,
+    "categories": ["juice", "raspberry", "cherry", "drinks"]
+  },
+  {
+    "name": "Oykos Peach Luxury Greek Style Yogurts",
+    "price": 240,
+    "unit": "100g",
+    "pricePerUnit": 54,
+    "categories": ["yogurt", "greek yogurt", "peach", "dairy"]
+  },
+  {
+    "name": "Waitrose Free From Gluten Brown Rice Penne",
+    "price": 185,
+    "unit": "kg",
+    "pricePerUnit": 370,
+    "categories": ["pasta", "penne", "rice pasta", "gluten free"]
+  },
+  {
+    "name": "Waitrose Moroccan Spiced Fruity Couscous",
+    "price": 360,
+    "unit": "100g",
+    "pricePerUnit": 88,
+    "categories": ["grains", "couscous", "moroccan", "side dish"]
+  },
+  {
+    "name": "Brooklyn Special Effects Low Alcohol Lager",
+    "price": 425,
+    "unit": "litre",
+    "pricePerUnit": 322,
+    "categories": ["beer", "lager", "low alcohol", "drinks"]
+  },
+  {
+    "name": "Cooks' Ingredients Belgian Dark Chocolate",
+    "price": 325,
+    "unit": "kg",
+    "pricePerUnit": 1806,
+    "categories": ["chocolate", "dark chocolate", "baking"]
+  },
+  {
+    "name": "Bonne Maman Peach & Apricot Compote Dessert",
+    "price": 250,
+    "unit": "100g",
+    "pricePerUnit": 96,
+    "categories": ["compote", "peach", "apricot", "dessert"]
+  },
+  {
+    "name": "Charlie Bigham's Thai Red Chicken Curry & Fragrant Rice for 1",
+    "price": 650,
+    "unit": "kg",
+    "pricePerUnit": 1556,
+    "categories": ["curry", "thai", "chicken", "rice", "ready meals"]
+  },
+  {
+    "name": "Jordans Country Crisp Raspberry Breakfast Cereal",
+    "price": 380,
+    "unit": "100g",
+    "pricePerUnit": 84,
+    "categories": ["cereal", "raspberry", "breakfast"]
+  },
+  {
+    "name": "Duchy Organic Fairtrade Coconut Oil",
+    "price": 500,
+    "unit": "100ml",
+    "pricePerUnit": 167,
+    "categories": ["coconut oil", "cooking oil", "baking"]
+  },
+  {
+    "name": "The Jolly Hog 6 Proper Porkers Sausages",
+    "price": 318,
+    "unit": "kg",
+    "pricePerUnit": 795,
+    "categories": ["sausages", "pork"]
+  },
+  {
+    "name": "Essential Broccoli Florets",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 73,
+    "categories": ["broccoli", "vegetables"]
+  },
+  {
+    "name": "Heinz Classic Minestrone Soup",
+    "price": 175,
+    "unit": "100g",
+    "pricePerUnit": 44,
+    "categories": ["soup", "minestrone", "italian"]
+  },
+  {
+    "name": "Quaker Jumbo Porridge Oats 1kg",
+    "price": 315,
+    "unit": "100g",
+    "pricePerUnit": 32,
+    "categories": ["oats", "porridge", "breakfast"]
+  },
+  {
+    "name": "Rude Health Brown Rice Milk Long Life Organic Milk Alternative",
+    "price": 240,
+    "unit": "litre",
+    "pricePerUnit": 240,
+    "categories": ["rice milk", "plant milk", "drinks"]
+  },
+  {
+    "name": "Peroni Nastro Azzurro 0.0% Alcohol Free Lager",
+    "price": 1100,
+    "unit": "litre",
+    "pricePerUnit": 278,
+    "categories": ["beer", "lager", "alcohol free", "drinks"]
+  },
+  {
+    "name": "Waitrose 8 Honey & Rosemary Pork Chipolatas",
+    "price": 475,
+    "unit": "kg",
+    "pricePerUnit": 1467,
+    "categories": ["sausages", "chipolatas", "pork", "honey", "rosemary"]
+  },
+  {
+    "name": "Waitrose Sun-Dried Tomatoes",
+    "price": 550,
+    "unit": "kg",
+    "pricePerUnit": 1038,
+    "categories": ["antipasti", "tomatoes", "sun-dried tomatoes"]
+  },
+  {
+    "name": "Waitrose Fairtrade Demerara Sugar",
+    "price": 260,
+    "unit": "kg",
+    "pricePerUnit": 260,
+    "categories": ["sugar", "demerara sugar", "baking", "pantry"]
+  },
+  {
+    "name": "Proper Corn Sweet & Salty Popcorn",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 223,
+    "categories": ["snacks", "popcorn", "sweet and salty"]
+  },
+  {
+    "name": "Knorr Gluten Free Chicken Stock Pot",
+    "price": 200,
+    "unit": "100g",
+    "pricePerUnit": 179,
+    "categories": ["stock", "chicken stock", "gluten free", "cooking ingredients"]
+  },
+  {
+    "name": "Innocent Strawberries, Bananas & Apples Smoothie",
+    "price": 210,
+    "unit": "100ml",
+    "pricePerUnit": 84,
+    "categories": ["smoothies", "strawberry", "banana", "apple", "fruit drinks"]
+  },
+  {
+    "name": "Innocent Kids Strawberries, Raspberries & Apples Fruit Smoothies",
+    "price": 600,
+    "unit": "100ml",
+    "pricePerUnit": 40,
+    "categories": ["smoothies", "kids drinks", "strawberry", "raspberry", "apple", "fruit drinks", "innocent"]
+  },
+  {
+    "name": "Heinz Cream of Tomato Soup",
+    "price": 140,
+    "unit": "100g",
+    "pricePerUnit": 47,
+    "categories": ["soup", "tomato soup", "cream soup", "canned food"]
+  },
+  {
+    "name": "Waitrose Soft Prunes",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 90,
+    "categories": ["prunes", "dried fruit", "snacks"]
+  },
+  {
+    "name": "Waitrose Sunflower Seeds",
+    "price": 125,
+    "unit": "kg",
+    "pricePerUnit": 1250,
+    "categories": ["seeds", "sunflower seeds", "snacks"]
+  },
+  {
+    "name": "Waitrose Sliced Runner Beans",
+    "price": 190,
+    "unit": "100g",
+    "pricePerUnit": 119,
+    "categories": ["vegetables", "beans", "runner beans", "sliced", "prepared", "fresh produce"]
+  },
+  {
+    "name": "Volvic Still Mineral Water",
+    "price": 125,
+    "unit": "100ml",
+    "pricePerUnit": 8,
+    "categories": ["water", "still water", "drinks"]
+  },
+  {
+    "name": "Waitrose Cashew Nuts",
+    "price": 1000,
+    "unit": "100g",
+    "pricePerUnit": 134,
+    "categories": ["nuts", "cashews", "snacks"]
+  },
+  {
+    "name": "Waitrose Sesame Seeds",
+    "price": 200,
+    "unit": "kg",
+    "pricePerUnit": 1143,
+    "categories": ["seeds", "sesame", "baking"]
+  },
+  {
+    "name": "Heinz Tomato Ketchup",
+    "price": 320,
+    "unit": "100g",
+    "pricePerUnit": 94,
+    "categories": ["condiments", "ketchup", "tomato", "sauce"]
+  },
+  {
+    "name": "Hellmann's Plant Based Mayo",
+    "price": 250,
+    "unit": "100ml",
+    "pricePerUnit": 58,
+    "categories": ["mayo", "vegan", "condiments"]
+  },
+  {
+    "name": "Innocent Kids Oranges, Mangoes & Pineapples Fruit Smoothies",
+    "price": 600,
+    "unit": "100ml",
+    "pricePerUnit": 40,
+    "categories": ["smoothies", "kids drinks", "fruit drinks", "orange", "mango", "pineapple"]
+  },
+  {
+    "name": "Waitrose Nuts & Raisins",
+    "price": 225,
+    "unit": "100g",
+    "pricePerUnit": 83,
+    "categories": ["nuts", "raisins", "dried fruit", "trail mix", "snacks"]
+  },
+  {
+    "name": "Tilda Pure Basmati Rice",
+    "price": 1680,
+    "unit": "kg",
+    "pricePerUnit": 336,
+    "categories": ["rice", "basmati rice", "cooking ingredients", "tilda"]
+  },
+  {
+    "name": "Whole Earth Crunchy Peanut Butter",
+    "price": 715,
+    "unit": "100g",
+    "pricePerUnit": 72,
+    "categories": ["spreads", "peanut butter", "crunchy", "nut butter"]
+  },
+  {
+    "name": "Bio-tiful Dairy Natural Kefir Drink",
+    "price": 175,
+    "unit": "100ml",
+    "pricePerUnit": 70,
+    "categories": ["yogurt drink", "kefir", "natural", "probiotic", "dairy", "gut health"]
+  },
+  {
+    "name": "Flora Sunflower Oil",
+    "price": 725,
+    "unit": "100ml",
+    "pricePerUnit": 36,
+    "categories": ["oil", "sunflower oil", "cooking"]
+  },
+  {
+    "name": "Waitrose Cashew Nuts",
+    "price": 100,
+    "unit": "100g",
+    "pricePerUnit": 200,
+    "categories": ["nuts", "cashews", "snacks"]
+  },
+  {
+    "name": "Proper Corn Sea Salted Popcorn",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 550,
+    "categories": ["popcorn", "sea salt", "snacks"]
+  },
+  {
+    "name": "Proper Corn Sweet & Salty Popcorn",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 367,
+    "categories": ["snacks", "popcorn", "sweet and salty"]
+  },
+  {
+    "name": "Hellmann's Plant Based Mayo",
+    "price": 450,
+    "unit": "100ml",
+    "pricePerUnit": 60,
+    "categories": ["mayo", "vegan", "condiments"]
+  },
+  {
+    "name": "Proper Chips Lentil Chips Sea Salt",
+    "price": 110,
+    "unit": "100g",
+    "pricePerUnit": 550,
+    "categories": ["chips", "lentil chips", "sea salt", "snacks"]
+  },
+  {
+    "name": "Yeo Valley Organic Greek Recipe 5% Strained Natural Yogurt",
+    "price": 400,
+    "unit": "100g",
+    "pricePerUnit": 47,
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy"]
+  },
+  {
+    "name": "Tilda Wholegrain Basmati Rice",
+    "price": 525,
+    "unit": "kg",
+    "pricePerUnit": 525,
+    "categories": ["rice", "basmati", "wholegrain"]
+  },
+  {
+    "name": "Essential Still Natural Mineral Water",
+    "price": 80,
+    "unit": "100ml",
+    "pricePerUnit": 16,
+    "categories": ["drinks", "water", "still water", "mineral water"]
+  },
+  {
+    "name": "Buxton Still Natural Mineral Water",
+    "price": 150,
+    "unit": "100ml",
+    "pricePerUnit": 10,
+    "categories": ["water", "still water", "drinks"]
+  },
+  {
+    "name": "Tilda Pure Basmati Rice",
+    "price": 800,
+    "unit": "kg",
+    "pricePerUnit": 400,
+    "categories": ["rice", "basmati rice", "cooking ingredients", "tilda"]
+  }
+]
