@@ -2,7 +2,7 @@
 
 import { PrismaClient, Product } from "@/../generated/prisma"
 
-interface StoreProduct {
+export interface StoreProduct {
   store: string
   categoryProducts: {
     category: string
@@ -35,7 +35,7 @@ export default async function getProducts(categories: string[]): Promise<StorePr
               },
             },
             orderBy: {
-              price: "asc",
+              pricePerUnit: "asc",
             },
             include: {
               categories: true,
@@ -51,7 +51,7 @@ export default async function getProducts(categories: string[]): Promise<StorePr
 
       return {
         store: store.name,
-        categoryProducts,
+        categoryProducts: categoryProducts.filter(categoryProduct => categoryProduct.products.length > 0),
       }
     }),
   )
