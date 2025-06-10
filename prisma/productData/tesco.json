@@ -4,42 +4,42 @@
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "dessert", "vanilla", "banana", "chocolate", "dairy"]
+    "categories": ["yogurt", "dessert"]
   },
   {
     "name": "Muller Corner Strawberry Shortcake & Chocolate Digestive Yogurts 6 x 124g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "dessert", "strawberry", "chocolate", "digestive", "dairy"]
+    "categories": ["yogurt", "dessert", "digestives"]
   },
   {
     "name": "Muller Rice Low Fat Dessert - Apple & Raspberry 6 x 170g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 39,
-    "categories": ["dessert", "rice pudding", "apple", "raspberry", "low fat", "dairy"]
+    "categories": ["dessert", "rice pudding"]
   },
   {
     "name": "Tesco British Salted Block Butter 250G",
     "price": 199,
     "unit": "kg",
     "pricePerUnit": 796,
-    "categories": ["butter", "salted butter", "dairy"]
+    "categories": ["butter", "salted butter"]
   },
   {
     "name": "Tesco British Unsalted Butter 250G",
     "price": 199,
     "unit": "kg",
     "pricePerUnit": 796,
-    "categories": ["butter", "unsalted butter", "dairy"]
+    "categories": ["butter", "unsalted butter"]
   },
   {
     "name": "Tesco British Semi Skimmed Milk 1.13L, 2 Pints",
     "price": 120,
     "unit": "litre",
     "pricePerUnit": 106,
-    "categories": ["milk", "semi skimmed milk", "dairy", "refrigerated"]
+    "categories": ["milk", "semi skimmed milk"]
   },
   {
     "name": "Tesco Sweet Peppers 500G",
@@ -53,21 +53,21 @@
     "price": 150,
     "unit": "each",
     "pricePerUnit": 75,
-    "categories": ["fruit", "avocado", "twin pack", "fresh produce", "ripe"]
+    "categories": ["fruit", "avocados", "twin pack", "fresh produce", "ripe"]
   },
   {
     "name": "Tesco Whole Cucumber Each",
     "price": 89,
     "unit": "each",
     "pricePerUnit": 89,
-    "categories": ["vegetables", "cucumber", "salad", "fresh produce"]
+    "categories": ["vegetables", "cucumbers", "salad", "fresh produce"]
   },
   {
     "name": "Tesco British Skimmed Milk 2.272L, 4 Pints",
     "price": 155,
     "unit": "litre",
     "pricePerUnit": 68,
-    "categories": ["milk", "skimmed milk", "dairy", "refrigerated"]
+    "categories": ["milk", "skimmed milk"]
   },
   {
     "name": "Tesco Brown Onions Minimum 3 Pack 385G",
@@ -88,7 +88,7 @@
     "price": 155,
     "unit": "litre",
     "pricePerUnit": 68,
-    "categories": ["milk", "semi skimmed milk", "dairy", "refrigerated"]
+    "categories": ["milk", "semi skimmed milk"]
   },
   {
     "name": "Tesco Raspberries 150G",
@@ -116,7 +116,7 @@
     "price": 30,
     "unit": "each",
     "pricePerUnit": 30,
-    "categories": ["fruit", "citrus", "lemon", "fresh produce"]
+    "categories": ["fruit", "citrus", "lemons", "fresh produce"]
   },
   {
     "name": "Tesco Carrots 1Kg",
@@ -137,14 +137,14 @@
     "price": 16,
     "unit": "kg",
     "pricePerUnit": 90,
-    "categories": ["fruit", "bananas", "fresh produce", "loose"]
+    "categories": ["fruit", "bananas", "fresh produce"]
   },
   {
     "name": "Tesco Brown Onions Loose",
     "price": 12,
     "unit": "kg",
     "pricePerUnit": 99,
-    "categories": ["vegetables", "onions", "brown onions", "fresh produce", "loose"]
+    "categories": ["vegetables", "onions", "brown onions", "fresh produce"]
   },
   {
     "name": "Tesco Iceberg Lettuce Each",
@@ -200,7 +200,7 @@
     "price": 155,
     "unit": "litre",
     "pricePerUnit": 68,
-    "categories": ["milk", "whole milk", "dairy", "refrigerated"]
+    "categories": ["milk", "whole milk"]
   },
   {
     "name": "Tesco Baking Potatoes 4 Pack",
@@ -235,14 +235,14 @@
     "price": 449,
     "unit": "kg",
     "pricePerUnit": 898,
-    "categories": ["meat", "beef", "mince", "lean", "low fat", "steak mince"]
+    "categories": ["meat", "beef", "mince", "lean", "steak mince"]
   },
   {
     "name": "Lurpak Spreadable Slightly Salted 500g",
     "price": 565,
     "unit": "kg",
     "pricePerUnit": 1130,
-    "categories": ["butter", "spreadable", "dairy", "lurpak", "slightly salted"]
+    "categories": ["butter", "spreadable", "lurpak", "slightly salted"]
   },
   {
     "name": "Tesco Pink Lady Apples 5 Pack",
@@ -256,28 +256,28 @@
     "price": 315,
     "unit": "each",
     "pricePerUnit": 26,
-    "categories": ["eggs", "free range", "large eggs", "dairy", "refrigerated"]
+    "categories": ["eggs", "free range", "large eggs"]
   },
   {
     "name": "Tesco British Double Cream 600Ml",
     "price": 265,
     "unit": "100ml",
     "pricePerUnit": 44,
-    "categories": ["cream", "double cream", "dairy"]
+    "categories": ["cream", "double cream"]
   },
   {
     "name": "Tesco Large Free Range Eggs 6 Pack",
     "price": 195,
     "unit": "each",
     "pricePerUnit": 32,
-    "categories": ["eggs", "free range", "large eggs", "dairy", "refrigerated"]
+    "categories": ["eggs", "free range", "large eggs"]
   },
   {
     "name": "Tesco British Double Cream 300Ml",
     "price": 165,
     "unit": "100ml",
     "pricePerUnit": 55,
-    "categories": ["cream", "double cream", "dairy"]
+    "categories": ["cream", "double cream"]
   },
   {
     "name": "Tesco 2 Boneless Salmon Fillets 260G",
@@ -298,21 +298,21 @@
     "price": 165,
     "unit": "each",
     "pricePerUnit": 28,
-    "categories": ["eggs", "free range", "medium eggs", "dairy", "refrigerated"]
+    "categories": ["eggs", "free range", "medium eggs"]
   },
   {
     "name": "Tesco Medium Free Range Eggs 12 Pack",
     "price": 270,
     "unit": "each",
     "pricePerUnit": 22,
-    "categories": ["eggs", "free range", "medium eggs", "dairy", "refrigerated"]
+    "categories": ["eggs", "free range", "medium eggs"]
   },
   {
     "name": "Tesco Fairtrade Organic Bananas 5 Pack",
     "price": 150,
     "unit": "each",
     "pricePerUnit": 30,
-    "categories": ["fruit", "bananas", "organic", "fairtrade", "fresh produce"]
+    "categories": ["fruit", "bananas", "fairtrade", "fresh produce"]
   },
   {
     "name": "Tesco British Chicken Breast Fillets 650G",
@@ -389,7 +389,7 @@
     "price": 275,
     "unit": "litre",
     "pricePerUnit": 138,
-    "categories": ["milk", "semi skimmed milk", "filtered milk", "dairy", "cravendale"]
+    "categories": ["milk", "semi skimmed milk", "filtered milk", "cravendale"]
   },
   {
     "name": "Growers Harvest Orange Juice Smooth 1L",
@@ -403,35 +403,35 @@
     "price": 11,
     "unit": "kg",
     "pricePerUnit": 69,
-    "categories": ["vegetables", "carrots", "root vegetables", "fresh produce", "loose"]
+    "categories": ["vegetables", "carrots", "root vegetables", "fresh produce"]
   },
   {
     "name": "Tesco Large Baking Potatoes Loose",
     "price": 24,
     "unit": "kg",
     "pricePerUnit": 79,
-    "categories": ["vegetables", "potatoes", "baking potatoes", "fresh produce", "loose"]
+    "categories": ["vegetables", "potatoes", "baking potatoes", "fresh produce"]
   },
   {
     "name": "Tesco British Semi Skimmed Longlife Uht Milk 1 Litre",
     "price": 99,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk", "semi skimmed milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "semi skimmed milk", "uht milk", "longlife"]
   },
   {
     "name": "Biocol Skimmed Milk 1 Litre",
     "price": 180,
     "unit": "litre",
     "pricePerUnit": 180,
-    "categories": ["milk", "skimmed milk", "dairy"]
+    "categories": ["milk", "skimmed milk"]
   },
   {
     "name": "Tesco Filtered Semi Skimmed Milk 2 Litre",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 105,
-    "categories": ["milk", "semi skimmed milk", "filtered milk", "dairy"]
+    "categories": ["milk", "semi skimmed milk", "filtered milk"]
   },
   {
     "name": "Jaffa Easy Peelers 600g",
@@ -445,7 +445,7 @@
     "price": 120,
     "unit": "litre",
     "pricePerUnit": 106,
-    "categories": ["milk", "skimmed milk", "dairy", "refrigerated"]
+    "categories": ["milk", "skimmed milk"]
   },
   {
     "name": "Tesco Unsmoked Back Bacon Rashers 10 Pack 300g",
@@ -494,7 +494,7 @@
     "price": 120,
     "unit": "litre",
     "pricePerUnit": 106,
-    "categories": ["milk", "whole milk", "dairy", "refrigerated"]
+    "categories": ["milk", "whole milk"]
   },
   {
     "name": "Tesco Tenderstem Broccoli 200G",
@@ -508,14 +508,14 @@
     "price": 170,
     "unit": "each",
     "pricePerUnit": 34,
-    "categories": ["fruit", "apples", "gala apples", "fresh produce", "loose"]
+    "categories": ["fruit", "apples", "gala apples", "fresh produce"]
   },
   {
     "name": "Tesco Whole Large Cucumber",
     "price": 99,
     "unit": "kg",
     "pricePerUnit": 180,
-    "categories": ["vegetables", "cucumber", "salad", "fresh produce"]
+    "categories": ["vegetables", "cucumbers", "salad", "fresh produce"]
   },
   {
     "name": "Tesco Red Onions 3Pack Minimum",
@@ -578,7 +578,7 @@
     "price": 89,
     "unit": "each",
     "pricePerUnit": 89,
-    "categories": ["fruit", "avocado", "ripe", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "avocados", "ripe", "fresh produce"]
   },
   {
     "name": "Tesco Oranges Each",
@@ -599,7 +599,7 @@
     "price": 20,
     "unit": "kg",
     "pricePerUnit": 95,
-    "categories": ["vegetables", "onions", "red onions", "fresh produce", "loose"]
+    "categories": ["vegetables", "onions", "red onions", "fresh produce"]
   },
   {
     "name": "Tesco Satsumas 600G",
@@ -627,7 +627,7 @@
     "price": 649,
     "unit": "kg",
     "pricePerUnit": 865,
-    "categories": ["meat", "beef", "mince", "lean", "low fat", "steak mince"]
+    "categories": ["meat", "beef", "mince", "lean", "steak mince"]
   },
   {
     "name": "Tesco Smoked Salmon 150g",
@@ -641,28 +641,28 @@
     "price": 220,
     "unit": "litre",
     "pricePerUnit": 220,
-    "categories": ["milk alternatives", "oat milk", "barista", "dairy free", "plant based", "long life"]
+    "categories": ["milk alternatives", "oat milk", "barista"]
   },
   {
     "name": "Tesco Grated Mozzarella 250G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "mozzarella", "grated cheese", "dairy"]
+    "categories": ["cheese", "mozzarella", "grated cheese"]
   },
   {
     "name": "Tesco Garlic Flatbread 255G",
     "price": 235,
     "unit": "100g",
     "pricePerUnit": 92,
-    "categories": ["bread", "flatbread", "garlic bread", "bakery"]
+    "categories": ["bread", "flatbread", "garlic bread"]
   },
   {
     "name": "Tesco British Mature Grated Cheddar Cheese 250 G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese"]
   },
   {
     "name": "Tesco Finest 12 Pork British Chipolatas 375G",
@@ -683,7 +683,7 @@
     "price": 325,
     "unit": "kg",
     "pricePerUnit": 929,
-    "categories": ["cheese", "cheddar", "mature cheddar", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "cathedral city"]
   },
   {
     "name": "Tesco Miniature Potatoes 750G",
@@ -711,7 +711,7 @@
     "price": 85,
     "unit": "litre",
     "pricePerUnit": 150,
-    "categories": ["milk", "buttermilk", "dairy", "dale farm", "baking"]
+    "categories": ["milk", "buttermilk", "dale farm"]
   },
   {
     "name": "Tesco Baby Button Mushrooms 200G",
@@ -725,21 +725,21 @@
     "price": 44,
     "unit": "kg",
     "pricePerUnit": 220,
-    "categories": ["vegetables", "courgettes", "zucchini", "fresh produce", "loose"]
+    "categories": ["vegetables", "courgettes", "zucchini", "fresh produce"]
   },
   {
     "name": "Creamfields Soft Cheese 200G",
     "price": 95,
     "unit": "kg",
     "pricePerUnit": 475,
-    "categories": ["cheese", "soft cheese", "cream cheese", "dairy"]
+    "categories": ["cheese", "soft cheese", "cream cheese"]
   },
   {
     "name": "Tesco Broccoli Loose",
     "price": 82,
     "unit": "kg",
     "pricePerUnit": 219,
-    "categories": ["vegetables", "broccoli", "fresh produce", "loose"]
+    "categories": ["vegetables", "broccoli", "fresh produce"]
   },
   {
     "name": "Suntrail Farms Price Lemons Minimum 4 Pack",
@@ -767,7 +767,7 @@
     "price": 22,
     "unit": "kg",
     "pricePerUnit": 148,
-    "categories": ["vegetables", "parsnips", "root vegetables", "fresh produce", "loose"]
+    "categories": ["vegetables", "parsnips", "root vegetables", "fresh produce"]
   },
   {
     "name": "Tesco Celery",
@@ -802,35 +802,35 @@
     "price": 89,
     "unit": "each",
     "pricePerUnit": 89,
-    "categories": ["fruit", "mango", "ripe", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "mango", "ripe", "fresh produce"]
   },
   {
     "name": "Cathedral City Mature Cheddar Cheese 550 G",
     "price": 535,
     "unit": "kg",
     "pricePerUnit": 973,
-    "categories": ["cheese", "cheddar", "mature cheddar", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "cathedral city"]
   },
   {
     "name": "Clover Original Spread 500G",
     "price": 260,
     "unit": "kg",
     "pricePerUnit": 520,
-    "categories": ["spread", "dairy spread", "butter alternative", "clover"]
+    "categories": ["spreads", "dairy spread", "butter alternative", "clover"]
   },
   {
     "name": "Tesco Free Range Eggs Very Large 6 Pack",
     "price": 225,
     "unit": "each",
     "pricePerUnit": 38,
-    "categories": ["eggs", "free range", "very large eggs", "dairy", "refrigerated"]
+    "categories": ["eggs", "free range", "very large eggs"]
   },
   {
     "name": "Jus-Rol Ready Rolled Puff Pastry Sheet 320g",
     "price": 170,
     "unit": "kg",
     "pricePerUnit": 531,
-    "categories": ["baking", "pastry", "puff pastry", "ready rolled", "jus-rol"]
+    "categories": ["pastry", "puff pastry", "ready rolled", "jus-rol"]
   },
   {
     "name": "Tesco 100% Pressed Apple Juice 1 Litre",
@@ -872,7 +872,7 @@
     "price": 120,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "raspberry", "apricot", "dairy"]
+    "categories": ["yogurt", "kids yogurt", "apricots"]
   },
   {
     "name": "Tesco Conference Pears Pack 610G",
@@ -886,14 +886,14 @@
     "price": 139,
     "unit": "100ml",
     "pricePerUnit": 46,
-    "categories": ["cream", "double cream", "dairy"]
+    "categories": ["cream", "double cream"]
   },
   {
     "name": "Philadelphia Original Soft Cream Cheese 165G",
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1364,
-    "categories": ["cheese", "cream cheese", "soft cheese", "dairy", "philadelphia"]
+    "categories": ["cheese", "cream cheese", "soft cheese", "philadelphia"]
   },
   {
     "name": "Tesco Peeled Brussels Sprouts 200G",
@@ -921,7 +921,7 @@
     "price": 99,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["dips", "sour cream", "chive", "dairy", "party food"]
+    "categories": ["dips", "sour cream", "chives", "party food"]
   },
   {
     "name": "Tesco Babyleaf Salad 90G",
@@ -942,14 +942,14 @@
     "price": 215,
     "unit": "each",
     "pricePerUnit": 14,
-    "categories": ["eggs", "mixed weight", "protein", "dairy"]
+    "categories": ["eggs", "mixed weight"]
   },
   {
     "name": "Tesco Lean Beef Steak Mince 5% Fat 250G",
     "price": 249,
     "unit": "kg",
     "pricePerUnit": 996,
-    "categories": ["meat", "beef", "mince", "lean", "low fat", "steak mince"]
+    "categories": ["meat", "beef", "mince", "lean", "steak mince"]
   },
   {
     "name": "Tesco 100% Pure Squeezed Orange Juice With Bits 1 Litre",
@@ -984,14 +984,14 @@
     "price": 69,
     "unit": "kg DR.WT",
     "pricePerUnit": 552,
-    "categories": ["cheese", "mozzarella", "dairy"]
+    "categories": ["cheese", "mozzarella"]
   },
   {
     "name": "Tesco Large Sweet Potatoes Loose Class 1",
     "price": 42,
     "unit": "kg",
     "pricePerUnit": 119,
-    "categories": ["vegetables", "sweet potatoes", "fresh produce", "loose"]
+    "categories": ["vegetables", "sweet potatoes", "fresh produce"]
   },
   {
     "name": "Perfectly Imperfect Parsnips 500G",
@@ -1012,7 +1012,7 @@
     "price": 50,
     "unit": "litre",
     "pricePerUnit": 50,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "unsweetened"]
+    "categories": ["milk alternatives", "soya milk"]
   },
   {
     "name": "Tesco Beef Mince 20% Fat 500g",
@@ -1026,21 +1026,21 @@
     "price": 99,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk", "skimmed milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "skimmed milk", "uht milk", "longlife"]
   },
   {
     "name": "Tesco Long Life Oat Original 1L",
     "price": 145,
     "unit": "litre",
     "pricePerUnit": 145,
-    "categories": ["milk alternatives", "oat milk", "dairy free", "plant based", "long life"]
+    "categories": ["milk alternatives", "oat milk"]
   },
   {
     "name": "Big & Fresh Barn Eggs Large 10 Pack",
     "price": 310,
     "unit": "each",
     "pricePerUnit": 31,
-    "categories": ["eggs", "large eggs", "protein", "dairy", "barn eggs"]
+    "categories": ["eggs", "large eggs", "barn eggs"]
   },
   {
     "name": "Tesco British Diced Chicken Breast 400G",
@@ -1075,21 +1075,21 @@
     "price": 125,
     "unit": "kg",
     "pricePerUnit": 179,
-    "categories": ["vegetables", "carrots", "organic", "root vegetables", "fresh produce"]
+    "categories": ["vegetables", "carrots", "root vegetables", "fresh produce"]
   },
   {
     "name": "Creamfields Skimmed UHT Milk 1L",
     "price": 69,
     "unit": "litre",
     "pricePerUnit": 69,
-    "categories": ["milk", "skimmed milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "skimmed milk", "uht milk", "longlife"]
   },
   {
     "name": "Tesco British Semi Skimmed Milk 568 Ml, 1 Pint",
     "price": 85,
     "unit": "litre",
     "pricePerUnit": 150,
-    "categories": ["milk", "semi skimmed milk", "dairy", "refrigerated"]
+    "categories": ["milk", "semi skimmed milk"]
   },
   {
     "name": "Nightingale Peppers 600G",
@@ -1103,7 +1103,7 @@
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 22,
-    "categories": ["yogurt", "greek yogurt", "dairy", "breakfast"]
+    "categories": ["yogurt", "greek yogurt", "breakfast"]
   },
   {
     "name": "Tesco Lactose Free Semi Skimmed Dairy Drink 1Ltr",
@@ -1124,7 +1124,7 @@
     "price": 290,
     "unit": "litre",
     "pricePerUnit": 145,
-    "categories": ["milk", "skimmed milk", "dairy", "arla", "best of both"]
+    "categories": ["milk", "skimmed milk", "arla", "best of both"]
   },
   {
     "name": "Tesco Courgettes",
@@ -1159,7 +1159,7 @@
     "price": 275,
     "unit": "litre",
     "pricePerUnit": 138,
-    "categories": ["milk", "whole milk", "dairy", "filtered milk", "cravendale"]
+    "categories": ["milk", "whole milk", "filtered milk", "cravendale"]
   },
   {
     "name": "Tesco Red Grapefruit Each",
@@ -1187,35 +1187,35 @@
     "price": 295,
     "unit": "kg",
     "pricePerUnit": 1967,
-    "categories": ["cheese", "soft cheese", "garlic", "herbs", "boursin", "dairy"]
+    "categories": ["cheese", "soft cheese", "garlic", "herbs", "boursin"]
   },
   {
     "name": "Tesco Medium Cheddar 400G",
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 788,
-    "categories": ["cheese", "cheddar", "medium cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "medium cheddar"]
   },
   {
     "name": "Tesco British Medium Grated Cheddar Cheese 250 G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "cheddar", "medium cheddar", "grated cheese", "dairy"]
+    "categories": ["cheese", "cheddar", "medium cheddar", "grated cheese"]
   },
   {
     "name": "St. Ewe Original Free Range Eggs Medium 6 Pack",
     "price": 240,
     "unit": "each",
     "pricePerUnit": 40,
-    "categories": ["eggs", "free range", "medium eggs", "protein", "st. ewe"]
+    "categories": ["eggs", "free range", "medium eggs", "st. ewe"]
   },
   {
     "name": "Cravendale Filtered Fresh Semi Skimmed Milk 1L Fresher for Longer",
     "price": 155,
     "unit": "litre",
     "pricePerUnit": 155,
-    "categories": ["milk", "semi skimmed milk", "filtered milk", "dairy", "cravendale"]
+    "categories": ["milk", "semi skimmed milk", "filtered milk", "cravendale"]
   },
   {
     "name": "Tesco Finest Jacket Potatoes 4 Pack",
@@ -1229,7 +1229,7 @@
     "price": 180,
     "unit": "100g",
     "pricePerUnit": 53,
-    "categories": ["yogurt", "fromage frais", "strawberry", "vanilla", "kids yogurt", "dairy"]
+    "categories": ["yogurt", "fromage frais", "kids yogurt"]
   },
   {
     "name": "Tesco Finest Tomatoes On The Vine 450G",
@@ -1250,7 +1250,7 @@
     "price": 240,
     "unit": "100g",
     "pricePerUnit": 107,
-    "categories": ["meat", "chorizo", "spanish", "charcuterie"]
+    "categories": ["meat", "chorizo", "charcuterie"]
   },
   {
     "name": "Eastman's Sliced Cooked Chicken 240G",
@@ -1271,7 +1271,7 @@
     "price": 225,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk", "semi skimmed milk", "dairy", "organic"]
+    "categories": ["milk", "semi skimmed milk"]
   },
   {
     "name": "Tesco Finest 10 Traditional Pork Sausages 667G",
@@ -1348,42 +1348,42 @@
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["cheese", "wensleydale", "fruit cheese", "cranberries", "specialty cheese", "dairy"]
+    "categories": ["cheese", "wensleydale", "fruit cheese", "cranberries", "specialty cheese"]
   },
   {
     "name": "Tesco British Mild Cheddar Cheese 400G",
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 788,
-    "categories": ["cheese", "cheddar", "mild cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "mild cheddar"]
   },
   {
     "name": "Tesco Extra Thick Double Cream 300Ml",
     "price": 190,
     "unit": "100ml",
     "pricePerUnit": 63,
-    "categories": ["cream", "double cream", "extra thick cream", "dairy"]
+    "categories": ["cream", "double cream", "extra thick cream"]
   },
   {
     "name": "Tesco Soft Cheese Plain Full Fat 200G",
     "price": 150,
     "unit": "kg",
     "pricePerUnit": 750,
-    "categories": ["cheese", "soft cheese", "cream cheese", "dairy"]
+    "categories": ["cheese", "soft cheese", "cream cheese"]
   },
   {
     "name": "Tesco British Extra Mature Grated Cheddar Cheese 250 G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "grated cheese", "dairy"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "grated cheese"]
   },
   {
     "name": "Large Conference Pears Class 1 Loose",
     "price": 52,
     "unit": "kg",
     "pricePerUnit": 275,
-    "categories": ["fruit", "pears", "conference pears", "fresh produce", "loose"]
+    "categories": ["fruit", "pears", "conference pears", "fresh produce"]
   },
   {
     "name": "Tesco Unsmoked Streaky Bacon Rashers 14 Pack 300g",
@@ -1397,28 +1397,28 @@
     "price": 289,
     "unit": "kg",
     "pricePerUnit": 1445,
-    "categories": ["cheese", "cheese snacks", "portion cheese", "dairy", "snacks", "kids"]
+    "categories": ["cheese", "cheese snacks", "portion cheese", "snacks", "kids"]
   },
   {
     "name": "Tesco 2 Garlic Baguettes 410g",
     "price": 175,
     "unit": "100g",
     "pricePerUnit": 43,
-    "categories": ["bread", "garlic bread", "baguette", "bakery", "frozen"]
+    "categories": ["bread", "garlic bread", "baguettes"]
   },
   {
     "name": "Creamfields Mature White Cheddar 400G",
     "price": 279,
     "unit": "kg",
     "pricePerUnit": 698,
-    "categories": ["cheese", "cheddar", "mature cheddar", "white cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "white cheddar"]
   },
   {
     "name": "Flora Buttery Spread with Natural Ingredients 450G",
     "price": 199,
     "unit": "kg",
     "pricePerUnit": 442,
-    "categories": ["spread", "butter alternative", "dairy free", "flora"]
+    "categories": ["spreads", "butter alternative", "flora"]
   },
   {
     "name": "Richmond Thick Pork Sausages 12 Pack 615g",
@@ -1446,21 +1446,21 @@
     "price": 55,
     "unit": "kg",
     "pricePerUnit": 550,
-    "categories": ["vegetables", "ginger", "root ginger", "fresh produce", "loose"]
+    "categories": ["vegetables", "ginger", "root ginger", "fresh produce"]
   },
   {
     "name": "Tesco Greek Style Natural Yogurt 1Kg",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 20,
-    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "natural yogurt"]
   },
   {
     "name": "Fridge Raiders Roast Chicken Bites 3X22.5G",
     "price": 170,
     "unit": "100g",
     "pricePerUnit": 252,
-    "categories": ["meat snacks", "chicken", "protein snacks", "on the go"]
+    "categories": ["meat snacks", "chicken", "protein snacks"]
   },
   {
     "name": "Tesco Wild Rocket 60G",
@@ -1474,7 +1474,7 @@
     "price": 69,
     "unit": "litre",
     "pricePerUnit": 69,
-    "categories": ["milk", "semi skimmed milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "semi skimmed milk", "uht milk", "longlife"]
   },
   {
     "name": "Suntrail Farms Ripen At Home Plum 400G",
@@ -1488,7 +1488,7 @@
     "price": 210,
     "unit": "each",
     "pricePerUnit": 52,
-    "categories": ["fruit", "oranges", "citrus", "jaffa", "jumbo", "fresh produce"]
+    "categories": ["fruit", "oranges", "citrus", "jaffa", "fresh produce"]
   },
   {
     "name": "Tesco Cauliflower Cheese 350G",
@@ -1502,7 +1502,7 @@
     "price": 100,
     "unit": "kg",
     "pricePerUnit": 333,
-    "categories": ["pasta", "noodles", "egg noodles", "asian", "pantry"]
+    "categories": ["pasta", "noodles", "egg noodles"]
   },
   {
     "name": "Tesco Pineapple",
@@ -1516,7 +1516,7 @@
     "price": 189,
     "unit": "kg",
     "pricePerUnit": 344,
-    "categories": ["fruit", "pears", "seasonal", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "pears", "fresh produce"]
   },
   {
     "name": "Tesco Radish Pack 240G",
@@ -1551,42 +1551,42 @@
     "price": 80,
     "unit": "100g",
     "pricePerUnit": 13,
-    "categories": ["yogurt", "fromage frais", "apricot", "strawberry", "raspberry", "dairy"]
+    "categories": ["yogurt", "fromage frais", "apricots", "raspberry"]
   },
   {
     "name": "Cathedral City Extra Mature Cheddar Cheese 550 G",
     "price": 535,
     "unit": "kg",
     "pricePerUnit": 973,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "cathedral city"]
   },
   {
     "name": "Tesco Roast Chicken Slices 180g",
     "price": 350,
     "unit": "100g",
     "pricePerUnit": 194,
-    "categories": ["meat", "chicken", "sliced chicken", "cold cuts", "deli", "ready to eat"]
+    "categories": ["meat", "chicken", "sliced chicken", "cold cuts", "deli"]
   },
   {
     "name": "Muller Corner Vanilla & Banana Yogurts with Chocolate Balls & Flakes 6 x 124g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "dessert", "vanilla", "banana", "chocolate", "dairy"]
+    "categories": ["yogurt", "dessert"]
   },
   {
     "name": "Tesco Grated Parmigiano Reggiano 100G",
     "price": 275,
     "unit": "kg",
     "pricePerUnit": 2750,
-    "categories": ["cheese", "parmesan", "grated cheese", "dairy"]
+    "categories": ["cheese", "parmesan", "grated cheese"]
   },
   {
     "name": "St.Ewe Rich Yolk Free Range Eggs 6 Pack",
     "price": 320,
     "unit": "each",
     "pricePerUnit": 53,
-    "categories": ["eggs", "free range", "rich yolk", "protein", "dairy", "st. ewe"]
+    "categories": ["eggs", "free range", "rich yolk", "st. ewe"]
   },
   {
     "name": "Tesco Chicken Breast Mini Fillets 650g",
@@ -1600,14 +1600,14 @@
     "price": 290,
     "unit": "kg",
     "pricePerUnit": 1318,
-    "categories": ["cheese", "blue cheese", "stilton", "dairy", "specialty cheese"]
+    "categories": ["cheese", "blue cheese", "stilton", "specialty cheese"]
   },
   {
     "name": "Tesco Cheese & Garlic Flatbread 230G",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 85,
-    "categories": ["bread", "flatbread", "garlic bread", "cheese bread", "bakery"]
+    "categories": ["bread", "flatbread", "garlic bread", "cheese bread"]
   },
   {
     "name": "Tesco Finest 6 British Pork & Caramelised Onion Sausages 400G",
@@ -1621,14 +1621,14 @@
     "price": 375,
     "unit": "kg",
     "pricePerUnit": 1875,
-    "categories": ["cheese", "parmesan", "dairy"]
+    "categories": ["cheese", "parmesan"]
   },
   {
     "name": "Tesco British Single Cream 300Ml",
     "price": 130,
     "unit": "100ml",
     "pricePerUnit": 43,
-    "categories": ["cream", "single cream", "dairy"]
+    "categories": ["cream", "single cream"]
   },
   {
     "name": "Tesco Rocket & Babyleaf Salad 90g",
@@ -1670,7 +1670,7 @@
     "price": 299,
     "unit": "kg",
     "pricePerUnit": 598,
-    "categories": ["cheese", "cheddar", "grated cheese", "dairy"]
+    "categories": ["cheese", "cheddar", "grated cheese"]
   },
   {
     "name": "Tesco Diced Beef 400G",
@@ -1684,21 +1684,21 @@
     "price": 85,
     "unit": "100ml",
     "pricePerUnit": 57,
-    "categories": ["cream", "soured cream", "dairy"]
+    "categories": ["cream", "soured cream"]
   },
   {
     "name": "Tesco 50% Less Fat Creme Fraiche 300Ml",
     "price": 85,
     "unit": "100ml",
     "pricePerUnit": 28,
-    "categories": ["cream", "creme fraiche", "reduced fat", "dairy"]
+    "categories": ["cream", "creme fraiche"]
   },
   {
     "name": "Tesco Family Pack Mushrooms 625G",
     "price": 180,
     "unit": "kg",
     "pricePerUnit": 288,
-    "categories": ["vegetables", "mushrooms", "fresh produce", "family pack"]
+    "categories": ["vegetables", "mushrooms", "fresh produce"]
   },
   {
     "name": "Tesco Large Flat Mushrooms 250G",
@@ -1712,14 +1712,14 @@
     "price": 99,
     "unit": "100ml",
     "pricePerUnit": 33,
-    "categories": ["cream", "soured cream", "dairy"]
+    "categories": ["cream", "soured cream"]
   },
   {
     "name": "Tesco Unsweetened Almond Drink 1L",
     "price": 99,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk alternatives", "almond milk", "dairy free", "plant based", "unsweetened"]
+    "categories": ["milk alternatives", "almond milk"]
   },
   {
     "name": "Tesco Seedless Grape Selection Pack 500G",
@@ -1775,7 +1775,7 @@
     "price": 99,
     "unit": "100g",
     "pricePerUnit": 61,
-    "categories": ["dips", "guacamole", "avocado", "mexican", "party food"]
+    "categories": ["dips", "guacamole", "avocados", "mexican", "party food"]
   },
   {
     "name": "Tesco Red Chillies 60G",
@@ -1803,7 +1803,7 @@
     "price": 218,
     "unit": "kg",
     "pricePerUnit": 436,
-    "categories": ["spread", "butter", "spreadable", "slightly salted", "dairy"]
+    "categories": ["spreads", "butter", "spreadable", "slightly salted"]
   },
   {
     "name": "Tesco Lamb Whole Leg Joint",
@@ -1824,49 +1824,49 @@
     "price": 445,
     "unit": "kg",
     "pricePerUnit": 1112,
-    "categories": ["spread", "lighter spread", "butter blend", "dairy", "anchor"]
+    "categories": ["spreads", "lighter spread", "butter blend", "anchor"]
   },
   {
     "name": "Anchor Spreadable Blend of Butter and Rapeseed Oil 400g",
     "price": 445,
     "unit": "kg",
     "pricePerUnit": 1112,
-    "categories": ["spread", "butter blend", "dairy", "anchor"]
+    "categories": ["spreads", "butter blend", "anchor"]
   },
   {
     "name": "Oatly Whole Oat Drink Chilled 1L",
     "price": 220,
     "unit": "litre",
     "pricePerUnit": 220,
-    "categories": ["milk alternatives", "oat milk", "dairy free", "plant based", "chilled", "oatly"]
+    "categories": ["milk alternatives", "oat milk", "oatly"]
   },
   {
     "name": "Country Life Original Salted Spreadable 500G",
     "price": 450,
     "unit": "kg",
     "pricePerUnit": 900,
-    "categories": ["spread", "butter", "spreadable", "dairy", "country life"]
+    "categories": ["spreads", "butter", "spreadable", "country life"]
   },
   {
     "name": "Happy Egg Free Range Eggs Large 6 Pack",
     "price": 290,
     "unit": "each",
     "pricePerUnit": 48,
-    "categories": ["eggs", "free range", "large eggs", "protein"]
+    "categories": ["eggs", "free range", "large eggs"]
   },
   {
     "name": "Arla Protein Yogurt - Strawberry 200g",
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 55,
-    "categories": ["yogurt", "protein yogurt", "strawberry", "high protein", "dairy", "arla"]
+    "categories": ["yogurt", "protein yogurt", "arla"]
   },
   {
     "name": "Ski Smooth Strawberry & Raspberry Yogurt 4X120g",
     "price": 150,
     "unit": "100g",
     "pricePerUnit": 31,
-    "categories": ["yogurt", "strawberry", "raspberry", "dairy", "ski"]
+    "categories": ["yogurt", "ski"]
   },
   {
     "name": "Tesco Beef Rump Steak 255G",
@@ -1880,7 +1880,7 @@
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1200,
-    "categories": ["butter", "salted butter", "dairy", "trewithen"]
+    "categories": ["butter", "salted butter", "trewithen"]
   },
   {
     "name": "Tesco British Apples Minimum 5 Pack",
@@ -1929,14 +1929,14 @@
     "price": 100,
     "unit": "each",
     "pricePerUnit": 33,
-    "categories": ["vegetables", "garlic", "organic", "fresh produce"]
+    "categories": ["vegetables", "garlic", "fresh produce"]
   },
   {
     "name": "Tesco 0% Fat Greek Style Yogurt 500G",
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 22,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy", "diet"]
+    "categories": ["yogurt", "greek yogurt", "fat free", "diet"]
   },
   {
     "name": "Tesco Asparagus Tips 125G",
@@ -1964,7 +1964,7 @@
     "price": 85,
     "unit": "100ml",
     "pricePerUnit": 28,
-    "categories": ["cream", "creme fraiche", "dairy"]
+    "categories": ["cream", "creme fraiche"]
   },
   {
     "name": "Suntrail Farms Price Orange Minimum 5 Pack",
@@ -2006,7 +2006,7 @@
     "price": 95,
     "unit": "100g",
     "pricePerUnit": 19,
-    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "natural yogurt"]
   },
   {
     "name": "Tesco Pineapple Juice 1 Litre",
@@ -2034,7 +2034,7 @@
     "price": 259,
     "unit": "kg",
     "pricePerUnit": 518,
-    "categories": ["meat", "pork", "mince", "lean", "low fat"]
+    "categories": ["meat", "pork", "mince", "lean"]
   },
   {
     "name": "Tesco British Pork Sausages 8 Pack 454G",
@@ -2055,28 +2055,28 @@
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1188,
-    "categories": ["spread", "butter blend", "organic", "dairy", "yeo valley"]
+    "categories": ["spreads", "butter blend", "yeo valley"]
   },
   {
     "name": "Philadelphia Original Soft Cream Cheese 280G",
     "price": 325,
     "unit": "kg",
     "pricePerUnit": 1161,
-    "categories": ["cheese", "cream cheese", "soft cheese", "dairy", "philadelphia"]
+    "categories": ["cheese", "cream cheese", "soft cheese", "philadelphia"]
   },
   {
     "name": "Tesco British Whole Milk Longlife Uht 1 Litre",
     "price": 99,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk", "whole milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "whole milk", "uht milk", "longlife"]
   },
   {
     "name": "Clover Light Spread 500 G",
     "price": 260,
     "unit": "kg",
     "pricePerUnit": 520,
-    "categories": ["spread", "light spread", "butter alternative", "reduced fat", "clover"]
+    "categories": ["spreads", "light spread", "butter alternative", "clover"]
   },
   {
     "name": "Tesco Finest 6 Cumberland Pork Sausages 400g",
@@ -2097,21 +2097,21 @@
     "price": 325,
     "unit": "kg",
     "pricePerUnit": 929,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "cathedral city"]
   },
   {
     "name": "Tesco Sweetened Soya Drink 1L",
     "price": 99,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "sweetened"]
+    "categories": ["milk alternatives", "soya milk", "sweetened"]
   },
   {
     "name": "Tesco Smoked Cheese 125G",
     "price": 190,
     "unit": "kg",
     "pricePerUnit": 1520,
-    "categories": ["cheese", "smoked cheese", "dairy", "specialty cheese"]
+    "categories": ["cheese", "smoked cheese", "specialty cheese"]
   },
   {
     "name": "Tesco Jazz Apple 6 Pack",
@@ -2125,14 +2125,14 @@
     "price": 135,
     "unit": "100ml",
     "pricePerUnit": 14,
-    "categories": ["juice", "cranberry juice", "drinks", "no added sugar", "diet"]
+    "categories": ["juice", "cranberry juice", "drinks", "diet"]
   },
   {
     "name": "Tesco Bramley Cooking Apples Loose",
     "price": 63,
     "unit": "kg",
     "pricePerUnit": 250,
-    "categories": ["fruit", "apples", "bramley apples", "cooking apples", "fresh produce", "loose"]
+    "categories": ["fruit", "apples", "bramley apples", "cooking apples", "fresh produce"]
   },
   {
     "name": "Tesco Tenderstem Broccoli Tips 120G",
@@ -2146,14 +2146,14 @@
     "price": 165,
     "unit": "kg",
     "pricePerUnit": 825,
-    "categories": ["cheese", "brie", "french", "dairy"]
+    "categories": ["cheese", "brie", "french"]
   },
   {
     "name": "Tesco Spinach & Ricotta Fresh Tortelloni 300g",
     "price": 159,
     "unit": "kg",
     "pricePerUnit": 530,
-    "categories": ["pasta", "tortelloni", "fresh pasta", "spinach", "ricotta", "vegetarian"]
+    "categories": ["pasta", "tortelloni", "fresh pasta", "spinach", "ricotta"]
   },
   {
     "name": "Fresh & Naked Just Wild Rocket 60G",
@@ -2174,7 +2174,7 @@
     "price": 120,
     "unit": "each",
     "pricePerUnit": 120,
-    "categories": ["vegetables", "cucumber", "organic", "salad", "fresh produce"]
+    "categories": ["vegetables", "cucumbers", "salad", "fresh produce"]
   },
   {
     "name": "Tesco Onion & Garlic Dip 200G",
@@ -2216,14 +2216,14 @@
     "price": 170,
     "unit": "kg",
     "pricePerUnit": 350,
-    "categories": ["vegetables", "mushrooms", "chestnut mushrooms", "fresh produce", "family pack"]
+    "categories": ["vegetables", "mushrooms", "chestnut mushrooms", "fresh produce"]
   },
   {
     "name": "Tesco Scotch Eggs 2 Pack 227G",
     "price": 109,
     "unit": "100g",
     "pricePerUnit": 48,
-    "categories": ["snacks", "scotch eggs", "prepared food", "picnic food", "protein"]
+    "categories": ["snacks", "scotch eggs", "prepared food", "picnic food"]
   },
   {
     "name": "Rosedene Farms Blackberries 150G",
@@ -2237,7 +2237,7 @@
     "price": 95,
     "unit": "100g",
     "pricePerUnit": 13,
-    "categories": ["yogurt", "low fat yogurt", "berry yogurt", "dairy"]
+    "categories": ["yogurt", "low fat yogurt", "berry yogurt"]
   },
   {
     "name": "Pizza Express Margherita Pizza 245G",
@@ -2251,21 +2251,21 @@
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["meat", "bacon", "lardons", "smoked bacon", "cooking ingredients"]
+    "categories": ["meat", "bacon", "lardons", "smoked bacon"]
   },
   {
     "name": "Happy Egg Co. Free Range Eggs 10 Mixed Weight",
     "price": 380,
     "unit": "each",
     "pricePerUnit": 38,
-    "categories": ["eggs", "free range", "mixed weight", "protein"]
+    "categories": ["eggs", "free range", "mixed weight"]
   },
   {
     "name": "Pilgrims Choice Extra Mature Cheddar 550G",
     "price": 540,
     "unit": "kg",
     "pricePerUnit": 982,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar"]
   },
   {
     "name": "Tesco Continental Meat Platter 120G",
@@ -2279,14 +2279,14 @@
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 300,
-    "categories": ["meat snacks", "salami", "peperami", "protein snacks", "on the go"]
+    "categories": ["meat snacks", "salami", "peperami", "protein snacks"]
   },
   {
     "name": "Oykos Strawberry Luxury Greek Style Yoghurt Dessert 4x110g",
     "price": 220,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["yogurt", "greek yogurt", "strawberry", "dessert", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "dessert"]
   },
   {
     "name": "Tropicana Smooth Orange Juice 900Ml",
@@ -2307,7 +2307,7 @@
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "cheddar", "mature cheddar", "reduced fat", "grated cheese", "dairy", "diet"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese", "diet"]
   },
   {
     "name": "Tesco Finest Pork Sausage Meat 350G",
@@ -2328,35 +2328,35 @@
     "price": 279,
     "unit": "kg",
     "pricePerUnit": 698,
-    "categories": ["cheese", "red leicester", "dairy"]
+    "categories": ["cheese", "red leicester"]
   },
   {
     "name": "Cadbury Flake Milk Chocolate Dessert 75G",
     "price": 115,
     "unit": "100g",
     "pricePerUnit": 153,
-    "categories": ["dessert", "chocolate", "cadbury", "flake", "dairy", "pudding"]
+    "categories": ["dessert", "chocolate", "cadbury", "flake", "pudding"]
   },
   {
     "name": "Cadbury Dairy Milk Buttons Chocolate Dessert 75G",
     "price": 115,
     "unit": "100g",
     "pricePerUnit": 153,
-    "categories": ["dessert", "chocolate", "cadbury", "buttons", "dairy", "pudding"]
+    "categories": ["dessert", "chocolate", "cadbury", "buttons", "pudding"]
   },
   {
     "name": "Tesco Greek Feta Cheese 200 G",
     "price": 210,
     "unit": "kg",
     "pricePerUnit": 1050,
-    "categories": ["cheese", "feta", "greek", "dairy", "specialty cheese"]
+    "categories": ["cheese", "feta", "greek", "specialty cheese"]
   },
   {
     "name": "Peppa Pig Strawberry Kids Yoghurt Pots 6x45g",
     "price": 115,
     "unit": "100g",
     "pricePerUnit": 43,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "character", "dairy"]
+    "categories": ["yogurt", "kids yogurt", "character"]
   },
   {
     "name": "Tesco Potato Slices 350G",
@@ -2370,7 +2370,7 @@
     "price": 85,
     "unit": "litre",
     "pricePerUnit": 150,
-    "categories": ["milk", "whole milk", "dairy", "refrigerated"]
+    "categories": ["milk", "whole milk"]
   },
   {
     "name": "Tesco Wafer Thin Honey Roast Ham Slices 400g",
@@ -2391,7 +2391,7 @@
     "price": 99,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["dips", "cheese dip", "chive dip", "party food", "dairy"]
+    "categories": ["dips", "cheese dip", "chive dip", "party food"]
   },
   {
     "name": "Tesco Extra Large Cauliflower Each",
@@ -2412,14 +2412,14 @@
     "price": 125,
     "unit": "each",
     "pricePerUnit": 125,
-    "categories": ["vegetables", "celery", "organic", "fresh produce"]
+    "categories": ["vegetables", "celery", "fresh produce"]
   },
   {
     "name": "Tesco British Salted Spreadable 500g",
     "price": 219,
     "unit": "kg",
     "pricePerUnit": 438,
-    "categories": ["spread", "butter", "spreadable", "dairy"]
+    "categories": ["spreads", "butter", "spreadable"]
   },
   {
     "name": "Wall's Snack Sausage Rolls 10 Pack 270g",
@@ -2447,7 +2447,7 @@
     "price": 50,
     "unit": "kg",
     "pricePerUnit": 200,
-    "categories": ["cooking fats", "lard", "baking", "cooking ingredients"]
+    "categories": ["cooking fats", "lard"]
   },
   {
     "name": "Tesco Beef Steak Mince 15% Fat 750g",
@@ -2475,49 +2475,49 @@
     "price": 220,
     "unit": "litre",
     "pricePerUnit": 220,
-    "categories": ["milk alternatives", "oat milk", "dairy free", "plant based", "chilled", "semi", "oatly"]
+    "categories": ["milk alternatives", "oat milk", "semi", "oatly"]
   },
   {
     "name": "Tesco Mixed Sized Organic Eggs 6 Pack",
     "price": 280,
     "unit": "each",
     "pricePerUnit": 47,
-    "categories": ["eggs", "organic", "mixed size", "protein", "dairy"]
+    "categories": ["eggs", "mixed size"]
   },
   {
     "name": "Muller Corner Strawberry Shortcake & Chocolate Digestive Yogurts 6 x 124g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "dessert", "strawberry", "chocolate", "digestive", "dairy"]
+    "categories": ["yogurt", "dessert", "digestives"]
   },
   {
     "name": "Activia Rhubarb Gut Health Yoghurt Multipack 4x115g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "rhubarb", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "rhubarb", "activia"]
   },
   {
     "name": "Castello Extra Creamy Brie Cheese 200g",
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["cheese", "brie", "extra creamy", "dairy"]
+    "categories": ["cheese", "brie", "extra creamy"]
   },
   {
     "name": "Cheestrings Original 8Pk Cheese Snacks 160G",
     "price": 249,
     "unit": "kg",
     "pricePerUnit": 1556,
-    "categories": ["cheese", "cheese snacks", "string cheese", "kids", "dairy"]
+    "categories": ["cheese", "cheese snacks", "string cheese", "kids"]
   },
   {
     "name": "Le Rustique Pasteurised Camembert 250G",
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1200,
-    "categories": ["cheese", "camembert", "french", "dairy", "le rustique"]
+    "categories": ["cheese", "camembert", "french", "le rustique"]
   },
   {
     "name": "Tesco Finest Mixed Baby Tomatoes 250G",
@@ -2531,14 +2531,14 @@
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 788,
-    "categories": ["cheese", "red leicester", "dairy"]
+    "categories": ["cheese", "red leicester"]
   },
   {
     "name": "Tesco Mini Sausage Rolls 20 Pack 220g",
     "price": 215,
     "unit": "100g",
     "pricePerUnit": 98,
-    "categories": ["pastry", "sausage rolls", "snacks", "party food", "mini"]
+    "categories": ["pastry", "sausage rolls", "snacks", "party food", "minis"]
   },
   {
     "name": "Elmlea Single Alternative To Cream 270Ml",
@@ -2552,7 +2552,7 @@
     "price": 220,
     "unit": "kg",
     "pricePerUnit": 880,
-    "categories": ["cheese", "mascarpone", "dairy", "baking"]
+    "categories": ["cheese", "mascarpone"]
   },
   {
     "name": "Tesco Sliced Mushrooms 250G",
@@ -2566,7 +2566,7 @@
     "price": 169,
     "unit": "100g",
     "pricePerUnit": 78,
-    "categories": ["snacks", "scotch eggs", "prepared food", "picnic food", "protein"]
+    "categories": ["snacks", "scotch eggs", "prepared food", "picnic food"]
   },
   {
     "name": "Tesco Finest Sweet & Fiery Beetroot 180G",
@@ -2622,14 +2622,14 @@
     "price": 218,
     "unit": "kg",
     "pricePerUnit": 436,
-    "categories": ["spread", "butter", "spreadable", "reduced fat", "dairy"]
+    "categories": ["spreads", "butter", "spreadable"]
   },
   {
     "name": "Creamfields Fat Free Greek Style Natural Yogurt 500G",
     "price": 95,
     "unit": "100g",
     "pricePerUnit": 19,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "fat free"]
   },
   {
     "name": "Tesco Mint 30G",
@@ -2643,7 +2643,7 @@
     "price": 119,
     "unit": "each",
     "pricePerUnit": 30,
-    "categories": ["dessert", "pastry", "egg custard", "tarts", "bakery", "sweet treats"]
+    "categories": ["dessert", "pastry", "egg custard", "tarts", "sweet treats"]
   },
   {
     "name": "Tesco 6 Prosciutto Crudo Slices 84G",
@@ -2692,63 +2692,63 @@
     "price": 370,
     "unit": "100g",
     "pricePerUnit": 151,
-    "categories": ["meat", "chicken", "chicken breast", "cooked chicken", "ready to eat"]
+    "categories": ["meat", "chicken", "chicken breast", "cooked chicken"]
   },
   {
     "name": "Pilgrims Choice Extra Mature Cheddar Cheese 350 G",
     "price": 420,
     "unit": "kg",
     "pricePerUnit": 1200,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar"]
   },
   {
     "name": "Yeo Valley Organic Salted Butter 200g",
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1500,
-    "categories": ["butter", "salted butter", "organic", "dairy", "yeo valley"]
+    "categories": ["butter", "salted butter", "yeo valley"]
   },
   {
     "name": "Innocent Smooth Orange Juice 1.35L",
     "price": 440,
     "unit": "100ml",
     "pricePerUnit": 33,
-    "categories": ["juice", "orange juice", "drinks", "breakfast", "smooth", "innocent"]
+    "categories": ["juice", "orange juice", "drinks", "breakfast", "smooth"]
   },
   {
     "name": "Lurpak Slightly Salted Spreadable Blend of Butter and Rapeseed Oil 400g",
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1188,
-    "categories": ["spread", "butter blend", "slightly salted", "dairy", "lurpak"]
+    "categories": ["spreads", "butter blend", "slightly salted", "lurpak"]
   },
   {
     "name": "Lurpak Lighter Spreadable Butter Rapeseed Oil 400G",
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1188,
-    "categories": ["spread", "lighter spread", "butter blend", "dairy", "lurpak"]
+    "categories": ["spreads", "lighter spread", "butter blend", "lurpak"]
   },
   {
     "name": "Tesco Finest Vanilla Custard 500g",
     "price": 295,
     "unit": "100g",
     "pricePerUnit": 59,
-    "categories": ["dessert", "custard", "vanilla", "dairy"]
+    "categories": ["dessert", "custard"]
   },
   {
     "name": "Activia Strawberry Gut Health Yoghurt Multipack 4x115g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "strawberry", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "activia"]
   },
   {
     "name": "Flora ProActiv Spread - Buttery Taste 250g",
     "price": 270,
     "unit": "kg",
     "pricePerUnit": 1080,
-    "categories": ["spread", "butter alternative", "flora"]
+    "categories": ["spreads", "butter alternative", "flora"]
   },
   {
     "name": "Herta Classic Frankfurter Hot Dogs 10 Pack 350G",
@@ -2769,28 +2769,28 @@
     "price": 225,
     "unit": "100g",
     "pricePerUnit": 68,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "red berry", "peach", "dairy"]
+    "categories": ["yogurt", "kids yogurt"]
   },
   {
     "name": "St Ewe Super Eggs 6 Pack",
     "price": 275,
     "unit": "each",
     "pricePerUnit": 46,
-    "categories": ["eggs", "super eggs", "protein", "st ewe"]
+    "categories": ["eggs", "super eggs", "st ewe"]
   },
   {
     "name": "Tesco Organic British Semi Skimmed Milk 1.136L, 2 Pint",
     "price": 185,
     "unit": "litre",
     "pricePerUnit": 163,
-    "categories": ["milk", "semi skimmed milk", "organic", "dairy", "refrigerated"]
+    "categories": ["milk", "semi skimmed milk"]
   },
   {
     "name": "Creamfields Lighter Mature Cheese 400G",
     "price": 279,
     "unit": "kg",
     "pricePerUnit": 698,
-    "categories": ["cheese", "cheddar", "mature cheddar", "reduced fat", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar"]
   },
   {
     "name": "Tesco Watercress, Spinach & Rocket 80g",
@@ -2804,28 +2804,28 @@
     "price": 275,
     "unit": "litre",
     "pricePerUnit": 138,
-    "categories": ["milk", "skimmed milk", "filtered milk", "dairy", "cravendale"]
+    "categories": ["milk", "skimmed milk", "filtered milk", "cravendale"]
   },
   {
     "name": "Vitalite Dairy Free Spread 500G",
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 400,
-    "categories": ["spread", "dairy free", "vegan", "plant based", "vitalite"]
+    "categories": ["spreads", "vitalite"]
   },
   {
     "name": "Ginsters Original Cornish Pasty 227G",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 86,
-    "categories": ["pastry", "cornish pasty", "savory pastry", "ready to eat", "ginsters"]
+    "categories": ["pastry", "cornish pasty", "savory pastry", "ginsters"]
   },
   {
     "name": "Tesco Chicken Thighs 2Kg",
     "price": 500,
     "unit": "kg",
     "pricePerUnit": 250,
-    "categories": ["meat", "chicken", "chicken thighs", "poultry", "family pack"]
+    "categories": ["meat", "chicken", "chicken thighs", "poultry"]
   },
   {
     "name": "Tesco Traditional Sliced Runner Beans 160G",
@@ -2853,14 +2853,14 @@
     "price": 175,
     "unit": "kg",
     "pricePerUnit": 389,
-    "categories": ["prepared food", "mash", "carrot", "swede", "side dish", "vegetables"]
+    "categories": ["prepared food", "mash", "carrots", "swede", "side dish", "vegetables"]
   },
   {
     "name": "Tesco Organic British Whole Milk 2.272L/4 Pints",
     "price": 225,
     "unit": "litre",
     "pricePerUnit": 99,
-    "categories": ["milk", "whole milk", "organic", "dairy", "refrigerated"]
+    "categories": ["milk", "whole milk"]
   },
   {
     "name": "Tesco Limes Minimum 5 Pack",
@@ -2902,21 +2902,21 @@
     "price": 295,
     "unit": "kg",
     "pricePerUnit": 1475,
-    "categories": ["cheese", "brie", "french", "dairy", "president"]
+    "categories": ["cheese", "brie", "french", "president"]
   },
   {
     "name": "Tesco British Single Cream 600Ml",
     "price": 220,
     "unit": "100ml",
     "pricePerUnit": 37,
-    "categories": ["cream", "single cream", "dairy"]
+    "categories": ["cream", "single cream"]
   },
   {
     "name": "Dairylea Dunkers Jumbo Tubes Cheese Snacks 6 pack 6x41G",
     "price": 330,
     "unit": "kg",
     "pricePerUnit": 1342,
-    "categories": ["cheese", "cheese snacks", "kids", "dairy"]
+    "categories": ["cheese", "cheese snacks", "kids"]
   },
   {
     "name": "Tesco Finest Fish Pie 400G",
@@ -2930,21 +2930,21 @@
     "price": 220,
     "unit": "each",
     "pricePerUnit": 37,
-    "categories": ["eggs", "free range", "medium eggs", "protein"]
+    "categories": ["eggs", "free range", "medium eggs"]
   },
   {
     "name": "Port Salut Creamy French Cheese 185 G",
     "price": 295,
     "unit": "kg",
     "pricePerUnit": 1595,
-    "categories": ["cheese", "port salut", "french", "dairy", "specialty cheese"]
+    "categories": ["cheese", "port salut", "french", "specialty cheese"]
   },
   {
     "name": "Ms Mollys Chocolate Layered Dessert 100G",
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 100,
-    "categories": ["dessert", "chocolate", "pudding", "sweet treats"]
+    "categories": ["dessert", "pudding", "sweet treats"]
   },
   {
     "name": "Tesco Finest 2 Cod & Parsley Fishcakes 290G",
@@ -2958,7 +2958,7 @@
     "price": 250,
     "unit": "kg",
     "pricePerUnit": 833,
-    "categories": ["vegetables", "cabbage", "red cabbage", "apple", "prepared vegetables"]
+    "categories": ["vegetables", "cabbage", "red cabbage", "apples", "prepared vegetables"]
   },
   {
     "name": "Tesco Beef Meatballs 24 Pack 672g",
@@ -2972,35 +2972,35 @@
     "price": 375,
     "unit": "100g",
     "pricePerUnit": 250,
-    "categories": ["seafood", "prawns", "king prawns", "cooked", "peeled", "ready to eat"]
+    "categories": ["seafood", "prawns", "king prawns", "cooked", "peeled"]
   },
   {
     "name": "Le Rustique Brie 200G",
     "price": 275,
     "unit": "kg",
     "pricePerUnit": 1375,
-    "categories": ["cheese", "brie", "french", "dairy", "le rustique"]
+    "categories": ["cheese", "brie", "french", "le rustique"]
   },
   {
     "name": "Tesco Pak Choi 250G",
     "price": 150,
     "unit": "kg",
     "pricePerUnit": 600,
-    "categories": ["vegetables", "pak choi", "asian", "fresh produce", "leafy greens"]
+    "categories": ["vegetables", "pak choi", "fresh produce", "leafy greens"]
   },
   {
     "name": "Tesco Savoury Eggs 18 Pack 216g",
     "price": 215,
     "unit": "100g",
     "pricePerUnit": 100,
-    "categories": ["snacks", "scotch eggs", "prepared food", "picnic food", "protein"]
+    "categories": ["snacks", "scotch eggs", "prepared food", "picnic food"]
   },
   {
     "name": "Flora Original Spread with Natural Ingredients 450G",
     "price": 199,
     "unit": "kg",
     "pricePerUnit": 442,
-    "categories": ["spread", "butter alternative", "dairy free", "flora"]
+    "categories": ["spreads", "butter alternative", "flora"]
   },
   {
     "name": "Tesco Cranberry Juice Drink 1 Litre",
@@ -3014,7 +3014,7 @@
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1364,
-    "categories": ["cheese", "cream cheese", "soft cheese", "light", "low fat", "philadelphia", "dairy"]
+    "categories": ["cheese", "cream cheese", "soft cheese", "light", "philadelphia"]
   },
   {
     "name": "Eastmans 4 Cured Pork Pies 260G",
@@ -3028,7 +3028,7 @@
     "price": 99,
     "unit": "100g",
     "pricePerUnit": 28,
-    "categories": ["dessert", "chocolate", "mousse", "dairy", "sweet treats"]
+    "categories": ["dessert", "mousse", "sweet treats"]
   },
   {
     "name": "Tesco Spinach 500G",
@@ -3049,7 +3049,7 @@
     "price": 83,
     "unit": "kg",
     "pricePerUnit": 326,
-    "categories": ["cheese", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheese slices"]
   },
   {
     "name": "Suntrail Farms Soft Citrus Pack 600G",
@@ -3077,49 +3077,49 @@
     "price": 410,
     "unit": "each",
     "pricePerUnit": 41,
-    "categories": ["eggs", "free range", "golden yolks", "protein"]
+    "categories": ["eggs", "free range", "golden yolks"]
   },
   {
     "name": "Alpro Oat No Sugar Long Life Dairy Free Drink 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "oat milk", "dairy free", "plant based", "no sugar", "long life"]
+    "categories": ["milk alternatives", "oat milk"]
   },
   {
     "name": "Applewood Smoked Cheddar Cheese 185g",
     "price": 275,
     "unit": "kg",
     "pricePerUnit": 1486,
-    "categories": ["cheese", "cheddar", "smoked cheese", "applewood", "dairy"]
+    "categories": ["cheese", "cheddar", "smoked cheese", "applewood"]
   },
   {
     "name": "Saint Agur Blue Cheese 150G",
     "price": 320,
     "unit": "kg",
     "pricePerUnit": 2133,
-    "categories": ["cheese", "blue cheese", "french", "dairy", "specialty cheese"]
+    "categories": ["cheese", "blue cheese", "french", "specialty cheese"]
   },
   {
     "name": "Bertolli Original Spread 450G",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 633,
-    "categories": ["spread", "olive oil spread", "butter alternative", "bertolli"]
+    "categories": ["spreads", "olive oil spread", "butter alternative", "bertolli"]
   },
   {
     "name": "Rodda's Clotted Cream 227G (L)",
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 132,
-    "categories": ["cream", "clotted cream", "dairy", "cornish", "rodda's"]
+    "categories": ["cream", "clotted cream", "cornish", "rodda's"]
   },
   {
     "name": "Activia Cherry No Added Sugar Fat Free Gut Health Yoghurt Multipack 4x115g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "cherry", "no added sugar", "fat free", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "cherry", "fat free", "activia"]
   },
   {
     "name": "Tesco Beef Lasagne 400G",
@@ -3133,21 +3133,21 @@
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1867,
-    "categories": ["cheese", "blue cheese", "creamy", "dairy", "specialty cheese"]
+    "categories": ["cheese", "blue cheese", "creamy", "specialty cheese"]
   },
   {
     "name": "Tesco Finest 4 Beef Dripping Yorkshire Puddings 190G",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 132,
-    "categories": ["side dish", "yorkshire puddings", "beef dripping", "frozen"]
+    "categories": ["side dish", "yorkshire puddings", "beef dripping"]
   },
   {
     "name": "Tesco Finest 6 Pork & Apple Sausages 400G",
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 750,
-    "categories": ["meat", "sausages", "pork sausages", "apple"]
+    "categories": ["meat", "sausages", "pork sausages"]
   },
   {
     "name": "Tesco Thin Cut Pork Loin Steaks 6 Pack 600G",
@@ -3161,56 +3161,56 @@
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 57,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "raspberry", "dairy", "petits filous"]
+    "categories": ["yogurt", "kids yogurt", "petits filous"]
   },
   {
     "name": "Tesco Tomato & Mascarpone Sauce 350G",
     "price": 190,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["cooking sauces", "pasta sauce", "tomato", "mascarpone"]
+    "categories": ["cooking sauces", "pasta sauce", "mascarpone"]
   },
   {
     "name": "Tesco Finest Greek Yogurt 500G",
     "price": 220,
     "unit": "100g",
     "pricePerUnit": 44,
-    "categories": ["yogurt", "greek yogurt", "dairy"]
+    "categories": ["yogurt", "greek yogurt"]
   },
   {
     "name": "Alpro Almond No Sugar Long Life Dairy Free Drink 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "almond milk", "dairy free", "plant based", "no sugar", "long life"]
+    "categories": ["milk alternatives", "almond milk"]
   },
   {
     "name": "Tesco British Whipping Cream 300Ml",
     "price": 165,
     "unit": "100ml",
     "pricePerUnit": 55,
-    "categories": ["cream", "whipping cream", "dairy"]
+    "categories": ["cream", "whipping cream"]
   },
   {
     "name": "Cathedral City Lighter Mature Cheddar Cheese 350 G",
     "price": 325,
     "unit": "kg",
     "pricePerUnit": 929,
-    "categories": ["cheese", "cheddar", "mature cheddar", "lighter", "reduced fat", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "lighter", "cathedral city"]
   },
   {
     "name": "Tesco Gouda Slices 250G",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "gouda", "cheese slices", "dairy", "dutch"]
+    "categories": ["cheese", "gouda", "cheese slices", "dutch"]
   },
   {
     "name": "Flora Lighter Spread With Natural Ingredients 450G",
     "price": 199,
     "unit": "kg",
     "pricePerUnit": 442,
-    "categories": ["spread", "butter alternative", "lighter", "reduced fat", "flora"]
+    "categories": ["spreads", "butter alternative", "lighter", "flora"]
   },
   {
     "name": "Tesco Coriander 100G",
@@ -3238,7 +3238,7 @@
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 85,
-    "categories": ["pastry", "sausage roll", "snack", "party food"]
+    "categories": ["pastry", "sausage rolls", "snacks", "party food"]
   },
   {
     "name": "Tesco Gammon Joint With Honey Glaze 620G",
@@ -3259,7 +3259,7 @@
     "price": 115,
     "unit": "100g",
     "pricePerUnit": 29,
-    "categories": ["yogurt", "greek yogurt", "dairy"]
+    "categories": ["yogurt", "greek yogurt"]
   },
   {
     "name": "Tesco Sage 20G",
@@ -3287,49 +3287,49 @@
     "price": 55,
     "unit": "100g",
     "pricePerUnit": 11,
-    "categories": ["yogurt", "natural yogurt", "low fat", "dairy"]
+    "categories": ["yogurt", "natural yogurt"]
   },
   {
     "name": "Tesco Perfectly Ripe Kiwi",
     "price": 140,
     "unit": "each",
     "pricePerUnit": 35,
-    "categories": ["fruit", "kiwi", "ripe", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "kiwi", "ripe", "fresh produce"]
   },
   {
     "name": "Tesco British Semi Skimmed Uht Milk 6 X 1 Litre",
     "price": 590,
     "unit": "litre",
     "pricePerUnit": 98,
-    "categories": ["milk", "semi skimmed milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "semi skimmed milk", "uht milk", "longlife"]
   },
   {
     "name": "Purely Organic Eggs Mixed Weight 10 Pack",
     "price": 505,
     "unit": "each",
     "pricePerUnit": 50,
-    "categories": ["eggs", "organic", "mixed weight", "protein", "ethical"]
+    "categories": ["eggs", "mixed weight", "ethical"]
   },
   {
     "name": "Alpro Soya Growing Up Long Life Dairy Free Drink 1-3+ Years 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "children", "long life"]
+    "categories": ["milk alternatives", "soya milk", "children"]
   },
   {
     "name": "Large Pink Lady Apples Loose Class 1",
     "price": 74,
     "unit": "kg",
     "pricePerUnit": 435,
-    "categories": ["fruit", "apples", "pink lady", "fresh produce", "loose"]
+    "categories": ["fruit", "apples", "pink lady", "fresh produce"]
   },
   {
     "name": "Tesco Finest 6 Free Range Chestnut Maran Eggs",
     "price": 290,
     "unit": "each",
     "pricePerUnit": 48,
-    "categories": ["eggs", "free range", "specialty eggs", "maran eggs", "protein"]
+    "categories": ["eggs", "free range", "specialty eggs", "maran eggs"]
   },
   {
     "name": "Tesco Chicken Chow Mein 400G",
@@ -3343,7 +3343,7 @@
     "price": 180,
     "unit": "kg",
     "pricePerUnit": 1161,
-    "categories": ["breakfast", "sausage muffin", "fast food", "ready to eat"]
+    "categories": ["breakfast", "sausage muffin", "fast food"]
   },
   {
     "name": "Tesco Smoked Pancetta 2 X 65G",
@@ -3357,14 +3357,14 @@
     "price": 150,
     "unit": "kg",
     "pricePerUnit": 750,
-    "categories": ["cheese", "soft cheese", "cream cheese", "reduced fat", "dairy", "diet"]
+    "categories": ["cheese", "soft cheese", "cream cheese", "diet"]
   },
   {
     "name": "Cathedral City Minis Mature Cheddar Cheese 6x20g",
     "price": 210,
     "unit": "kg",
     "pricePerUnit": 1750,
-    "categories": ["cheese", "cheddar", "mature cheddar", "portion cheese", "dairy", "snacks", "cathedral city"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "portion cheese", "snacks", "cathedral city"]
   },
   {
     "name": "Tesco Large Melton Mowbray Pork Pie 440G",
@@ -3378,35 +3378,35 @@
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 57,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "apricot", "dairy", "petits filous"]
+    "categories": ["yogurt", "kids yogurt", "apricots", "petits filous"]
   },
   {
     "name": "Petits Filous Kids Strawberry & Raspberry Yoghurt Small Pots 6 x 47g",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 69,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "raspberry", "dairy", "petits filous"]
+    "categories": ["yogurt", "kids yogurt", "petits filous"]
   },
   {
     "name": "Jus-Rol Ready Rolled Shortcrust Pastry Sheet 320g",
     "price": 170,
     "unit": "kg",
     "pricePerUnit": 531,
-    "categories": ["baking", "pastry", "shortcrust pastry", "ready rolled", "jus-rol"]
+    "categories": ["pastry", "shortcrust pastry", "ready rolled", "jus-rol"]
   },
   {
     "name": "Creamfields Mild White Cheddar 400G",
     "price": 279,
     "unit": "kg",
     "pricePerUnit": 698,
-    "categories": ["cheese", "cheddar", "mild cheddar", "white cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "mild cheddar", "white cheddar"]
   },
   {
     "name": "Onken Mango & Passion Fruit Yogurt 450G",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 43,
-    "categories": ["yogurt", "mango", "passion fruit", "dairy", "onken"]
+    "categories": ["yogurt", "mango", "passion fruit", "onken"]
   },
   {
     "name": "Tesco Shallots Onions 400G",
@@ -3434,14 +3434,14 @@
     "price": 200,
     "unit": "litre",
     "pricePerUnit": 200,
-    "categories": ["milk alternatives", "almond milk", "dairy free", "plant based", "no sugar", "chilled"]
+    "categories": ["milk alternatives", "almond milk"]
   },
   {
     "name": "Quorn Vegan Smoky Ham Free Slice 100G",
     "price": 270,
     "unit": "100g",
     "pricePerUnit": 270,
-    "categories": ["vegetarian", "vegan", "meat alternatives", "ham alternative", "plant based", "quorn"]
+    "categories": ["meat alternatives", "ham alternative", "quorn"]
   },
   {
     "name": "Tesco Finest Aberdeen Angus Steak Mince 500G",
@@ -3455,7 +3455,7 @@
     "price": 85,
     "unit": "litre",
     "pricePerUnit": 85,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "unsweetened", "long life"]
+    "categories": ["milk alternatives", "soya milk"]
   },
   {
     "name": "Fresh & Naked Just Lambs Lettuce 60G",
@@ -3483,14 +3483,14 @@
     "price": 105,
     "unit": "100g",
     "pricePerUnit": 131,
-    "categories": ["meat", "chorizo", "spicy", "spanish", "cold cuts", "deli"]
+    "categories": ["meat", "chorizo", "spicy", "cold cuts", "deli"]
   },
   {
     "name": "Creamfields Mild Cheddar Slices 10 Pack 200g",
     "price": 139,
     "unit": "kg",
     "pricePerUnit": 695,
-    "categories": ["cheese", "cheddar", "mild cheddar", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheddar", "mild cheddar", "cheese slices"]
   },
   {
     "name": "Tesco 2 Beef Medallion Steaks 340G",
@@ -3504,14 +3504,14 @@
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1034,
-    "categories": ["fish", "fishcakes", "salmon", "spinach", "lemon", "seafood"]
+    "categories": ["fish", "fishcakes", "salmon", "spinach", "lemons", "seafood"]
   },
   {
     "name": "Tesco Finest Cooked Jumbo King Prawns 150G",
     "price": 425,
     "unit": "100g",
     "pricePerUnit": 283,
-    "categories": ["seafood", "prawns", "king prawns", "jumbo", "cooked", "ready to eat"]
+    "categories": ["seafood", "prawns", "king prawns", "cooked"]
   },
   {
     "name": "Tesco Chicken & Bacon Pasta Bake 400G",
@@ -3525,28 +3525,28 @@
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["cheese", "wensleydale", "fruit cheese", "apricots", "specialty cheese", "dairy"]
+    "categories": ["cheese", "wensleydale", "fruit cheese", "apricots", "specialty cheese"]
   },
   {
     "name": "Jus-Rol Pains Au Chocolat Dough 6 Pack 275G",
     "price": 275,
     "unit": "100g",
     "pricePerUnit": 100,
-    "categories": ["baking", "pastry", "pain au chocolat", "french", "breakfast", "jus-rol"]
+    "categories": ["pastry", "pain au chocolat", "french", "breakfast", "jus-rol"]
   },
   {
     "name": "Tesco Finest Free Range Bluebell Araucana Eggs 6 Pack",
     "price": 290,
     "unit": "each",
     "pricePerUnit": 48,
-    "categories": ["eggs", "free range", "specialty eggs", "araucana eggs", "bluebell", "protein"]
+    "categories": ["eggs", "free range", "specialty eggs", "araucana eggs", "bluebell"]
   },
   {
     "name": "Tesco Finest Gorgonzola Piccante 175G",
     "price": 325,
     "unit": "kg",
     "pricePerUnit": 1857,
-    "categories": ["cheese", "gorgonzola", "blue cheese", "dairy", "specialty cheese"]
+    "categories": ["cheese", "gorgonzola", "blue cheese", "specialty cheese"]
   },
   {
     "name": "Tesco Beef Meatballs 12 Pack 336g",
@@ -3560,35 +3560,35 @@
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1406,
-    "categories": ["cheese", "brie", "dairy", "soft cheese"]
+    "categories": ["cheese", "brie", "soft cheese"]
   },
   {
     "name": "Oykos Peach Luxury Greek Style Yoghurt Dessert 4x110g",
     "price": 220,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["yogurt", "greek yogurt", "peach", "dessert", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "dessert"]
   },
   {
     "name": "Tesco British Mild Cheddar Cheese 10 Slices, 250 G",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "cheddar", "mild cheddar", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheddar", "mild cheddar", "cheese slices"]
   },
   {
     "name": "Oykos Blueberry Luxury Greek Style Yoghurt Dessert 4x110g",
     "price": 220,
     "unit": "100g",
     "pricePerUnit": 48,
-    "categories": ["yogurt", "greek yogurt", "blueberry", "dessert", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "blueberry", "dessert"]
   },
   {
     "name": "Primula Original Cheese Tube 140G",
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 1429,
-    "categories": ["cheese", "spreadable cheese", "dairy", "primula"]
+    "categories": ["cheese", "spreadable cheese", "primula"]
   },
   {
     "name": "Tesco Finest Echalion Shallots 400G",
@@ -3602,7 +3602,7 @@
     "price": 175,
     "unit": "kg",
     "pricePerUnit": 875,
-    "categories": ["cheese", "paneer", "indian", "dairy", "vegetarian"]
+    "categories": ["cheese", "paneer"]
   },
   {
     "name": "Tesco Finest Unsmoked Wiltshire Cured Back Bacon 8 Pack 240G",
@@ -3623,7 +3623,7 @@
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 105,
-    "categories": ["milk", "whole milk", "filtered milk", "dairy"]
+    "categories": ["milk", "whole milk", "filtered milk"]
   },
   {
     "name": "Tesco 100% Pure Squeezed Clementine Juice 1 Litre",
@@ -3637,35 +3637,35 @@
     "price": 109,
     "unit": "100ml",
     "pricePerUnit": 36,
-    "categories": ["cream", "single cream", "dairy"]
+    "categories": ["cream", "single cream"]
   },
   {
     "name": "Aero Chocolate Mousse 4 X59g",
     "price": 200,
     "unit": "100g",
     "pricePerUnit": 85,
-    "categories": ["dessert", "chocolate", "mousse", "aero"]
+    "categories": ["dessert", "mousse", "aero"]
   },
   {
     "name": "Tesco Reduced Fat Sour Cream & Chive Dip 200G",
     "price": 99,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["dips", "sour cream", "chive", "reduced fat", "party food"]
+    "categories": ["dips", "sour cream", "chives", "party food"]
   },
   {
     "name": "Love Beets No Vinegar Beetroot Pouch 280g",
     "price": 130,
     "unit": "kg",
     "pricePerUnit": 464,
-    "categories": ["vegetables", "beetroot", "prepared vegetables", "no vinegar", "ready to eat"]
+    "categories": ["vegetables", "beetroot", "prepared vegetables", "no vinegar"]
   },
   {
     "name": "Tesco Garlic Baguette 205G",
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 49,
-    "categories": ["bread", "garlic bread", "baguette", "bakery", "frozen"]
+    "categories": ["bread", "garlic bread", "baguettes"]
   },
   {
     "name": "Tesco 12 Pork Sausages 681G",
@@ -3679,7 +3679,7 @@
     "price": 56,
     "unit": "kg",
     "pricePerUnit": 187,
-    "categories": ["vegetables", "beansprouts", "asian", "fresh produce"]
+    "categories": ["vegetables", "beansprouts", "fresh produce"]
   },
   {
     "name": "Tesco Finest Sirloin Steak 227G",
@@ -3700,14 +3700,14 @@
     "price": 85,
     "unit": "kg",
     "pricePerUnit": 170,
-    "categories": ["spread", "butter alternative", "dairy free"]
+    "categories": ["spreads", "butter alternative"]
   },
   {
     "name": "Tesco 10 Mild Cheese Slices 200G",
     "price": 99,
     "unit": "kg",
     "pricePerUnit": 495,
-    "categories": ["cheese", "cheddar", "mild cheddar", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheddar", "mild cheddar", "cheese slices"]
   },
   {
     "name": "Tesco Thin Cut Beef Steaks 395G",
@@ -3728,21 +3728,21 @@
     "price": 460,
     "unit": "kg",
     "pricePerUnit": 460,
-    "categories": ["spread", "butter alternative", "dairy free", "flora"]
+    "categories": ["spreads", "butter alternative", "flora"]
   },
   {
     "name": "Lurpak Slightly Salted Spreadable Blend of Butter and Rapeseed Oil 250g",
     "price": 350,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["spread", "butter blend", "slightly salted", "dairy", "lurpak"]
+    "categories": ["spreads", "butter blend", "slightly salted", "lurpak"]
   },
   {
     "name": "Muller Light Red Fruit Assorted Fat Free Yogurt 6X140g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 48,
-    "categories": ["yogurt", "red fruit", "fat free", "light", "dairy"]
+    "categories": ["yogurt", "red fruits", "fat free", "light"]
   },
   {
     "name": "Tesco Finest Cottage Pie 400G",
@@ -3763,14 +3763,14 @@
     "price": 245,
     "unit": "kg",
     "pricePerUnit": 1114,
-    "categories": ["cheese", "red leicester", "dairy"]
+    "categories": ["cheese", "red leicester"]
   },
   {
     "name": "Activia Peach No Added Sugar Fat Free Gut Health Yoghurt Multipack 4x115g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "peach", "no added sugar", "fat free", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "fat free", "activia"]
   },
   {
     "name": "Cecile's Cuisine 16 Cocktail Blinis 135G",
@@ -3784,14 +3784,14 @@
     "price": 540,
     "unit": "kg",
     "pricePerUnit": 982,
-    "categories": ["cheese", "cheddar", "mature cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar"]
   },
   {
     "name": "Tesco Fresh Lasagne Sheets 250G",
     "price": 185,
     "unit": "kg",
     "pricePerUnit": 740,
-    "categories": ["pasta", "fresh pasta", "lasagne", "sheets", "cooking ingredients"]
+    "categories": ["pasta", "fresh pasta", "lasagne", "sheets"]
   },
   {
     "name": "Richmond Thin Pork Sausages 12 Pack 340g",
@@ -3805,7 +3805,7 @@
     "price": 270,
     "unit": "kg",
     "pricePerUnit": 1080,
-    "categories": ["butter", "salted butter", "west country", "dairy"]
+    "categories": ["butter", "salted butter", "west country"]
   },
   {
     "name": "Tesco Finest All Rounder Potatoes 2Kg",
@@ -3819,14 +3819,14 @@
     "price": 175,
     "unit": "kg",
     "pricePerUnit": 2188,
-    "categories": ["cheese", "cheese snacks", "string cheese", "kids", "dairy"]
+    "categories": ["cheese", "cheese snacks", "string cheese", "kids"]
   },
   {
     "name": "Tesco Sliced Edam 250g",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "edam", "sliced cheese", "dairy", "dutch"]
+    "categories": ["cheese", "edam", "sliced cheese", "dutch"]
   },
   {
     "name": "Tesco 100% Pressed Apple & Mango Juice 1 Litre",
@@ -3854,7 +3854,7 @@
     "price": 190,
     "unit": "each",
     "pricePerUnit": 63,
-    "categories": ["fruit", "citrus", "lemons", "unwaxed", "organic", "fresh produce"]
+    "categories": ["fruit", "citrus", "lemons", "unwaxed", "fresh produce"]
   },
   {
     "name": "Tesco Beef Casserole & Dumplings 400G",
@@ -3868,28 +3868,28 @@
     "price": 145,
     "unit": "kg",
     "pricePerUnit": 290,
-    "categories": ["spread", "olive spread", "butter alternative", "dairy free"]
+    "categories": ["spreads", "olive spread", "butter alternative"]
   },
   {
     "name": "Alpro Oat No Sugar Chilled Dairy Free Drink 1L",
     "price": 200,
     "unit": "litre",
     "pricePerUnit": 200,
-    "categories": ["milk alternatives", "oat milk", "dairy free", "plant based", "no sugar", "chilled"]
+    "categories": ["milk alternatives", "oat milk"]
   },
   {
     "name": "Tesco Chicken Poppers 20 Pack 200g",
     "price": 215,
     "unit": "100g",
     "pricePerUnit": 108,
-    "categories": ["meat", "chicken", "chicken poppers", "frozen", "party food", "snacks"]
+    "categories": ["meat", "chicken", "chicken poppers", "party food", "snacks"]
   },
   {
     "name": "Muller Light Greek Style Lemon Yogurt 4X115g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "greek yogurt", "lemon", "light", "fat free", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "lemons", "light", "fat free"]
   },
   {
     "name": "Tesco Finest Raspberries 150G",
@@ -3903,14 +3903,14 @@
     "price": 85,
     "unit": "litre",
     "pricePerUnit": 150,
-    "categories": ["milk", "skimmed milk", "dairy", "refrigerated"]
+    "categories": ["milk", "skimmed milk"]
   },
   {
     "name": "Lindahls Kvarg - Raspberry 150g",
     "price": 125,
     "unit": "100g",
     "pricePerUnit": 83,
-    "categories": ["yogurt", "kvarg", "raspberry", "high protein", "dairy", "lindahls"]
+    "categories": ["yogurt", "kvarg", "lindahls"]
   },
   {
     "name": "Tesco Butterhead Lettuce",
@@ -3952,31 +3952,21 @@
     "price": 95,
     "unit": "100g",
     "pricePerUnit": 13,
-    "categories": ["yogurt", "fruit yogurt", "low fat", "dairy"]
+    "categories": ["yogurt", "fruit yogurt"]
   },
   {
     "name": "Activia Raspberry Chia Muesli Low Fat Breakfast Pot Topper Gut Health Yoghurt 165g",
     "price": 185,
     "unit": "100g",
     "pricePerUnit": 112,
-    "categories": [
-      "yogurt",
-      "breakfast pot",
-      "raspberry",
-      "chia",
-      "muesli",
-      "low fat",
-      "gut health",
-      "probiotic",
-      "activia"
-    ]
+    "categories": ["yogurt", "breakfast pot", "muesli", "activia"]
   },
   {
     "name": "Tesco Finest 14 Month Genuine Parma Ham 78G",
     "price": 390,
     "unit": "100g",
     "pricePerUnit": 500,
-    "categories": ["meat", "parma ham", "charcuterie", "aged"]
+    "categories": ["meat", "parma ham", "charcuterie"]
   },
   {
     "name": "Tesco Finest 12 Beef & Herb Meatballs 336G",
@@ -3990,21 +3980,21 @@
     "price": 240,
     "unit": "100g",
     "pricePerUnit": 133,
-    "categories": ["side dish", "yorkshire puddings", "frozen"]
+    "categories": ["side dish", "yorkshire puddings"]
   },
   {
     "name": "Arla Skyr Natural Icelandic Style Yogurt 450g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 56,
-    "categories": ["yogurt", "skyr", "icelandic", "high protein", "dairy", "arla"]
+    "categories": ["yogurt", "skyr", "icelandic", "arla"]
   },
   {
     "name": "Cathedral City 6 Slices Mature Cheddar Cheese 150 G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1700,
-    "categories": ["cheese", "cheddar", "mature cheddar", "cheese slices", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "cheese slices", "cathedral city"]
   },
   {
     "name": "Tesco Finest 12 Cumberland Chipolatas 375G",
@@ -4018,7 +4008,7 @@
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["soup", "chicken soup", "mushroom", "prepared food"]
+    "categories": ["soup", "chicken soup", "mushrooms", "prepared food"]
   },
   {
     "name": "Ms Mollys Toffee Layered Dessert 100G",
@@ -4032,7 +4022,7 @@
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 62,
-    "categories": ["quiche", "cheese", "onion", "savory pastry", "ready meals"]
+    "categories": ["quiche", "cheese", "onions", "savory pastry", "ready meals"]
   },
   {
     "name": "Tesco Ginger 100g",
@@ -4046,7 +4036,7 @@
     "price": 225,
     "unit": "each",
     "pricePerUnit": 225,
-    "categories": ["pies", "chicken pie", "mushroom", "pastry", "ready meals", "pukka"]
+    "categories": ["pies", "chicken pie", "mushrooms", "pastry", "ready meals", "pukka"]
   },
   {
     "name": "Tesco Pomegranate Seeds 80G",
@@ -4060,28 +4050,28 @@
     "price": 160,
     "unit": "kg",
     "pricePerUnit": 213,
-    "categories": ["vegetables", "onions", "brown onions", "organic", "fresh produce"]
+    "categories": ["vegetables", "onions", "brown onions", "fresh produce"]
   },
   {
     "name": "Tesco Finest 5% Aberdeen Angus Steak Mince 500G",
     "price": 620,
     "unit": "kg",
     "pricePerUnit": 1240,
-    "categories": ["meat", "beef", "mince", "aberdeen angus", "lean", "low fat"]
+    "categories": ["meat", "beef", "mince", "aberdeen angus", "lean"]
   },
   {
     "name": "Yeo Valley Natural Yogurt 150G",
     "price": 85,
     "unit": "100g",
     "pricePerUnit": 57,
-    "categories": ["yogurt", "natural yogurt", "dairy", "yeo valley"]
+    "categories": ["yogurt", "natural yogurt", "yeo valley"]
   },
   {
     "name": "Tesco Ready to Eat Conference Pears 4 Pack",
     "price": 230,
     "unit": "each",
     "pricePerUnit": 58,
-    "categories": ["fruit", "pears", "conference pears", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "pears", "conference pears", "fresh produce"]
   },
   {
     "name": "Tesco Mixed Vegetables 225G",
@@ -4095,7 +4085,7 @@
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 22,
-    "categories": ["yogurt", "natural yogurt", "dairy"]
+    "categories": ["yogurt", "natural yogurt"]
   },
   {
     "name": "Tesco Galia Melon Each",
@@ -4130,14 +4120,14 @@
     "price": 85,
     "unit": "each",
     "pricePerUnit": 42,
-    "categories": ["dessert", "pastry", "egg custard", "tarts", "bakery", "sweet treats"]
+    "categories": ["dessert", "pastry", "egg custard", "tarts", "sweet treats"]
   },
   {
     "name": "Growers Harvest Orange Juice Drink No Added Sugar 1Litre",
     "price": 95,
     "unit": "100ml",
     "pricePerUnit": 10,
-    "categories": ["juice", "orange juice", "drinks", "no added sugar"]
+    "categories": ["juice", "orange juice", "drinks"]
   },
   {
     "name": "Tesco Corn On The Cob Twinpack",
@@ -4151,7 +4141,7 @@
     "price": 345,
     "unit": "kg",
     "pricePerUnit": 1150,
-    "categories": ["cheese", "cheddar", "vintage cheddar", "english", "dairy"]
+    "categories": ["cheese", "cheddar", "vintage cheddar", "english"]
   },
   {
     "name": "Heck Chicken 10 Italia Sausages 340G",
@@ -4165,7 +4155,7 @@
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 788,
-    "categories": ["cheese", "cheddar", "mature cheddar", "reduced fat", "dairy", "diet"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "diet"]
   },
   {
     "name": "Tesco Spaghetti Carbonara 400G",
@@ -4200,21 +4190,21 @@
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 67,
-    "categories": ["yogurt", "lemon curd", "dessert", "dairy"]
+    "categories": ["yogurt", "dessert"]
   },
   {
     "name": "Frubes Strawberry Kids Yoghurt Tubes Multipack 9x37g",
     "price": 225,
     "unit": "100g",
     "pricePerUnit": 68,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "dairy", "frubes"]
+    "categories": ["yogurt", "kids yogurt", "frubes"]
   },
   {
     "name": "Cheestrings Twisted Cheese Snacks 8Pk 160G",
     "price": 249,
     "unit": "kg",
     "pricePerUnit": 1556,
-    "categories": ["cheese", "cheese snacks", "twisted cheese", "kids", "dairy"]
+    "categories": ["cheese", "cheese snacks", "twisted cheese", "kids"]
   },
   {
     "name": "Tesco Cottage Pie 400G",
@@ -4228,28 +4218,28 @@
     "price": 155,
     "unit": "litre",
     "pricePerUnit": 155,
-    "categories": ["milk", "whole milk", "filtered milk", "dairy", "cravendale"]
+    "categories": ["milk", "whole milk", "filtered milk", "cravendale"]
   },
   {
     "name": "Alpro Oat Original Long Life Dairy Free Drink 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "oat milk", "dairy free", "plant based", "long life"]
+    "categories": ["milk alternatives", "oat milk"]
   },
   {
     "name": "Jus-Rol Puff Block 500G",
     "price": 160,
     "unit": "kg",
     "pricePerUnit": 320,
-    "categories": ["baking", "pastry", "puff pastry", "jus-rol"]
+    "categories": ["pastry", "puff pastry", "jus-rol"]
   },
   {
     "name": "Tesco Belgian Chocolate Eclairs 4 Pack",
     "price": 185,
     "unit": "each",
     "pricePerUnit": 46,
-    "categories": ["dessert", "pastry", "eclairs", "chocolate", "bakery", "sweet treats"]
+    "categories": ["dessert", "pastry", "eclairs", "sweet treats"]
   },
   {
     "name": "Tesco Fresh Tagliatelle Nests 300g",
@@ -4284,49 +4274,49 @@
     "price": 125,
     "unit": "100g",
     "pricePerUnit": 83,
-    "categories": ["yogurt", "kvarg", "vanilla", "high protein", "dairy", "lindahls"]
+    "categories": ["yogurt", "kvarg", "lindahls"]
   },
   {
     "name": "Arla LactoFREE Mature Cheddar Cheese 200g",
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1125,
-    "categories": ["cheese", "cheddar", "mature cheddar", "lactose free", "dairy", "arla"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "lactose free", "arla"]
   },
   {
     "name": "Tesco Boneless Salmon Fillet 130G",
     "price": 250,
     "unit": "kg",
     "pricePerUnit": 1923,
-    "categories": ["fish", "salmon", "boneless", "seafood", "fillet"]
+    "categories": ["fish", "salmon", "boneless", "seafood", "fillets"]
   },
   {
     "name": "Tesco Buttery Spread 500G",
     "price": 125,
     "unit": "kg",
     "pricePerUnit": 250,
-    "categories": ["spread", "butter", "buttery spread", "dairy"]
+    "categories": ["spreads", "butter", "buttery spread"]
   },
   {
     "name": "Tesco Finest Mature Blue Stilton 180G",
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1667,
-    "categories": ["cheese", "blue cheese", "stilton", "mature", "dairy"]
+    "categories": ["cheese", "blue cheese", "stilton", "mature"]
   },
   {
     "name": "Tesco 0% Fat Greek Style Yogurt 1Kg",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 20,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy", "diet"]
+    "categories": ["yogurt", "greek yogurt", "fat free", "diet"]
   },
   {
     "name": "Tesco Organic Broccoli 335G",
     "price": 145,
     "unit": "kg",
     "pricePerUnit": 433,
-    "categories": ["vegetables", "broccoli", "organic", "fresh produce"]
+    "categories": ["vegetables", "broccoli", "fresh produce"]
   },
   {
     "name": "Tesco British Pastrami Slices 100g",
@@ -4340,14 +4330,14 @@
     "price": 210,
     "unit": "kg",
     "pricePerUnit": 700,
-    "categories": ["vegetables", "sweet potato", "fries", "frozen", "side dish"]
+    "categories": ["vegetables", "sweet potato", "fries", "side dish"]
   },
   {
     "name": "Tesco Spanish Chorizo Sausage Slices 150G",
     "price": 124,
     "unit": "100g",
     "pricePerUnit": 83,
-    "categories": ["meat", "chorizo", "spanish", "sliced", "cold cuts", "deli"]
+    "categories": ["meat", "chorizo", "sliced", "cold cuts", "deli"]
   },
   {
     "name": "Tesco Blackberries 150G",
@@ -4368,14 +4358,14 @@
     "price": 65,
     "unit": "100g",
     "pricePerUnit": 52,
-    "categories": ["pizza", "cheese", "ham", "frozen", "ready meals"]
+    "categories": ["pizza", "cheese", "ham", "ready meals"]
   },
   {
     "name": "Tesco 2 Breaded Chunky Cod Fillets 350G",
     "price": 349,
     "unit": "kg",
     "pricePerUnit": 997,
-    "categories": ["fish", "cod", "breaded fish", "seafood", "frozen"]
+    "categories": ["fish", "cod", "breaded fish", "seafood"]
   },
   {
     "name": "Tesco Large Pork Shoulder Joint",
@@ -4389,35 +4379,35 @@
     "price": 360,
     "unit": "kg",
     "pricePerUnit": 1440,
-    "categories": ["nuts", "walnuts", "baking", "snacks"]
+    "categories": ["nuts", "walnuts", "snacks"]
   },
   {
     "name": "Anchor Spreadable Blend of Butter and Rapeseed Oil 750g",
     "price": 750,
     "unit": "kg",
     "pricePerUnit": 1000,
-    "categories": ["spread", "butter blend", "dairy", "anchor"]
+    "categories": ["spreads", "butter blend", "anchor"]
   },
   {
     "name": "Alpro Soya No Sugar Long Life Dairy Free Drink 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "no sugar", "long life"]
+    "categories": ["milk alternatives", "soya milk"]
   },
   {
     "name": "Actimel Strawberry Immunity Live Yoghurt Drink Multipack 12X100g",
     "price": 450,
     "unit": "100g",
     "pricePerUnit": 38,
-    "categories": ["yogurt drink", "strawberry", "probiotic", "dairy", "actimel", "immunity"]
+    "categories": ["yogurt drink", "actimel", "immunity"]
   },
   {
     "name": "Muller Corner Red Fruits & Blackberry Yogurts 6 X 136G",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 49,
-    "categories": ["yogurt", "fruit yogurt", "red fruits", "blackberry", "dairy"]
+    "categories": ["yogurt", "fruit yogurt", "red fruits", "blackberry"]
   },
   {
     "name": "Tesco Finest Chicken & Pancetta Bake 400G",
@@ -4431,14 +4421,14 @@
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "vanilla", "no added sugar", "fat free", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "fat free", "activia"]
   },
   {
     "name": "Almond Breeze Unsweetened Longlife Drink Alternative 1 Litre",
     "price": 190,
     "unit": "litre",
     "pricePerUnit": 190,
-    "categories": ["milk alternatives", "almond milk", "dairy free", "plant based", "unsweetened", "long life"]
+    "categories": ["milk alternatives", "almond milk"]
   },
   {
     "name": "Tesco Italian Unsmoked Pancetta 2 X65g",
@@ -4452,21 +4442,21 @@
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "cheddar", "mature cheddar", "reduced fat", "cheese slices", "dairy", "diet"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "cheese slices", "diet"]
   },
   {
     "name": "Clover Spread 1Kg",
     "price": 430,
     "unit": "kg",
     "pricePerUnit": 430,
-    "categories": ["spread", "butter alternative", "clover"]
+    "categories": ["spreads", "butter alternative", "clover"]
   },
   {
     "name": "Tesco Finest Black Cherry Yogurt 150G",
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 67,
-    "categories": ["yogurt", "black cherry", "dessert", "dairy"]
+    "categories": ["yogurt", "black cherry", "dessert"]
   },
   {
     "name": "Tesco Walnuts 200G",
@@ -4494,7 +4484,7 @@
     "price": 125,
     "unit": "100g",
     "pricePerUnit": 83,
-    "categories": ["yogurt", "kvarg", "white chocolate", "high protein", "dairy", "lindahls"]
+    "categories": ["yogurt", "kvarg", "white chocolate", "lindahls"]
   },
   {
     "name": "Tesco Finest Sweet Mini Peppers 220G",
@@ -4508,21 +4498,21 @@
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 1000,
-    "categories": ["cheese", "cheshire", "white cheshire", "dairy"]
+    "categories": ["cheese", "cheshire", "white cheshire"]
   },
   {
     "name": "Seriously Spreadable Original Cheese Spread 125g",
     "price": 147,
     "unit": "kg",
     "pricePerUnit": 1176,
-    "categories": ["cheese", "cheese spread", "dairy"]
+    "categories": ["cheese", "cheese spread"]
   },
   {
     "name": "Tesco Ripe & Ready Avocado",
     "price": 75,
     "unit": "each",
     "pricePerUnit": 75,
-    "categories": ["fruit", "avocado", "ripe", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "avocados", "ripe", "fresh produce"]
   },
   {
     "name": "Tesco 12 Pork Chipolatas Chipolatas 375G",
@@ -4543,7 +4533,7 @@
     "price": 199,
     "unit": "100g",
     "pricePerUnit": 133,
-    "categories": ["seafood", "prawns", "coldwater prawns", "cooked", "peeled", "ready to eat"]
+    "categories": ["seafood", "prawns", "coldwater prawns", "cooked", "peeled"]
   },
   {
     "name": "Tesco Beef Fillet Steak 170G",
@@ -4557,21 +4547,21 @@
     "price": 600,
     "unit": "100g",
     "pricePerUnit": 124,
-    "categories": ["meat", "chicken", "chicken breast", "cooked chicken", "ready to eat"]
+    "categories": ["meat", "chicken", "chicken breast", "cooked chicken"]
   },
   {
     "name": "Arla Lactofree Semi Skimmed Long Life Milk Drink 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk", "lactose free", "semi skimmed milk", "long life", "dairy alternatives", "arla"]
+    "categories": ["milk", "lactose free", "semi skimmed milk", "dairy alternatives", "arla"]
   },
   {
     "name": "Tesco Finest Sweet Potato Coconut & Chilli Soup 600G",
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["soup", "sweet potato", "coconut", "chilli", "prepared food"]
+    "categories": ["soup"]
   },
   {
     "name": "Tesco Mixed Nuts 200G",
@@ -4585,7 +4575,7 @@
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 788,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "reduced fat", "dairy", "diet"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "diet"]
   },
   {
     "name": "New Covent Garden Soup Co Classic Chicken Soup 560G",
@@ -4606,21 +4596,21 @@
     "price": 200,
     "unit": "100g",
     "pricePerUnit": 57,
-    "categories": ["yogurt", "kefir", "natural yogurt", "organic", "dairy", "gut health", "yeo valley"]
+    "categories": ["yogurt", "kefir", "natural yogurt", "yeo valley"]
   },
   {
     "name": "Tesco Tomato & Basil Sauce 350G",
     "price": 190,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["cooking sauces", "pasta sauce", "tomato", "basil"]
+    "categories": ["cooking sauces", "pasta sauce", "basil"]
   },
   {
     "name": "Alpro Soya Chilled Drink 1 Litre",
     "price": 200,
     "unit": "litre",
     "pricePerUnit": 200,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "chilled"]
+    "categories": ["milk alternatives", "soya milk"]
   },
   {
     "name": "Tesco Melton Mowbray Pork Pie 145g",
@@ -4634,70 +4624,70 @@
     "price": 90,
     "unit": "100g",
     "pricePerUnit": 56,
-    "categories": ["yogurt", "toffee", "light", "fat free", "dairy"]
+    "categories": ["yogurt", "toffee", "light", "fat free"]
   },
   {
     "name": "Tesco Organic Free Range Whole Milk 1.136L, 2 Pint",
     "price": 185,
     "unit": "litre",
     "pricePerUnit": 163,
-    "categories": ["milk", "whole milk", "organic", "free range", "dairy", "refrigerated"]
+    "categories": ["milk", "whole milk", "free range"]
   },
   {
     "name": "Tesco Finest Gruyere AOP Reserve Cheese 195g",
     "price": 445,
     "unit": "kg",
     "pricePerUnit": 2282,
-    "categories": ["cheese", "gruyere", "swiss", "aop", "dairy"]
+    "categories": ["cheese", "gruyere"]
   },
   {
     "name": "Castello Pineapple & Almond Cream Cheese Ring 125g",
     "price": 230,
     "unit": "kg",
     "pricePerUnit": 1840,
-    "categories": ["cheese", "cream cheese", "pineapple", "almond", "specialty cheese", "dairy"]
+    "categories": ["cheese", "cream cheese", "pineapple", "almonds", "specialty cheese"]
   },
   {
     "name": "Tesco Greek Style Yogurt with Honey 450g",
     "price": 160,
     "unit": "100g",
     "pricePerUnit": 36,
-    "categories": ["yogurt", "greek yogurt", "honey", "dairy", "dessert"]
+    "categories": ["yogurt", "greek yogurt", "honey", "dessert"]
   },
   {
     "name": "Tesco Ripen At Home Avocados 3Pack",
     "price": 190,
     "unit": "each",
     "pricePerUnit": 63,
-    "categories": ["fruit", "avocado", "ripen at home", "fresh produce"]
+    "categories": ["fruit", "avocados", "ripen at home", "fresh produce"]
   },
   {
     "name": "Tesco Sausage & Ham Fresh Tortelloni 300g",
     "price": 169,
     "unit": "kg",
     "pricePerUnit": 563,
-    "categories": ["pasta", "tortelloni", "fresh pasta", "sausage", "ham"]
+    "categories": ["pasta", "tortelloni", "fresh pasta", "sausages", "ham"]
   },
   {
     "name": "Wildlife Choobs Strawberry Kids Yoghurt Tubes 6x37g",
     "price": 120,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "dairy"]
+    "categories": ["yogurt", "kids yogurt"]
   },
   {
     "name": "innocent Kids Smoothies Strawberries, Raspberries & Apples 4 x 150ml",
     "price": 360,
     "unit": "100ml",
     "pricePerUnit": 60,
-    "categories": ["smoothies", "kids drinks", "strawberry", "raspberry", "apple", "fruit drinks", "innocent"]
+    "categories": ["smoothies", "kids drinks", "fruit drinks"]
   },
   {
     "name": "Creamfields Grated Grana Padano 100G",
     "price": 165,
     "unit": "kg",
     "pricePerUnit": 1650,
-    "categories": ["cheese", "grana padano", "grated cheese", "dairy"]
+    "categories": ["cheese", "grana padano", "grated cheese"]
   },
   {
     "name": "Tesco 100% Pure Breakfast Juice 1L",
@@ -4711,7 +4701,7 @@
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1364,
-    "categories": ["cheese", "cream cheese", "soft cheese", "lightest", "low fat", "philadelphia", "dairy"]
+    "categories": ["cheese", "cream cheese", "soft cheese", "lightest", "philadelphia"]
   },
   {
     "name": "Tesco Flat Nectarines Minimum 4 Pack",
@@ -4739,21 +4729,21 @@
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "long life"]
+    "categories": ["milk alternatives", "soya milk"]
   },
   {
     "name": "Tesco Unsmoked Lardons 200G",
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["meat", "bacon", "lardons", "unsmoked bacon", "cooking ingredients"]
+    "categories": ["meat", "bacon", "lardons", "unsmoked bacon"]
   },
   {
     "name": "Actimel Immune Support Multifruit Yogurt Drink 12 x 100g",
     "price": 450,
     "unit": "100g",
     "pricePerUnit": 38,
-    "categories": ["yogurt drink", "multifruit", "probiotic", "dairy", "actimel", "immunity"]
+    "categories": ["yogurt drink", "multifruit", "actimel", "immunity"]
   },
   {
     "name": "Tesco Finest Medjool Dates 200G",
@@ -4767,14 +4757,14 @@
     "price": 215,
     "unit": "kg",
     "pricePerUnit": 430,
-    "categories": ["spread", "butter alternative", "dairy free", "vegan", "plant based"]
+    "categories": ["spreads", "butter alternative"]
   },
   {
     "name": "Large Braeburn Apples Loose Class 1",
     "price": 55,
     "unit": "kg",
     "pricePerUnit": 275,
-    "categories": ["fruit", "apples", "braeburn apples", "fresh produce", "loose"]
+    "categories": ["fruit", "apples", "braeburn apples", "fresh produce"]
   },
   {
     "name": "Arla LactoFREE Skimmed Milk Drink 1L",
@@ -4795,7 +4785,7 @@
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 118,
-    "categories": ["bread", "garlic bread", "ciabatta", "bakery"]
+    "categories": ["bread", "garlic bread", "ciabatta"]
   },
   {
     "name": "T, Sweet & Sour Chicken & Egg Fried Rice 400G",
@@ -4809,14 +4799,14 @@
     "price": 375,
     "unit": "100g",
     "pricePerUnit": 47,
-    "categories": ["yogurt drink", "strawberry", "probiotic", "dairy", "actimel", "immunity"]
+    "categories": ["yogurt drink", "actimel", "immunity"]
   },
   {
     "name": "Cathedral City Grated Mature Cheddar Cheese 180 G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1417,
-    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese", "dairy", "cathedral city"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese", "cathedral city"]
   },
   {
     "name": "Tesco Finest British 12 Pork & Honey Chipolatas 375G",
@@ -4830,21 +4820,21 @@
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "cheddar", "mild cheddar", "grated cheese", "dairy"]
+    "categories": ["cheese", "cheddar", "mild cheddar", "grated cheese"]
   },
   {
     "name": "Dairylea Cheese Spread 145G",
     "price": 195,
     "unit": "kg",
     "pricePerUnit": 1345,
-    "categories": ["cheese", "cheese spread", "dairy"]
+    "categories": ["cheese", "cheese spread"]
   },
   {
     "name": "Dairylea Cheese Spread Triangles 8 pack 8x15.6G",
     "price": 175,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["cheese", "cheese spread", "triangles", "dairy"]
+    "categories": ["cheese", "cheese spread", "triangles"]
   },
   {
     "name": "Tesco Cheese Sauce 350G",
@@ -4858,28 +4848,28 @@
     "price": 230,
     "unit": "kg",
     "pricePerUnit": 1533,
-    "categories": ["cheese", "smoked cheese", "beechwood", "dairy", "specialty cheese"]
+    "categories": ["cheese", "smoked cheese", "beechwood", "specialty cheese"]
   },
   {
     "name": "Onken Cherry Yogurt 450G",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 43,
-    "categories": ["yogurt", "cherry", "fruit yogurt", "dairy", "onken"]
+    "categories": ["yogurt", "cherry", "fruit yogurt", "onken"]
   },
   {
     "name": "Tesco Penne 300G",
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 467,
-    "categories": ["pasta", "penne", "dried pasta", "pantry"]
+    "categories": ["pasta", "penne", "dried pasta"]
   },
   {
     "name": "Tesco Sliced Emmental 250g",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "emmental", "swiss", "sliced cheese", "dairy"]
+    "categories": ["cheese", "emmental", "sliced cheese"]
   },
   {
     "name": "Tesco Wafer Thin Brunswick Ham 125G",
@@ -4893,21 +4883,21 @@
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 400,
-    "categories": ["spread", "baking spread", "dairy free", "stork"]
+    "categories": ["spreads", "baking spread", "stork"]
   },
   {
     "name": "Fridge Raiders Southern Style Chicken Bites 3X22.5G",
     "price": 170,
     "unit": "100g",
     "pricePerUnit": 252,
-    "categories": ["meat snacks", "chicken", "southern style", "protein snacks", "on the go"]
+    "categories": ["meat snacks", "chicken", "southern style", "protein snacks"]
   },
   {
     "name": "Tesco 0% Fat Natural Yogurt 500G",
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 22,
-    "categories": ["yogurt", "natural yogurt", "fat free", "dairy", "diet"]
+    "categories": ["yogurt", "natural yogurt", "fat free", "diet"]
   },
   {
     "name": "Eastmans Cheese & Bacon Quiche 400G",
@@ -4928,7 +4918,7 @@
     "price": 95,
     "unit": "100ml",
     "pricePerUnit": 10,
-    "categories": ["juice", "apple juice", "drinks", "no added sugar"]
+    "categories": ["juice", "apple juice", "drinks"]
   },
   {
     "name": "Tesco Tender Vegetable Medley 160G",
@@ -4956,14 +4946,14 @@
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 1260,
-    "categories": ["butter", "unsalted butter", "organic", "dairy"]
+    "categories": ["butter", "unsalted butter"]
   },
   {
     "name": "Flora Lighter Spread With Natural Ingredients 1KG",
     "price": 460,
     "unit": "kg",
     "pricePerUnit": 460,
-    "categories": ["spread", "butter alternative", "lighter", "reduced fat", "flora"]
+    "categories": ["spreads", "butter alternative", "lighter", "flora"]
   },
   {
     "name": "Tesco Finest Diced Beef 400G",
@@ -4977,28 +4967,28 @@
     "price": 345,
     "unit": "kg",
     "pricePerUnit": 986,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "english", "dairy"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "english"]
   },
   {
     "name": "Tesco Finest Beef Dripping Gravy 500G",
     "price": 325,
     "unit": "100g",
     "pricePerUnit": 65,
-    "categories": ["gravy", "beef gravy", "beef dripping", "sauce"]
+    "categories": ["gravy", "beef gravy", "beef dripping", "sauces"]
   },
   {
     "name": "Big & Free Large White Free Range Eggs 10 Pack",
     "price": 335,
     "unit": "each",
     "pricePerUnit": 34,
-    "categories": ["eggs", "free range", "large eggs", "white eggs", "protein"]
+    "categories": ["eggs", "free range", "large eggs", "white eggs"]
   },
   {
     "name": "Tesco Finest Roast Chicken Gravy 500G",
     "price": 325,
     "unit": "100g",
     "pricePerUnit": 65,
-    "categories": ["gravy", "chicken gravy", "sauce"]
+    "categories": ["gravy", "chicken gravy", "sauces"]
   },
   {
     "name": "Tesco Cashews 300G",
@@ -5012,21 +5002,21 @@
     "price": 210,
     "unit": "kg",
     "pricePerUnit": 840,
-    "categories": ["baking", "pastry", "filo pastry", "ready rolled", "greek"]
+    "categories": ["pastry", "filo pastry", "ready rolled", "greek"]
   },
   {
     "name": "Philadelphia Light Low Fat Soft Cream Cheese 280G",
     "price": 325,
     "unit": "kg",
     "pricePerUnit": 1161,
-    "categories": ["cheese", "cream cheese", "soft cheese", "light", "low fat", "philadelphia", "dairy"]
+    "categories": ["cheese", "cream cheese", "soft cheese", "light", "philadelphia"]
   },
   {
     "name": "Dairylea Cheese Spread 270G",
     "price": 295,
     "unit": "kg",
     "pricePerUnit": 1093,
-    "categories": ["cheese", "cheese spread", "dairy"]
+    "categories": ["cheese", "cheese spread"]
   },
   {
     "name": "Tesco Soft Apricots 250G",
@@ -5047,63 +5037,63 @@
     "price": 220,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["yogurt", "greek yogurt", "dessert", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "dessert"]
   },
   {
     "name": "Alpro Soya No Sugar Chilled Dairy Free Drink 1L",
     "price": 200,
     "unit": "litre",
     "pricePerUnit": 200,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "no sugar", "chilled"]
+    "categories": ["milk alternatives", "soya milk"]
   },
   {
     "name": "Tesco Spanish Inspired Selection 120G",
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 250,
-    "categories": ["meat", "charcuterie", "spanish", "cold cuts", "deli", "party food"]
+    "categories": ["meat", "charcuterie", "cold cuts", "deli", "party food"]
   },
   {
     "name": "Tesco Organic Cherry Tomatoes On The Vine 200g",
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 1000,
-    "categories": ["vegetables", "tomatoes", "cherry tomatoes", "organic", "vine tomatoes", "fresh produce"]
+    "categories": ["vegetables", "tomatoes", "cherry tomatoes", "vine tomatoes", "fresh produce"]
   },
   {
     "name": "Tesco Grated Red Leicester 250 G",
     "price": 255,
     "unit": "kg",
     "pricePerUnit": 1020,
-    "categories": ["cheese", "red leicester", "grated cheese", "dairy"]
+    "categories": ["cheese", "red leicester", "grated cheese"]
   },
   {
     "name": "Boursin Garlic & Herb Cheese 6 Pack, 96 G",
     "price": 250,
     "unit": "kg",
     "pricePerUnit": 2604,
-    "categories": ["cheese", "garlic cheese", "herb cheese", "soft cheese", "boursin", "dairy"]
+    "categories": ["cheese", "garlic cheese", "herb cheese", "soft cheese", "boursin"]
   },
   {
     "name": "Lindahls Kvarg Stracciatella Pot 150G",
     "price": 125,
     "unit": "100g",
     "pricePerUnit": 83,
-    "categories": ["yogurt", "kvarg", "stracciatella", "high protein", "dairy", "lindahls"]
+    "categories": ["yogurt", "kvarg", "stracciatella", "lindahls"]
   },
   {
     "name": "Tesco Buttery Spread 1Kg",
     "price": 190,
     "unit": "kg",
     "pricePerUnit": 190,
-    "categories": ["spread", "butter", "buttery spread", "dairy"]
+    "categories": ["spreads", "butter", "buttery spread"]
   },
   {
     "name": "Tesco Pork & Pickle Pies 6 Pack 300g",
     "price": 199,
     "unit": "100g",
     "pricePerUnit": 66,
-    "categories": ["pork pies", "pickle", "savory pastry", "snacks"]
+    "categories": ["pork pies", "pickles", "savory pastry", "snacks"]
   },
   {
     "name": "Tesco Wafer Thin Roast Chicken Slices 125g",
@@ -5145,14 +5135,14 @@
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 48,
-    "categories": ["yogurt", "light yogurt", "caramel", "vanilla", "orange", "fat free", "dairy"]
+    "categories": ["yogurt", "light yogurt", "caramel", "fat free"]
   },
   {
     "name": "Tesco Finest Wild Sage & Buttered Onion Stuffing 225G",
     "price": 330,
     "unit": "kg",
     "pricePerUnit": 1467,
-    "categories": ["stuffing", "sage", "onion", "side dish"]
+    "categories": ["stuffing", "sage", "onions", "side dish"]
   },
   {
     "name": "Tesco Spaghetti Bolognese 400G",
@@ -5173,7 +5163,7 @@
     "price": 260,
     "unit": "100g",
     "pricePerUnit": 65,
-    "categories": ["yogurt", "greek yogurt", "honey", "dairy", "yeo valley"]
+    "categories": ["yogurt", "greek yogurt", "honey", "yeo valley"]
   },
   {
     "name": "Tesco Potato Gnocchi 400g",
@@ -5194,70 +5184,70 @@
     "price": 110,
     "unit": "100g",
     "pricePerUnit": 110,
-    "categories": ["dessert", "chocolate", "mousse", "dairy", "belgian"]
+    "categories": ["dessert", "mousse", "belgian"]
   },
   {
     "name": "Tesco Sunblush Tomato & Garlic Flatbread 235 G",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 83,
-    "categories": ["bread", "flatbread", "tomato", "garlic", "bakery"]
+    "categories": ["bread", "flatbread", "garlic"]
   },
   {
     "name": "St Helen's Fresh Semi Skimmed Goats Milk 1 Litre",
     "price": 215,
     "unit": "litre",
     "pricePerUnit": 215,
-    "categories": ["milk", "goats milk", "semi skimmed milk", "dairy", "alternative milk"]
+    "categories": ["milk", "goats milk", "semi skimmed milk", "alternative milk"]
   },
   {
     "name": "The Tofoo Co Naked Tofu 280G",
     "price": 230,
     "unit": "kg",
     "pricePerUnit": 821,
-    "categories": ["vegetarian", "vegan", "tofu", "plant protein", "plant based"]
+    "categories": ["tofu", "plant protein"]
   },
   {
     "name": "The Collective Suckies Strawberry Kids Yoghurt Pouch 90g",
     "price": 95,
     "unit": "100g",
     "pricePerUnit": 106,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "dairy", "pouch", "on the go"]
+    "categories": ["yogurt", "kids yogurt"]
   },
   {
     "name": "Stork Original Baking Spread 1Kg",
     "price": 350,
     "unit": "kg",
     "pricePerUnit": 350,
-    "categories": ["spread", "baking spread", "dairy free", "stork"]
+    "categories": ["spreads", "baking spread", "stork"]
   },
   {
     "name": "Yollies Strawberry Yogurt 4 X25g",
     "price": 175,
     "unit": "100g",
     "pricePerUnit": 175,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "dairy", "lollies"]
+    "categories": ["yogurt", "kids yogurt", "lollies"]
   },
   {
     "name": "Yeo Valley Organic Natural Yogurt 450G",
     "price": 200,
     "unit": "100g",
     "pricePerUnit": 44,
-    "categories": ["yogurt", "natural yogurt", "organic", "dairy", "yeo valley"]
+    "categories": ["yogurt", "natural yogurt", "yeo valley"]
   },
   {
     "name": "Munch Bunch Double Up Strawberry Raspberry Kids Yoghurt Pots 4x85g",
     "price": 180,
     "unit": "100g",
     "pricePerUnit": 53,
-    "categories": ["yogurt", "kids yogurt", "strawberry", "raspberry", "dairy", "munch bunch"]
+    "categories": ["yogurt", "kids yogurt", "munch bunch"]
   },
   {
     "name": "Yazoo Chocolate Milk Drink 400ml",
     "price": 150,
     "unit": "100ml",
     "pricePerUnit": 38,
-    "categories": ["milk drink", "flavored milk", "chocolate", "dairy", "yazoo"]
+    "categories": ["milk drink", "flavored milk", "yazoo"]
   },
   {
     "name": "Billy Bear Slices 100G",
@@ -5271,7 +5261,7 @@
     "price": 275,
     "unit": "100g",
     "pricePerUnit": 275,
-    "categories": ["seafood", "salmon", "smoked salmon", "canapes", "party food", "ready to eat"]
+    "categories": ["seafood", "salmon", "smoked salmon", "canapes", "party food"]
   },
   {
     "name": "Woodside Farms Pork Belly Slices 500G",
@@ -5292,14 +5282,14 @@
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1364,
-    "categories": ["cheese", "cream cheese", "soft cheese", "garlic", "herbs", "dairy", "philadelphia"]
+    "categories": ["cheese", "cream cheese", "soft cheese", "garlic", "herbs", "philadelphia"]
   },
   {
     "name": "Tesco Simple Salad With Sour Cream And Chive 165G",
     "price": 120,
     "unit": "100g",
     "pricePerUnit": 73,
-    "categories": ["salad", "prepared salad", "sour cream", "chive", "ready to eat"]
+    "categories": ["salad", "prepared salad", "sour cream", "chives"]
   },
   {
     "name": "Tesco Runner Beans 180G",
@@ -5320,21 +5310,21 @@
     "price": 75,
     "unit": "kg",
     "pricePerUnit": 300,
-    "categories": ["vegetables", "beetroot", "cooked vegetables", "ready to eat"]
+    "categories": ["vegetables", "beetroot", "cooked vegetables"]
   },
   {
     "name": "Creamfields Grana Padano Wedge 175G",
     "price": 214,
     "unit": "kg",
     "pricePerUnit": 1223,
-    "categories": ["cheese", "grana padano", "dairy"]
+    "categories": ["cheese", "grana padano"]
   },
   {
     "name": "Tesco 8 Reduced Fat Pork Sausages 454G",
     "price": 179,
     "unit": "kg",
     "pricePerUnit": 394,
-    "categories": ["meat", "sausages", "pork sausages", "reduced fat", "diet"]
+    "categories": ["meat", "sausages", "pork sausages", "diet"]
   },
   {
     "name": "Tesco Plums 400G",
@@ -5369,28 +5359,28 @@
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 1260,
-    "categories": ["butter", "salted butter", "organic", "dairy"]
+    "categories": ["butter", "salted butter"]
   },
   {
     "name": "Activia Strawberry & Red Fruit Fat Free Gut Health Yoghurt Multipack 8x115g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 44,
-    "categories": ["yogurt", "strawberry", "red fruit", "fat free", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "red fruits", "fat free", "activia"]
   },
   {
     "name": "Tesco Finest Ham Hock, Leek & Gratin 400G",
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1188,
-    "categories": ["ready meals", "ham", "leek", "gratin", "prepared food"]
+    "categories": ["ready meals", "ham", "leeks", "gratin", "prepared food"]
   },
   {
     "name": "Benecol Buttery Spread 500G",
     "price": 450,
     "unit": "kg",
     "pricePerUnit": 900,
-    "categories": ["spread", "butter alternative", "benecol"]
+    "categories": ["spreads", "butter alternative", "benecol"]
   },
   {
     "name": "Tesco 2 Boneless Cod Fillets 280G",
@@ -5411,35 +5401,35 @@
     "price": 275,
     "unit": "100g",
     "pricePerUnit": 162,
-    "categories": ["seafood", "prawns", "prawn cocktail", "ready to eat", "party food"]
+    "categories": ["seafood", "prawns", "prawn cocktail", "party food"]
   },
   {
     "name": "Tesco Finest Garlic & Extra Virgin Olive Oil Flatbread 200G",
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 150,
-    "categories": ["bread", "flatbread", "garlic", "olive oil", "bakery"]
+    "categories": ["bread", "flatbread", "garlic", "olive oil"]
   },
   {
     "name": "Tesco Diced Chorizo 130G",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 192,
-    "categories": ["meat", "chorizo", "diced", "spanish", "cooking ingredients"]
+    "categories": ["meat", "chorizo", "diced"]
   },
   {
     "name": "Actimel Immune Support Live Yoghurt Drink - Multifruit 8x100g",
     "price": 375,
     "unit": "100g",
     "pricePerUnit": 47,
-    "categories": ["yogurt drink", "multifruit", "probiotic", "dairy", "actimel", "immunity"]
+    "categories": ["yogurt drink", "multifruit", "actimel", "immunity"]
   },
   {
     "name": "Tesco Mozzarella & Slow Roasted Tomatoes 200G",
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 150,
-    "categories": ["cheese", "mozzarella", "tomatoes", "roasted tomatoes", "dairy"]
+    "categories": ["cheese", "mozzarella", "tomatoes", "roasted tomatoes"]
   },
   {
     "name": "Tropicana Original Orange With Juicy Bits 900Ml",
@@ -5460,14 +5450,14 @@
     "price": 44,
     "unit": "kg",
     "pricePerUnit": 275,
-    "categories": ["fruit", "apples", "gala apples", "fresh produce", "loose"]
+    "categories": ["fruit", "apples", "gala apples", "fresh produce"]
   },
   {
     "name": "Cauldron Foods Tofu 396G",
     "price": 290,
     "unit": "kg",
     "pricePerUnit": 732,
-    "categories": ["vegetarian", "vegan", "tofu", "plant protein", "plant based"]
+    "categories": ["tofu", "plant protein"]
   },
   {
     "name": "Ginsters Peppered Steak Slice 170G",
@@ -5488,7 +5478,7 @@
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 467,
-    "categories": ["pasta", "fusilli", "dried pasta", "pantry"]
+    "categories": ["pasta", "fusilli", "dried pasta"]
   },
   {
     "name": "Eastmans Cooked Chicken Roll Slices 250g",
@@ -5509,14 +5499,14 @@
     "price": 215,
     "unit": "100g",
     "pricePerUnit": 179,
-    "categories": ["meat", "chicken", "satay", "party food", "snacks", "asian"]
+    "categories": ["meat", "chicken", "satay", "party food", "snacks"]
   },
   {
     "name": "Tesco Organic Red Onions",
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 280,
-    "categories": ["vegetables", "onions", "red onions", "organic", "fresh produce"]
+    "categories": ["vegetables", "onions", "red onions", "fresh produce"]
   },
   {
     "name": "Tesco House Salad 120G",
@@ -5558,7 +5548,7 @@
     "price": 149,
     "unit": "100g",
     "pricePerUnit": 25,
-    "categories": ["ready meals", "vegetarian", "bean chilli", "mexican", "prepared food"]
+    "categories": ["ready meals", "bean chilli", "mexican", "prepared food"]
   },
   {
     "name": "Tesco Roast In Bag Butter Basted Whole Chicken 1.5Kg",
@@ -5579,21 +5569,21 @@
     "price": 245,
     "unit": "kg",
     "pricePerUnit": 1114,
-    "categories": ["cheese", "cheddar", "mature cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar"]
   },
   {
     "name": "Tesco Chicken Korma With Pilau Rice 400g",
     "price": 350,
     "unit": "kg",
     "pricePerUnit": 875,
-    "categories": ["ready meals", "curry", "chicken korma", "pilau rice", "indian", "prepared food"]
+    "categories": ["ready meals", "curry", "chicken korma", "pilau rice", "prepared food"]
   },
   {
     "name": "Président French Unsalted Block Butter 250g",
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1200,
-    "categories": ["butter", "unsalted butter", "french", "dairy", "president"]
+    "categories": ["butter", "unsalted butter", "french", "president"]
   },
   {
     "name": "Tesco Finest Moroccan Inspired Chicken Soup 600G",
@@ -5607,28 +5597,28 @@
     "price": 240,
     "unit": "100g",
     "pricePerUnit": 60,
-    "categories": ["soup", "chicken soup", "vegetable", "prepared food", "cully & sully"]
+    "categories": ["soup", "chicken soup", "vegetables", "prepared food", "cully & sully"]
   },
   {
     "name": "Muller Corner Vanilla Chocolate Yogurt 124g",
     "price": 90,
     "unit": "100g",
     "pricePerUnit": 73,
-    "categories": ["yogurt", "vanilla", "chocolate", "dessert", "dairy"]
+    "categories": ["yogurt", "dessert"]
   },
   {
     "name": "Tesco Double Gloucester Cheese 400G",
     "price": 315,
     "unit": "kg",
     "pricePerUnit": 788,
-    "categories": ["cheese", "double gloucester", "dairy"]
+    "categories": ["cheese", "double gloucester"]
   },
   {
     "name": "Yop Strawberry Yoghurt Drink 500g",
     "price": 140,
     "unit": "100g",
     "pricePerUnit": 28,
-    "categories": ["yogurt drink", "strawberry", "dairy", "on the go", "yop"]
+    "categories": ["yogurt drink", "yop"]
   },
   {
     "name": "Tesco Almonds 200G",
@@ -5649,14 +5639,14 @@
     "price": 225,
     "unit": "100g",
     "pricePerUnit": 75,
-    "categories": ["dessert", "rice pudding", "organic", "dairy", "rachel's"]
+    "categories": ["dessert", "rice pudding", "rachel's"]
   },
   {
     "name": "Britannia Finest Beef Dripping 250G",
     "price": 125,
     "unit": "kg",
     "pricePerUnit": 500,
-    "categories": ["cooking fats", "beef dripping", "baking", "cooking ingredients"]
+    "categories": ["cooking fats", "beef dripping"]
   },
   {
     "name": "Tesco Beef Lasagne 750G",
@@ -5670,7 +5660,7 @@
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 2800,
-    "categories": ["cheese", "pecorino", "grated cheese", "dairy"]
+    "categories": ["cheese", "pecorino", "grated cheese"]
   },
   {
     "name": "Tesco Minced Lamb Hotpot 400G",
@@ -5691,35 +5681,35 @@
     "price": 75,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["yogurt", "skyr", "passion fruit", "mango", "papaya", "high protein", "dairy", "graham's"]
+    "categories": ["yogurt", "skyr", "passion fruit", "mango", "papaya", "graham's"]
   },
   {
     "name": "Stork Original Baking Block 250G",
     "price": 150,
     "unit": "kg",
     "pricePerUnit": 600,
-    "categories": ["cooking fats", "baking spread", "dairy free", "stork"]
+    "categories": ["cooking fats", "baking spread", "stork"]
   },
   {
     "name": "Tesco Carrot, Cauliflower & Broccoli 370g",
     "price": 165,
     "unit": "kg",
     "pricePerUnit": 446,
-    "categories": ["vegetables", "mixed vegetables", "carrot", "cauliflower", "broccoli", "fresh produce"]
+    "categories": ["vegetables", "mixed vegetables", "carrots", "cauliflower", "broccoli", "fresh produce"]
   },
   {
     "name": "Tesco Chicken Mince 5% Fat 500G",
     "price": 249,
     "unit": "kg",
     "pricePerUnit": 498,
-    "categories": ["meat", "chicken", "mince", "lean", "low fat"]
+    "categories": ["meat", "chicken", "mince", "lean"]
   },
   {
     "name": "Alpro Vanilla Dairy Free Soya Custard 525g",
     "price": 115,
     "unit": "100g",
     "pricePerUnit": 22,
-    "categories": ["dessert", "custard", "vanilla", "dairy free", "plant based", "soya"]
+    "categories": ["dessert", "custard", "soya"]
   },
   {
     "name": "Tesco Garlic & Cheese Mushrooms 200g",
@@ -5754,7 +5744,7 @@
     "price": 290,
     "unit": "litre",
     "pricePerUnit": 145,
-    "categories": ["milk", "whole milk", "children", "dairy", "arla"]
+    "categories": ["milk", "whole milk", "children", "arla"]
   },
   {
     "name": "Tesco Finest Spaghetti Carbonara 400G",
@@ -5768,14 +5758,14 @@
     "price": 355,
     "unit": "kg",
     "pricePerUnit": 1109,
-    "categories": ["party food", "indian", "snack selection", "frozen food", "appetizers"]
+    "categories": ["party food", "snack selection", "frozen food", "appetizers"]
   },
   {
     "name": "Fage Total 0%Fat Greek Recipe Yogurt 950G",
     "price": 555,
     "unit": "100g",
     "pricePerUnit": 58,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "fat free"]
   },
   {
     "name": "Tesco Finest Sirloin Steak 454G",
@@ -5796,21 +5786,21 @@
     "price": 340,
     "unit": "kg",
     "pricePerUnit": 1581,
-    "categories": ["cheese", "blue cheese", "stilton", "aged", "dairy"]
+    "categories": ["cheese", "blue cheese", "stilton"]
   },
   {
     "name": "Lindahls Protein Pudding Chocolate 140G",
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 1000,
-    "categories": ["dessert", "chocolate", "protein pudding", "high protein", "dairy", "lindahls"]
+    "categories": ["dessert", "protein pudding", "lindahls"]
   },
   {
     "name": "Tesco Parmigiano Reggiano 100G",
     "price": 275,
     "unit": "kg",
     "pricePerUnit": 2750,
-    "categories": ["cheese", "parmesan", "parmigiano reggiano", "dairy"]
+    "categories": ["cheese", "parmesan", "parmigiano reggiano"]
   },
   {
     "name": "Tesco Chicken Casserole & Dumplings 400G",
@@ -5824,7 +5814,7 @@
     "price": 185,
     "unit": "litre",
     "pricePerUnit": 163,
-    "categories": ["milk", "skimmed milk", "organic", "free range", "dairy", "refrigerated"]
+    "categories": ["milk", "skimmed milk", "free range"]
   },
   {
     "name": "Tesco Unsmoked Gammon Steaks 2 Pack 450G",
@@ -5838,35 +5828,35 @@
     "price": 170,
     "unit": "100ml",
     "pricePerUnit": 28,
-    "categories": ["cream", "creme fraiche", "reduced fat", "dairy", "diet"]
+    "categories": ["cream", "creme fraiche", "diet"]
   },
   {
     "name": "Innocent Smooth Orange Juice 900ml",
     "price": 320,
     "unit": "100ml",
     "pricePerUnit": 36,
-    "categories": ["juice", "orange juice", "drinks", "breakfast", "smooth", "innocent"]
+    "categories": ["juice", "orange juice", "drinks", "breakfast", "smooth"]
   },
   {
     "name": "St Helen's Fresh Whole Goats Milk 1 Litre",
     "price": 215,
     "unit": "litre",
     "pricePerUnit": 215,
-    "categories": ["milk", "goats milk", "whole milk", "dairy", "alternative milk"]
+    "categories": ["milk", "goats milk", "whole milk", "alternative milk"]
   },
   {
     "name": "Tesco British Cumberland Sausage Slices 150g",
     "price": 225,
     "unit": "100g",
     "pricePerUnit": 150,
-    "categories": ["meat", "sausage", "cold cuts", "cumberland", "sliced"]
+    "categories": ["meat", "sausages", "cold cuts", "cumberland", "sliced"]
   },
   {
     "name": "Tesco Organic Beetroot 450g",
     "price": 220,
     "unit": "kg",
     "pricePerUnit": 489,
-    "categories": ["vegetables", "beetroot", "organic", "fresh produce"]
+    "categories": ["vegetables", "beetroot", "fresh produce"]
   },
   {
     "name": "Tesco Finest 2 Smoked Haddock Fishcakes 290G",
@@ -5880,7 +5870,7 @@
     "price": 125,
     "unit": "kg",
     "pricePerUnit": 250,
-    "categories": ["spread", "butter alternative", "reduced fat", "diet"]
+    "categories": ["spreads", "butter alternative", "diet"]
   },
   {
     "name": "Tesco Brazil Nuts 200G",
@@ -5894,28 +5884,28 @@
     "price": 169,
     "unit": "kg",
     "pricePerUnit": 563,
-    "categories": ["pasta", "tortelloni", "fresh pasta", "cheese", "tomato", "vegetarian"]
+    "categories": ["pasta", "tortelloni", "fresh pasta", "cheese"]
   },
   {
     "name": "Muller Light Greek Style Yogurt - Smooth Coconut & Vanilla 4x115g",
     "price": 250,
     "unit": "100g",
     "pricePerUnit": 54,
-    "categories": ["yogurt", "greek yogurt", "coconut", "vanilla", "light", "fat free", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "coconut", "light", "fat free"]
   },
   {
     "name": "Tesco Organic Gala Apples 630G",
     "price": 235,
     "unit": "kg",
     "pricePerUnit": 373,
-    "categories": ["fruit", "apples", "gala apples", "organic", "fresh produce"]
+    "categories": ["fruit", "apples", "gala apples", "fresh produce"]
   },
   {
     "name": "Tesco Carrot & Coriander Soup 600G",
     "price": 149,
     "unit": "100g",
     "pricePerUnit": 25,
-    "categories": ["soup", "carrot", "coriander", "prepared food", "vegetarian"]
+    "categories": ["soup", "carrots", "coriander", "prepared food"]
   },
   {
     "name": "Tesco Wafer Thin Smoked Ham Slices 125g",
@@ -5929,14 +5919,14 @@
     "price": 110,
     "unit": "kg",
     "pricePerUnit": 440,
-    "categories": ["spread", "butter alternative", "willow"]
+    "categories": ["spreads", "butter alternative", "willow"]
   },
   {
     "name": "Tesco Spanish Serrano Ham 80G",
     "price": 151,
     "unit": "100g",
     "pricePerUnit": 189,
-    "categories": ["meat", "ham", "serrano ham", "spanish", "charcuterie", "cold cuts", "deli"]
+    "categories": ["meat", "ham", "serrano ham", "charcuterie", "cold cuts", "deli"]
   },
   {
     "name": "Tesco Grated Carrots 200g",
@@ -5971,7 +5961,7 @@
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["yogurt drink", "strawberry", "dairy"]
+    "categories": ["yogurt drink"]
   },
   {
     "name": "Tesco Finest Rump Steak 255G",
@@ -5985,7 +5975,7 @@
     "price": 575,
     "unit": "100g",
     "pricePerUnit": 575,
-    "categories": ["fish", "salmon", "smoked salmon", "seafood", "organic"]
+    "categories": ["fish", "salmon", "smoked salmon", "seafood"]
   },
   {
     "name": "Tesco Boneless Smoked Haddock 280G",
@@ -5999,7 +5989,7 @@
     "price": 400,
     "unit": "each",
     "pricePerUnit": 33,
-    "categories": ["dessert", "profiteroles", "chocolate", "pastry", "sweet treats", "party food"]
+    "categories": ["dessert", "profiteroles", "pastry", "sweet treats", "party food"]
   },
   {
     "name": "Tesco Finest Basil Pesto 130G",
@@ -6020,14 +6010,14 @@
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 633,
-    "categories": ["spread", "olive oil spread", "light", "bertolli", "reduced fat"]
+    "categories": ["spreads", "olive oil spread", "light", "bertolli"]
   },
   {
     "name": "Chavroux Goat's Cheese Log 150G",
     "price": 270,
     "unit": "kg",
     "pricePerUnit": 1800,
-    "categories": ["cheese", "goats cheese", "cheese log", "dairy", "french", "chavroux"]
+    "categories": ["cheese", "goats cheese", "cheese log", "french", "chavroux"]
   },
   {
     "name": "Tesco Pumpkin Seeds 150G",
@@ -6041,56 +6031,56 @@
     "price": 445,
     "unit": "kg",
     "pricePerUnit": 2543,
-    "categories": ["cheese", "manchego", "spanish", "dairy", "specialty cheese"]
+    "categories": ["cheese", "manchego", "specialty cheese"]
   },
   {
     "name": "Tesco 10 Extra Mature Cheddar Slices 250G",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "cheese slices"]
   },
   {
     "name": "Leerdammer Light Cheese Slices 160g",
     "price": 235,
     "unit": "kg",
     "pricePerUnit": 1469,
-    "categories": ["cheese", "leerdammer", "light cheese", "cheese slices", "dairy", "reduced fat"]
+    "categories": ["cheese", "leerdammer", "light cheese", "cheese slices"]
   },
   {
     "name": "Jus-Rol Gluten Free Ready Rolled Puff Pastry Sheet 280g",
     "price": 245,
     "unit": "100g",
     "pricePerUnit": 88,
-    "categories": ["baking", "pastry", "puff pastry", "gluten free", "ready rolled", "jus-rol"]
+    "categories": ["pastry", "puff pastry", "ready rolled", "jus-rol"]
   },
   {
     "name": "Tesco 50% Less Fat Garlic & Herb Soft Cheese 200g",
     "price": 150,
     "unit": "kg",
     "pricePerUnit": 750,
-    "categories": ["cheese", "soft cheese", "garlic", "herbs", "reduced fat", "dairy", "diet"]
+    "categories": ["cheese", "soft cheese", "garlic", "herbs", "diet"]
   },
   {
     "name": "Cauldron Foods Falafel 200G",
     "price": 260,
     "unit": "kg",
     "pricePerUnit": 1300,
-    "categories": ["vegetarian", "vegan", "falafel", "plant based", "ready to eat"]
+    "categories": ["falafels"]
   },
   {
     "name": "Tesco Organic Tomatoes On The Vine 400g",
     "price": 220,
     "unit": "kg",
     "pricePerUnit": 550,
-    "categories": ["vegetables", "tomatoes", "vine tomatoes", "organic", "fresh produce"]
+    "categories": ["vegetables", "tomatoes", "vine tomatoes", "fresh produce"]
   },
   {
     "name": "Nestle Nesquik Milk Slice - Chocolate 4x26g",
     "price": 140,
     "unit": "100g",
     "pricePerUnit": 135,
-    "categories": ["dairy", "flavored milk", "chocolate", "kids", "nesquik"]
+    "categories": ["flavored milk", "kids", "nesquik"]
   },
   {
     "name": "Tesco Large Selection Grapes 800G Pack",
@@ -6111,7 +6101,7 @@
     "price": 270,
     "unit": "kg",
     "pricePerUnit": 2700,
-    "categories": ["vegetarian", "vegan", "meat alternatives", "chicken alternative", "plant based", "quorn"]
+    "categories": ["meat alternatives", "chicken alternative", "quorn"]
   },
   {
     "name": "Tesco Southern Fried Chicken Straws 168g",
@@ -6125,35 +6115,35 @@
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1184,
-    "categories": ["ready meals", "burger", "quarter pounder", "cheese burger", "fast food"]
+    "categories": ["ready meals", "burgers", "quarter pounder", "cheese burger", "fast food"]
   },
   {
     "name": "innocent Kids Smoothies Oranges, Mangoes & Pineapples 4 x 150ml",
     "price": 360,
     "unit": "100ml",
     "pricePerUnit": 60,
-    "categories": ["smoothies", "kids drinks", "orange", "mango", "pineapple", "fruit drinks", "innocent"]
+    "categories": ["smoothies", "kids drinks", "mango", "pineapple", "fruit drinks"]
   },
   {
     "name": "Tesco Cold Water Prawns 150G",
     "price": 295,
     "unit": "kg",
     "pricePerUnit": 1967,
-    "categories": ["seafood", "prawns", "cold water prawns", "ready to eat"]
+    "categories": ["seafood", "prawns", "cold water prawns"]
   },
   {
     "name": "Tesco Ricotta Cheese 250 G",
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 560,
-    "categories": ["cheese", "ricotta", "dairy", "soft cheese"]
+    "categories": ["cheese", "ricotta", "soft cheese"]
   },
   {
     "name": "Tesco Smoked Mackerel",
     "price": 360,
     "unit": "kg",
     "pricePerUnit": 1500,
-    "categories": ["fish", "mackerel", "smoked fish", "seafood", "ready to eat"]
+    "categories": ["fish", "mackerel", "smoked fish", "seafood"]
   },
   {
     "name": "Tesco Raspberries 250G",
@@ -6174,7 +6164,7 @@
     "price": 99,
     "unit": "kg",
     "pricePerUnit": 495,
-    "categories": ["cheese", "cheddar", "mature cheddar", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "cheese slices"]
   },
   {
     "name": "Tesco Figs Minimum 3 Pack",
@@ -6188,21 +6178,21 @@
     "price": 99,
     "unit": "100g",
     "pricePerUnit": 28,
-    "categories": ["dessert", "mousse", "strawberry", "dairy", "sweet treats"]
+    "categories": ["dessert", "mousse", "sweet treats"]
   },
   {
     "name": "Tesco Protein Noodles 300G",
     "price": 100,
     "unit": "kg",
     "pricePerUnit": 333,
-    "categories": ["pasta", "noodles", "protein", "health foods", "high protein"]
+    "categories": ["pasta", "noodles", "health foods"]
   },
   {
     "name": "Tesco British Skimmed Uht Milk 6 X 1 Litre",
     "price": 590,
     "unit": "litre",
     "pricePerUnit": 98,
-    "categories": ["milk", "skimmed milk", "uht milk", "longlife", "dairy"]
+    "categories": ["milk", "skimmed milk", "uht milk", "longlife"]
   },
   {
     "name": "Tesco Finest Pork Chops 500G",
@@ -6223,28 +6213,28 @@
     "price": 350,
     "unit": "100g",
     "pricePerUnit": 78,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "fat free"]
   },
   {
     "name": "Pilgrims Choice Mature Cheddar Cheese 350 G",
     "price": 420,
     "unit": "kg",
     "pricePerUnit": 1200,
-    "categories": ["cheese", "cheddar", "mature cheddar", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar"]
   },
   {
     "name": "Tesco Indian Onion Bhajis 294G",
     "price": 260,
     "unit": "kg",
     "pricePerUnit": 884,
-    "categories": ["party food", "indian", "onion bhajis", "vegetarian", "snacks"]
+    "categories": ["party food", "onion bhajis", "snacks"]
   },
   {
     "name": "ProActiv Buttery Taste Spread 450G",
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1056,
-    "categories": ["spread", "butter alternative"]
+    "categories": ["spreads", "butter alternative"]
   },
   {
     "name": "Tesco German Smoked Selection 120g",
@@ -6258,91 +6248,91 @@
     "price": 250,
     "unit": "kg",
     "pricePerUnit": 2000,
-    "categories": ["butter", "flavored butter", "garlic butter", "dairy", "lurpak"]
+    "categories": ["butter", "flavored butter", "garlic butter", "lurpak"]
   },
   {
     "name": "Tesco Finest Scottish Smoked Salmon Mild and Delicate 100g",
     "price": 475,
     "unit": "100g",
     "pricePerUnit": 475,
-    "categories": ["fish", "salmon", "smoked salmon", "scottish", "seafood"]
+    "categories": ["fish", "salmon", "smoked salmon", "seafood"]
   },
   {
     "name": "Alpro Greek Style Plain Dairy Free Yoghurt Alternative 400g",
     "price": 210,
     "unit": "100g",
     "pricePerUnit": 52,
-    "categories": ["yogurt alternatives", "greek style", "dairy free", "plant based"]
+    "categories": ["yogurt alternatives", "greek style"]
   },
   {
     "name": "Tesco Finest Madagascan Vanilla Yogurt 150G",
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 67,
-    "categories": ["yogurt", "vanilla", "madagascan vanilla", "dairy", "dessert"]
+    "categories": ["yogurt", "madagascan vanilla", "dessert"]
   },
   {
     "name": "Tesco British Medium Cheddar 10 Slices, 250 G",
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "cheddar", "medium cheddar", "cheese slices", "dairy"]
+    "categories": ["cheese", "cheddar", "medium cheddar", "cheese slices"]
   },
   {
     "name": "Tesco Vegetable Samosas 4 Pack 216g",
     "price": 235,
     "unit": "kg",
     "pricePerUnit": 1088,
-    "categories": ["party food", "indian", "samosas", "vegetarian", "snacks"]
+    "categories": ["party food", "samosas", "snacks"]
   },
   {
     "name": "Alpro Plain No Sugars Dairy Free Soya Yoghurt Alternative 500g",
     "price": 210,
     "unit": "100g",
     "pricePerUnit": 42,
-    "categories": ["yogurt alternatives", "soya yogurt", "plain", "no sugar", "dairy free", "plant based"]
+    "categories": ["yogurt alternatives", "soya yogurt", "plain"]
   },
   {
     "name": "Mini Babybel Original Cheese 6 Pack, 120 G",
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 1875,
-    "categories": ["cheese", "babybel", "portion cheese", "dairy", "snacks", "kids"]
+    "categories": ["cheese", "babybel", "portion cheese", "snacks", "kids"]
   },
   {
     "name": "Tesco Bramley Apple Pie",
     "price": 190,
     "unit": "each",
     "pricePerUnit": 190,
-    "categories": ["dessert", "pie", "apple pie", "bramley apple", "sweet treats", "bakery"]
+    "categories": ["dessert", "pies", "apple pies", "bramley apples", "sweet treats"]
   },
   {
     "name": "Tesco Garlic & Rosemary Flatbread 220G",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 89,
-    "categories": ["bread", "flatbread", "garlic", "rosemary", "bakery"]
+    "categories": ["bread", "flatbread", "garlic", "rosemary"]
   },
   {
     "name": "Tesco Cambozola Blue Brie 175G",
     "price": 310,
     "unit": "kg",
     "pricePerUnit": 1771,
-    "categories": ["cheese", "blue cheese", "brie", "cambozola", "dairy", "specialty cheese"]
+    "categories": ["cheese", "blue cheese", "brie", "cambozola", "specialty cheese"]
   },
   {
     "name": "Innocent Tropical Juice 900Ml",
     "price": 320,
     "unit": "100ml",
     "pricePerUnit": 36,
-    "categories": ["juice", "tropical juice", "drinks", "breakfast", "innocent"]
+    "categories": ["juice", "tropical juice", "drinks", "breakfast"]
   },
   {
     "name": "Primula Cheese & Chive Tube 140G",
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 1429,
-    "categories": ["cheese", "spreadable cheese", "chive", "dairy", "primula"]
+    "categories": ["cheese", "spreadable cheese", "chives", "primula"]
   },
   {
     "name": "Tesco Gooseberry Fool 114g",
@@ -6363,7 +6353,7 @@
     "price": 230,
     "unit": "100ml",
     "pricePerUnit": 32,
-    "categories": ["smoothies", "kids drinks", "strawberry", "banana", "fruit drinks"]
+    "categories": ["smoothies", "kids drinks", "fruit drinks"]
   },
   {
     "name": "Tesco Prosciutto Cotto 100G",
@@ -6398,7 +6388,7 @@
     "price": 375,
     "unit": "100g",
     "pricePerUnit": 375,
-    "categories": ["fish", "salmon", "smoked salmon", "seafood", "ready to eat"]
+    "categories": ["fish", "salmon", "smoked salmon", "seafood"]
   },
   {
     "name": "Tesco Steak & Ale Puff Pie 200G",
@@ -6419,14 +6409,14 @@
     "price": 475,
     "unit": "100g",
     "pricePerUnit": 475,
-    "categories": ["fish", "salmon", "smoked salmon", "scottish", "seafood"]
+    "categories": ["fish", "salmon", "smoked salmon", "seafood"]
   },
   {
     "name": "Tesco Smoked Kippers With Butter",
     "price": 120,
     "unit": "kg",
     "pricePerUnit": 750,
-    "categories": ["fish", "kippers", "smoked fish", "seafood", "ready to eat"]
+    "categories": ["fish", "kippers", "smoked fish", "seafood"]
   },
   {
     "name": "Tesco British Lincolnshire Sausages 8 Pack 454G",
@@ -6440,7 +6430,7 @@
     "price": 185,
     "unit": "100g",
     "pricePerUnit": 370,
-    "categories": ["fish", "salmon", "smoked salmon", "seafood", "ready to eat", "small pack"]
+    "categories": ["fish", "salmon", "smoked salmon", "seafood", "small pack"]
   },
   {
     "name": "Tesco Smoked Boneless Gammon Joint",
@@ -6454,7 +6444,7 @@
     "price": 625,
     "unit": "kg",
     "pricePerUnit": 833,
-    "categories": ["spread", "butter", "spreadable", "dairy", "country life"]
+    "categories": ["spreads", "butter", "spreadable", "country life"]
   },
   {
     "name": "Tesco Finest Creamy Buttery Mash 450G",
@@ -6468,14 +6458,14 @@
     "price": 440,
     "unit": "100ml",
     "pricePerUnit": 33,
-    "categories": ["juice", "orange juice", "drinks", "breakfast", "with bits", "innocent"]
+    "categories": ["juice", "orange juice", "drinks", "breakfast", "with bits"]
   },
   {
     "name": "Davidstow Crackler Extra Mature Cornish Cheddar Cheese 320g",
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1484,
-    "categories": ["cheese", "cheddar", "extra mature cheddar", "cornish", "dairy", "davidstow"]
+    "categories": ["cheese", "cheddar", "extra mature cheddar", "cornish", "davidstow"]
   },
   {
     "name": "Tesco Chia Seeds 150G",
@@ -6489,7 +6479,7 @@
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 115,
-    "categories": ["meat", "sausage", "smoked sausage", "pork", "ready to eat", "mattessons"]
+    "categories": ["meat", "sausages", "smoked sausage", "pork", "mattessons"]
   },
   {
     "name": "Tesco Soft Pitted Dates 250G",
@@ -6510,44 +6500,35 @@
     "price": 210,
     "unit": "100g",
     "pricePerUnit": 42,
-    "categories": ["yogurt alternatives", "soya yogurt", "vanilla", "dairy free", "plant based"]
+    "categories": ["yogurt alternatives", "soya yogurt"]
   },
   {
     "name": "Yeo Valley Natural Greek Style Yogurt 450G",
     "price": 225,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["yogurt", "greek yogurt", "natural yogurt", "dairy", "yeo valley"]
+    "categories": ["yogurt", "greek yogurt", "natural yogurt", "yeo valley"]
   },
   {
     "name": "Petits Filous No Added Sugar Fromage Frais - Strawberry & Banana 6 x 47g",
     "price": 195,
     "unit": "100g",
     "pricePerUnit": 69,
-    "categories": [
-      "yogurt",
-      "fromage frais",
-      "kids yogurt",
-      "strawberry",
-      "banana",
-      "no added sugar",
-      "dairy",
-      "petits filous"
-    ]
+    "categories": ["yogurt", "fromage frais", "kids yogurt", "petits filous"]
   },
   {
     "name": "Tesco Finest Spanish Spicy Chorizo Ring 225G",
     "price": 240,
     "unit": "100g",
     "pricePerUnit": 107,
-    "categories": ["meat", "chorizo", "spicy", "spanish"]
+    "categories": ["meat", "chorizo", "spicy"]
   },
   {
     "name": "Activia Gut Health Fusion Yoghurt - Prune 4x120g",
     "price": 275,
     "unit": "100g",
     "pricePerUnit": 57,
-    "categories": ["yogurt", "prune", "gut health", "probiotic", "dairy", "activia"]
+    "categories": ["yogurt", "prunes", "activia"]
   },
   {
     "name": "Tesco Mango Passion Fruit Smoothie 750Ml",
@@ -6561,14 +6542,14 @@
     "price": 285,
     "unit": "kg",
     "pricePerUnit": 1140,
-    "categories": ["cheese", "red leicester", "cheese slices", "dairy"]
+    "categories": ["cheese", "red leicester", "cheese slices"]
   },
   {
     "name": "Munch Bunch Double Up Strawberry Banana Fromage Frais 4X85g",
     "price": 180,
     "unit": "100g",
     "pricePerUnit": 53,
-    "categories": ["yogurt", "fromage frais", "kids yogurt", "strawberry", "banana", "dairy", "munch bunch"]
+    "categories": ["yogurt", "fromage frais", "kids yogurt", "munch bunch"]
   },
   {
     "name": "Tesco Pineapple Chunks 145G",
@@ -6589,7 +6570,7 @@
     "price": 125,
     "unit": "100ml",
     "pricePerUnit": 50,
-    "categories": ["cream alternatives", "single cream alternative", "oat cream", "dairy free", "plant based", "oatly"]
+    "categories": ["cream alternatives", "single cream alternative", "oat cream", "oatly"]
   },
   {
     "name": "Nestle Rolo Dessert 2X65g",
@@ -6617,42 +6598,42 @@
     "price": 147,
     "unit": "kg",
     "pricePerUnit": 1176,
-    "categories": ["cheese", "cheese spread", "light", "reduced fat", "dairy"]
+    "categories": ["cheese", "cheese spread", "light"]
   },
   {
     "name": "Yazoo Strawberry Milk Drink 400ml",
     "price": 150,
     "unit": "100ml",
     "pricePerUnit": 38,
-    "categories": ["milk drink", "flavored milk", "strawberry", "dairy", "yazoo"]
+    "categories": ["milk drink", "flavored milk", "yazoo"]
   },
   {
     "name": "Suntrail Farms Ripen At Home Peach Minimum 4 Pack",
     "price": 189,
     "unit": "each",
     "pricePerUnit": 47,
-    "categories": ["fruit", "peach", "stone fruit", "ripen at home", "fresh produce"]
+    "categories": ["fruit", "peaches", "stone fruit", "ripen at home", "fresh produce"]
   },
   {
     "name": "Tesco 0% Fat Greek Style Yogurt 4X100g",
     "price": 115,
     "unit": "100g",
     "pricePerUnit": 29,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy", "diet"]
+    "categories": ["yogurt", "greek yogurt", "fat free", "diet"]
   },
   {
     "name": "Tesco Chicken & Vegetable Soup 600G",
     "price": 149,
     "unit": "100g",
     "pricePerUnit": 25,
-    "categories": ["soup", "chicken soup", "vegetable", "prepared food"]
+    "categories": ["soup", "chicken soup", "vegetables", "prepared food"]
   },
   {
     "name": "Tesco Beef Medallion Steak 227G",
     "price": 329,
     "unit": "kg",
     "pricePerUnit": 1449,
-    "categories": ["meat", "beef", "medallion steak", "steak"]
+    "categories": ["meat", "beef", "medallion steaks", "steak"]
   },
   {
     "name": "Tesco British Cumberland Sausages 12 Pack 681G",
@@ -6673,70 +6654,70 @@
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 48,
-    "categories": ["yogurt", "light yogurt", "mango", "passionfruit", "peach", "fat free", "dairy"]
+    "categories": ["yogurt", "light yogurt", "mango", "passionfruit", "fat free"]
   },
   {
     "name": "Benecol Light Spread 500G",
     "price": 450,
     "unit": "kg",
     "pricePerUnit": 900,
-    "categories": ["spread", "butter alternative", "light", "benecol"]
+    "categories": ["spreads", "butter alternative", "light", "benecol"]
   },
   {
     "name": "Tesco Double Gloucester Onion & Chives 200G",
     "price": 280,
     "unit": "kg",
     "pricePerUnit": 1400,
-    "categories": ["cheese", "double gloucester", "onion", "chives", "dairy", "flavored cheese"]
+    "categories": ["cheese", "double gloucester", "onions", "chives", "flavored cheese"]
   },
   {
     "name": "Tesco Strawberry Yogurt Drinks 6 x 100g",
     "price": 225,
     "unit": "100g",
     "pricePerUnit": 38,
-    "categories": ["yogurt drink", "strawberry", "dairy"]
+    "categories": ["yogurt drink"]
   },
   {
     "name": "Innocent Apple Juice 1.35 Litre",
     "price": 440,
     "unit": "100ml",
     "pricePerUnit": 33,
-    "categories": ["juice", "apple juice", "drinks", "breakfast", "innocent"]
+    "categories": ["juice", "apple juice", "drinks", "breakfast"]
   },
   {
     "name": "Tesco Fish Pie Mix 340G",
     "price": 510,
     "unit": "kg",
     "pricePerUnit": 1500,
-    "categories": ["fish", "fish mix", "seafood", "cooking ingredients", "ready to cook"]
+    "categories": ["fish", "fish mix", "seafood", "ready to cook"]
   },
   {
     "name": "Koko Dairy Free Unsweetened Alternative Longlife Drink 1L",
     "price": 180,
     "unit": "litre",
     "pricePerUnit": 180,
-    "categories": ["milk alternatives", "coconut milk", "dairy free", "unsweetened", "plant based", "long life"]
+    "categories": ["milk alternatives", "coconut milk"]
   },
   {
     "name": "Fage Total 0% Fat Greek Recipe Yogurt 150G",
     "price": 150,
     "unit": "100g",
     "pricePerUnit": 100,
-    "categories": ["yogurt", "greek yogurt", "fat free", "dairy"]
+    "categories": ["yogurt", "greek yogurt", "fat free"]
   },
   {
     "name": "Tesco Finest Fudge Yogurt 150G",
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 67,
-    "categories": ["yogurt", "fudge", "dessert", "dairy"]
+    "categories": ["yogurt", "fudge", "dessert"]
   },
   {
     "name": "Tesco Finest Roasted Hazelnut Yogurt 150G",
     "price": 100,
     "unit": "100g",
     "pricePerUnit": 67,
-    "categories": ["yogurt", "hazelnut", "dessert", "dairy"]
+    "categories": ["yogurt", "hazelnuts", "dessert"]
   },
   {
     "name": "Tesco Lightly Dusted Cod Fillets 255G",
@@ -6750,14 +6731,14 @@
     "price": 300,
     "unit": "100g",
     "pricePerUnit": 102,
-    "categories": ["bread", "flatbread", "cheddar", "onion", "bakery"]
+    "categories": ["bread", "flatbread", "cheddar", "onions"]
   },
   {
     "name": "Leerdammer Original Cheese Slices 160g",
     "price": 235,
     "unit": "kg",
     "pricePerUnit": 1469,
-    "categories": ["cheese", "leerdammer", "cheese slices", "dairy", "dutch"]
+    "categories": ["cheese", "leerdammer", "cheese slices", "dutch"]
   },
   {
     "name": "Najma Smoked Turkey Rasher Slice 150G",
@@ -6771,21 +6752,21 @@
     "price": 200,
     "unit": "kg",
     "pricePerUnit": 1429,
-    "categories": ["cheese", "spreadable cheese", "ham", "dairy", "primula"]
+    "categories": ["cheese", "spreadable cheese", "ham", "primula"]
   },
   {
     "name": "Ginsters Chicken & Mushroom Slice 170G",
     "price": 200,
     "unit": "100g",
     "pricePerUnit": 118,
-    "categories": ["pastry", "chicken slice", "mushroom", "savory pastry", "ginsters"]
+    "categories": ["pastry", "chicken slice", "mushrooms", "savory pastry", "ginsters"]
   },
   {
     "name": "Tesco Perfectly Ripe White Flesh Nectarine 3 Pack",
     "price": 250,
     "unit": "each",
     "pricePerUnit": 83,
-    "categories": ["fruit", "nectarines", "white nectarines", "ripe", "ready to eat", "fresh produce"]
+    "categories": ["fruit", "nectarines", "white nectarines", "ripe", "fresh produce"]
   },
   {
     "name": "Tesco Braised Beef & Mash 400G",
@@ -6799,21 +6780,21 @@
     "price": 259,
     "unit": "100g",
     "pricePerUnit": 173,
-    "categories": ["seafood", "prawns", "king prawns", "cooked", "peeled", "ready to eat"]
+    "categories": ["seafood", "prawns", "king prawns", "cooked", "peeled"]
   },
   {
     "name": "Alpro Barista Oat Long Life Dairy Free Drink 1L",
     "price": 210,
     "unit": "litre",
     "pricePerUnit": 210,
-    "categories": ["milk alternatives", "oat milk", "barista", "dairy free", "plant based", "long life"]
+    "categories": ["milk alternatives", "oat milk", "barista"]
   },
   {
     "name": "Eastmans Cheese & Onion Quiche 400G",
     "price": 199,
     "unit": "100g",
     "pricePerUnit": 50,
-    "categories": ["quiche", "cheese", "onion", "savory pastry", "ready meals"]
+    "categories": ["quiche", "cheese", "onions", "savory pastry", "ready meals"]
   },
   {
     "name": "Tesco Sweet Crisp Salad 128G",
@@ -6848,14 +6829,14 @@
     "price": 300,
     "unit": "kg",
     "pricePerUnit": 1875,
-    "categories": ["cheese", "blue cheese", "brie", "cambozola", "dairy", "specialty cheese"]
+    "categories": ["cheese", "blue cheese", "brie", "cambozola", "specialty cheese"]
   },
   {
     "name": "Seriously Spreadable Vintage Cheese Spread 125g",
     "price": 147,
     "unit": "kg",
     "pricePerUnit": 1176,
-    "categories": ["cheese", "cheese spread", "vintage", "dairy"]
+    "categories": ["cheese", "cheese spread", "vintage"]
   },
   {
     "name": "Tesco Cheddar Mash 450G",
@@ -6869,7 +6850,7 @@
     "price": 100,
     "unit": "kg",
     "pricePerUnit": 333,
-    "categories": ["pasta", "noodles", "rice noodles", "asian", "pantry"]
+    "categories": ["pasta", "noodles", "rice noodles"]
   },
   {
     "name": "Tesco Lamb Leg Steaks 450G",
@@ -6883,21 +6864,21 @@
     "price": 390,
     "unit": "kg",
     "pricePerUnit": 3900,
-    "categories": ["nuts", "pine nuts", "baking", "cooking ingredients"]
+    "categories": ["nuts", "pine nuts"]
   },
   {
     "name": "Benecol Original No Added Sugar 6 x 67.5g",
     "price": 430,
     "unit": "100g",
     "pricePerUnit": 106,
-    "categories": ["yogurt drink", "original", "no added sugar", "dairy", "benecol"]
+    "categories": ["yogurt drink", "original", "benecol"]
   },
   {
     "name": "Benecol Yogurt Drink - Strawberry 6x67.5g",
     "price": 430,
     "unit": "100g",
     "pricePerUnit": 106,
-    "categories": ["yogurt drink", "strawberry", "dairy", "benecol"]
+    "categories": ["yogurt drink", "benecol"]
   },
   {
     "name": "Tesco Roast In The Bag Rotisserie Style Whole Chicken 1.5Kg",
@@ -6911,14 +6892,14 @@
     "price": 350,
     "unit": "kg",
     "pricePerUnit": 875,
-    "categories": ["ready meals", "pasta", "tomato", "mozzarella", "pasta bake", "prepared food"]
+    "categories": ["ready meals", "pasta", "mozzarella", "pasta bake", "prepared food"]
   },
   {
     "name": "Tesco Toad In The Hole 340G",
     "price": 350,
     "unit": "kg",
     "pricePerUnit": 1029,
-    "categories": ["ready meals", "sausages", "yorkshire pudding", "prepared food"]
+    "categories": ["ready meals", "sausages", "yorkshire puddings", "prepared food"]
   },
   {
     "name": "Tesco Finest Steak Ragu 400G",
@@ -6932,7 +6913,7 @@
     "price": 475,
     "unit": "kg",
     "pricePerUnit": 1056,
-    "categories": ["spread", "butter alternative", "light"]
+    "categories": ["spreads", "butter alternative", "light"]
   },
   {
     "name": "Tesco Sticky Toffee Puddings 2 Pack 235g",
@@ -6946,28 +6927,28 @@
     "price": 225,
     "unit": "kg",
     "pricePerUnit": 900,
-    "categories": ["vegetables", "mushrooms", "chestnut mushrooms", "organic", "fresh produce"]
+    "categories": ["vegetables", "mushrooms", "chestnut mushrooms", "fresh produce"]
   },
   {
     "name": "Alpro Plain Natural Dairy Free Soya Yoghurt Alternative 500g",
     "price": 210,
     "unit": "100g",
     "pricePerUnit": 42,
-    "categories": ["yogurt alternatives", "soya yogurt", "plain", "natural", "dairy free", "plant based"]
+    "categories": ["yogurt alternatives", "soya yogurt", "plain", "natural"]
   },
   {
     "name": "Tesco Wensleydale Cheese 220G",
     "price": 245,
     "unit": "kg",
     "pricePerUnit": 1114,
-    "categories": ["cheese", "wensleydale", "dairy"]
+    "categories": ["cheese", "wensleydale"]
   },
   {
     "name": "The Laughing Cow Light Cheese Spread 16 Triangles 267g",
     "price": 295,
     "unit": "kg",
     "pricePerUnit": 1105,
-    "categories": ["cheese", "cheese spread", "triangles", "light", "reduced fat", "dairy"]
+    "categories": ["cheese", "cheese spread", "triangles", "light"]
   },
   {
     "name": "Tesco Bacon Strips 50G",
@@ -6981,42 +6962,42 @@
     "price": 195,
     "unit": "100ml",
     "pricePerUnit": 26,
-    "categories": ["smoothies", "strawberry", "fruit drinks"]
+    "categories": ["smoothies", "fruit drinks"]
   },
   {
     "name": "Creamfields Mature Grated Cheddar 250g",
     "price": 219,
     "unit": "kg",
     "pricePerUnit": 876,
-    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese", "dairy"]
+    "categories": ["cheese", "cheddar", "mature cheddar", "grated cheese"]
   },
   {
     "name": "Tesco Cheddar & Onion Quiche 160G",
     "price": 165,
     "unit": "100g",
     "pricePerUnit": 103,
-    "categories": ["quiche", "cheese", "onion", "savory pastry", "ready meals"]
+    "categories": ["quiche", "cheese", "onions", "savory pastry", "ready meals"]
   },
   {
     "name": "Alpro Soya Long Life Dairy Free Alternative to Cream 250ml",
     "price": 120,
     "unit": "100ml",
     "pricePerUnit": 48,
-    "categories": ["cream alternatives", "soya cream", "dairy free", "plant based", "long life"]
+    "categories": ["cream alternatives", "soya cream"]
   },
   {
     "name": "Tesco Linguine 300G",
     "price": 140,
     "unit": "kg",
     "pricePerUnit": 467,
-    "categories": ["pasta", "linguine", "dried pasta", "pantry"]
+    "categories": ["pasta", "linguine", "dried pasta"]
   },
   {
     "name": "Muller Rice Low Fat Dessert - Apple & Raspberry 6 x 170g",
     "price": 400,
     "unit": "100g",
     "pricePerUnit": 39,
-    "categories": ["dessert", "rice pudding", "apple", "raspberry", "low fat", "dairy"]
+    "categories": ["dessert", "rice pudding"]
   },
   {
     "name": "Tesco Pineapple Chunks 145G",
@@ -7030,7 +7011,7 @@
     "price": 125,
     "unit": "litre",
     "pricePerUnit": 125,
-    "categories": ["milk alternatives", "soya milk", "dairy free", "plant based", "sweetened"]
+    "categories": ["milk alternatives", "soya milk", "sweetened"]
   },
   {
     "name": "Tesco Mango 250G",

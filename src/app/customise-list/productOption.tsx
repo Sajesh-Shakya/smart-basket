@@ -1,4 +1,5 @@
-import { ProductWithStoreName } from "./page"
+import { Product } from "@/../../generated/prisma"
+
 import ProductCard from "./productCard"
 
 import { Button, Card, Flex, Stack } from "@chakra-ui/react"
@@ -11,7 +12,7 @@ export default function ProductOption({
   selectedProductID,
 }: {
   category: string
-  products: ProductWithStoreName[]
+  products: Product[]
   handleSelect: (id: number) => void
   selectedProductID: number
 }) {
