@@ -7,7 +7,7 @@ import JourneySteps from "@/components/journeySteps"
 import { Accordion, Box, Checkbox, HStack, Heading, IconButton, Span, Stack, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
-import { FiEdit2, FiTrash2 } from "react-icons/fi"
+import { FaEdit, FaTrash } from "react-icons/fa"
 
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
@@ -195,7 +195,7 @@ export default function ListView() {
                                 // TODO: Implement edit functionality
                               }}
                             >
-                              <FiEdit2 />
+                              <FaEdit />
                             </IconButton>
                             <IconButton
                               aria-label="Delete item"
@@ -207,7 +207,7 @@ export default function ListView() {
                                 handleDeleteItem(storeItem.store.id, product.id)
                               }}
                             >
-                              <FiTrash2 />
+                              <FaTrash />
                             </IconButton>
                           </HStack>
                         </HStack>
