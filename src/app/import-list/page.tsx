@@ -114,7 +114,7 @@ export default function ImportList() {
       .filter(Boolean)
 
     if (items.length > 0) {
-      router.push(`/?initialItems=${encodeURIComponent(items.join(","))}`)
+      router.push(`/build-list?initialProducts=${encodeURIComponent(items.join(","))}`)
     }
   }
 

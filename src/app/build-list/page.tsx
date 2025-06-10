@@ -2,6 +2,7 @@
 
 import { InputBox } from "@/app/build-list/inputBox"
 import { InputList } from "@/app/build-list/inputList"
+import SaveList from "@/app/build-list/saveList"
 import JourneySteps from "@/components/journeySteps"
 
 import { StackDivider } from "@chakra-ui/layout"
@@ -10,28 +11,22 @@ import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
 import { FaArrowRight, FaClipboard, FaSave, FaTrash } from "react-icons/fa"
 
-const createUID = () => {
-  if (!localStorage.uid) {
-    localStorage.uid = Math.round(Math.random() * 1000000)
-  }
-}
-
 export default function BuildList() {
-  const [items, setItems] = useState<string[]>([])
+  const [products, setProducts] = useState<string[]>([])
   const [listInputOpen, setListInputOpen] = useState(false)
+  const [saveListOpen, setSaveListOpen] = useState(false)
   const router = useRouter()
 
   useEffect(() => {
-    createUID()
-    // Check for initial items in URL
+    // Check for initial products in URL
     const params = new URLSearchParams(window.location.search)
-    const initialItems = params.get("initialItems")
-    if (initialItems) {
-      const decodedItems = decodeURIComponent(initialItems).split(",")
-      setItems(prevItems => [...new Set([...prevItems, ...decodedItems])])
+    const initialProducts = params.get("initialProducts")
+    if (initialProducts) {
+      const decodedItems = decodeURIComponent(initialProducts).split(",")
+      setProducts(prevItems => [...new Set([...prevItems, ...decodedItems])])
       // Clean up URL
       const newUrl = new URL(window.location.href)
-      newUrl.searchParams.delete("initialItems")
+      newUrl.searchParams.delete("initialProducts")
       window.history.replaceState({}, "", newUrl.toString())
     }
   }, [])
@@ -44,85 +39,91 @@ export default function BuildList() {
           .map(item => item.trim())
           .filter(item => item.length > 0)
 
-    setItems(prev => [...new Set([...prev, ...items])])
+    setProducts(prev => [...new Set([...prev, ...items])])
   }
 
   const submitToPage = (page: string) => {
-    if (items.length > 0) {
-      const productsParam = items.map(item => `${encodeURIComponent(item)}`).join(",")
+    if (products.length > 0) {
+      const productsParam = products.map(item => `${encodeURIComponent(item)}`).join(",")
       router.push(`/${page}?products=${productsParam}`)
     }
   }
 
   return (
-    <Dialog.Root placement="center" open={listInputOpen} onOpenChange={e => setListInputOpen(e.open)}>
-      <InputList setItems={setItems} closeDialog={() => setListInputOpen(false)} />
-      <VStack w="100%" align={"stretch"}>
-        <JourneySteps step={1} />
-        <Heading size="2xl" alignSelf={"center"}>
-          Build Your List
-        </Heading>
+    <VStack w="100%" align={"stretch"}>
+      <JourneySteps step={1} />
+      <Heading size="2xl" alignSelf={"center"}>
+        Build Your List
+      </Heading>
 
-        <VStack p={"4"} align={"stretch"}>
-          <Heading>Your Items ({items.length})</Heading>
+      <VStack p={"4"} align={"stretch"}>
+        <Heading>Your Items ({products.length})</Heading>
 
-          <Group>
-            <InputBox onEnter={enterItem} items={items} />
+        <Group>
+          <InputBox onEnter={enterItem} items={products} />
+          <Dialog.Root placement="center" open={listInputOpen} onOpenChange={e => setListInputOpen(e.open)}>
+            <InputList setItems={setProducts} closeDialog={() => setListInputOpen(false)} />
             <Dialog.Trigger asChild>
               <IconButton aspectRatio={"square"} variant={"outline"}>
                 <Icon>
                   <FaClipboard />
                 </Icon>
               </IconButton>
-            </Dialog.Trigger>
-          </Group>
+            </Dialog.Trigger>{" "}
+          </Dialog.Root>
+        </Group>
 
-          <StackDivider />
+        <StackDivider />
 
-          {items.length === 0 ? (
-            <Text>No items yet. Add some above!</Text>
-          ) : (
-            <List.Root>
-              {items.map(item => (
-                <List.Item key={item} display="flex" alignItems="center">
-                  <Box flex="1" mr="4">
-                    {item}
-                  </Box>
-                  <Box
-                    cursor="pointer"
-                    onClick={() => {
-                      setItems(items.filter(i => i !== item))
-                    }}
-                  >
-                    <Icon>
-                      <FaTrash />
-                    </Icon>
-                  </Box>
-                </List.Item>
-              ))}
-            </List.Root>
-          )}
-        </VStack>
-
-        <Button disabled={items.length === 0} onClick={() => submitToPage("create-list")} size={"xl"}>
-          Save for later
-          <Icon>
-            <FaSave />
-          </Icon>
-        </Button>
-        <Button
-          disabled={items.length === 0}
-          onClick={() => submitToPage("customise-list")}
-          size={"xl"}
-          variant="subtle"
-          colorPalette={"blue"}
-        >
-          Continue
-          <Icon>
-            <FaArrowRight />
-          </Icon>
-        </Button>
+        {products.length === 0 ? (
+          <Text>No items yet. Add some above!</Text>
+        ) : (
+          <List.Root>
+            {products.map(item => (
+              <List.Item key={item} display="flex" alignItems="center">
+                <Box flex="1" mr="4">
+                  {item}
+                </Box>
+                <Box
+                  cursor="pointer"
+                  onClick={() => {
+                    setProducts(products.filter(i => i !== item))
+                  }}
+                >
+                  <Icon>
+                    <FaTrash />
+                  </Icon>
+                </Box>
+              </List.Item>
+            ))}
+          </List.Root>
+        )}
       </VStack>
-    </Dialog.Root>
+
+      <Dialog.Root placement="center" open={saveListOpen} onOpenChange={e => setSaveListOpen(e.open)}>
+        <SaveList closeDialog={() => setSaveListOpen(false)} products={products} />
+        <Dialog.Trigger asChild>
+          <Button disabled={products.length === 0} onClick={() => setSaveListOpen(true)} size={"xl"}>
+            Save for later
+            <Icon>
+              <FaSave />
+            </Icon>
+          </Button>
+        </Dialog.Trigger>{" "}
+      </Dialog.Root>
+
+      <Button
+        disabled={products.length === 0}
+        onClick={() => submitToPage("customise-list")}
+        size={"xl"}
+        variant="subtle"
+        colorPalette={"blue"}
+      >
+        Continue
+        <Icon>
+          <FaArrowRight />
+        </Icon>
+      </Button>
+    </VStack>
   )
 }

@@ -52,7 +52,7 @@ function SavedList({ list }: { list: ShoppingListWithCategories }) {
                 // Encode the category names for URL
                 const encodedItems = encodeURIComponent(categoryNames.join(","))
                 // Redirect to home with items as URL parameter
-                window.location.href = `/?initialItems=${encodedItems}`
+                window.location.href = `/customise-list?products=${encodedItems}`
               } else {
                 // If no categories, just go to home
                 window.location.href = "/"

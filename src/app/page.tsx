@@ -1,9 +1,20 @@
 "use client"
 
 import { Button, Heading, Icon, Link, VStack } from "@chakra-ui/react"
+import { useEffect } from "react"
 import { FaFileImport, FaList, FaMapMarked } from "react-icons/fa"
 
+const createUID = () => {
+  if (!localStorage.uid) {
+    localStorage.uid = Math.round(Math.random() * 1000000)
+  }
+}
+
 export default function Home() {
+  useEffect(() => {
+    createUID()
+  }, [])
+
   return (
     <VStack w="100%" align={"stretch"}>
       <Heading size="2xl" alignSelf={"center"}>
