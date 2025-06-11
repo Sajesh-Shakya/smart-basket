@@ -2,29 +2,17 @@
 
 import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
+import StoreMap from "@/components/StoreMap"
 import JourneySteps from "@/components/journeySteps"
 
-import {
-  Accordion,
-  Box,
-  ButtonGroup,
-  Checkbox,
-  HStack,
-  Heading,
-  IconButton,
-  Span,
-  Stack,
-  Text,
-  VStack,
-} from "@chakra-ui/react"
+import { Box, ButtonGroup, Container, Heading, Text } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
-import { FaEdit, FaTrash } from "react-icons/fa"
+import { FaChevronDown, FaChevronUp, FaEdit, FaTrash } from "react-icons/fa"
 
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
   const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
-  const [expandedStore, setExpandedStore] = useState<number | null>(null)
   const [checkedItems, setCheckedItems] = useState<{
     [storeId: number]: {
       [productId: number]: boolean
@@ -39,11 +27,6 @@ export default function ListView() {
 
         const products = await getCartByStore(uid)
         setStoreItems(products)
-
-        // Set the first store as expanded by default( if any stores exist)
-        if (products.length > 0) {
-          setExpandedStore(products[0].store.id)
-        }
 
         // Initialize checkedItems state
         const initialCheckedItems: { [storeId: number]: { [productId: number]: boolean } } = {}
@@ -126,10 +109,8 @@ export default function ListView() {
         item => item.store.id !== storeId && !areAllStoreProductsChecked(item.store.id, item.products),
       )
       if (nextStore) {
-        setExpandedStore(nextStore.store.id)
       } else {
         // If all stores have been checked, collapse the accordion
-        setExpandedStore(null)
         setBoughtEverything(true)
         return
       }
@@ -154,83 +135,111 @@ export default function ListView() {
     return total
   }
 
+  const [expandedStores, setExpandedStores] = useState<number[]>([])
+
+  const toggleStore = (storeId: number) => {
+    setExpandedStores(prev => (prev.includes(storeId) ? prev.filter(id => id !== storeId) : [...prev, storeId]))
+  }
+
   return (
-    <VStack w="100%" align={"stretch"}>
+    <Box p={4}>
       <JourneySteps step={boughtEverything ? 4 : 3} />
-      <Heading size="2xl" alignSelf={"center"}>
-        Buy Your Items
-      </Heading>
+      <Container maxW="container.xl">
+        <Box mt={8}>
+          <Heading as="h1" size="xl" mb={6} textAlign="center">
+            Your Shopping List
+          </Heading>
+          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+            {storeItems.map(storeItem => (
+              <Box key={storeItem.store.id} borderWidth="1px" borderRadius="lg" p={4}>
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    cursor: "pointer",
+                    marginBottom: expandedStores.includes(storeItem.store.id) ? "16px" : "0",
+                  }}
+                  onClick={() => toggleStore(storeItem.store.id)}
+                >
+                  <Text fontWeight="bold">{storeItem.store.name}</Text>
+                  {expandedStores.includes(storeItem.store.id) ? <FaChevronUp /> : <FaChevronDown />}
+                </div>
 
-      <VStack align="start" mb={4} p={4}>
-        <Accordion.Root
-          value={expandedStore ? [expandedStore.toString()] : []}
-          onValueChange={e => setExpandedStore(e.value.length > 0 ? parseInt(e.value[0]) : null)}
-        >
-          {storeItems.map(storeItem => {
-            return (
-              <Accordion.Item key={storeItem.store.id} value={storeItem.store.id.toString()}>
-                <Accordion.ItemTrigger>
-                  <Span flex="1">{storeItem.store.name}</Span>
-                  <Accordion.ItemIndicator />
-                </Accordion.ItemTrigger>
-                <Accordion.ItemContent>
-                  <Accordion.ItemBody>
-                    <Stack align="flex-start">
-                      {storeItem.products.map(product => (
-                        <HStack key={product.id} width="100%" justify="space-between" gap={4}>
-                          <Checkbox.Root
+                {expandedStores.includes(storeItem.store.id) && (
+                  <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                    {storeItem.products.map(product => (
+                      <div key={product.id} style={{ display: "flex", justifyContent: "space-between", gap: "16px" }}>
+                        <div style={{ display: "flex", gap: "16px", alignItems: "center" }}>
+                          <input
+                            type="checkbox"
                             checked={checkedItems[storeItem.store.id]?.[product.id] || false}
-                            onCheckedChange={e => handleCheckboxChange(storeItem.store.id, product.id, !!e.checked)}
-                            flex="1"
+                            onChange={e => handleCheckboxChange(storeItem.store.id, product.id, e.target.checked)}
+                            style={{
+                              width: "18px",
+                              height: "18px",
+                              cursor: "pointer",
+                            }}
+                          />
+                          <Text
+                            as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
+                            color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "inherit"}
                           >
-                            <Checkbox.HiddenInput />
-                            <Checkbox.Control>
-                              <Checkbox.Indicator />
-                            </Checkbox.Control>
-                            <Checkbox.Label>
-                              <Text
-                                as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
-                                color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "inherit"}
-                              >
-                                {product.name} - £{(product.price / 100).toFixed(2)}
-                              </Text>
-                            </Checkbox.Label>
-                          </Checkbox.Root>
-                          <ButtonGroup variant="ghost" size="sm">
-                            <IconButton
-                              aria-label="Edit item"
-                              onClick={e => {
-                                e.stopPropagation()
-                                // TODO: Implement edit functionality
-                              }}
-                            >
-                              <FaEdit />
-                            </IconButton>
-                            <IconButton
-                              aria-label="Delete item"
-                              colorPalette="red"
-                              onClick={e => {
-                                e.stopPropagation()
-                                handleDeleteItem(storeItem.store.id, product.id)
-                              }}
-                            >
-                              <FaTrash />
-                            </IconButton>
-                          </ButtonGroup>
-                        </HStack>
-                      ))}
-                    </Stack>
-                  </Accordion.ItemBody>
-                </Accordion.ItemContent>
-              </Accordion.Item>
-            )
-          })}
-        </Accordion.Root>
-      </VStack>
-
-      <Box borderTop="1px" borderColor="gray.200" pt={3}>
-        <Text fontWeight="bold">Total of checked items: £{(calculateTotal() / 100).toFixed(2)}</Text>
+                            {product.name} - £{(product.price / 100).toFixed(2)}
+                          </Text>
+                        </div>
+                        <ButtonGroup size="sm" variant="ghost">
+                          <button
+                            aria-label="Edit item"
+                            onClick={(e: React.MouseEvent<HTMLButtonElement>) => {
+                              e.stopPropagation()
+                              // TODO: Implement edit functionality
+                            }}
+                            style={{
+                              background: "none",
+                              border: "none",
+                              cursor: "pointer",
+                              padding: "4px",
+                              margin: "0 2px",
+                            }}
+                          >
+                            <FaEdit />
+                          </button>
+                          <button
+                            aria-label="Delete item"
+                            onClick={(e: React.MouseEvent<HTMLButtonElement>) => {
+                              e.stopPropagation()
+                              handleDeleteItem(storeItem.store.id, product.id)
+                            }}
+                            style={{
+                              background: "none",
+                              border: "none",
+                              cursor: "pointer",
+                              padding: "4px",
+                              margin: "0 2px",
+                              color: "#E53E3E",
+                            }}
+                          >
+                            <FaTrash />
+                          </button>
+                        </ButtonGroup>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </Box>
+            ))}
+          </div>
+        </Box>
+      </Container>
+      <Box borderTop="1px" borderColor="gray.200" pt={6} pb={6}>
+        <Text fontWeight="bold" mb={4} fontSize="lg">
+          Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
+        </Text>
+        <Box maxW="600px" mx="auto" mt={6}>
+          <StoreMap />
+        </Box>
       </Box>
-    </VStack>
+    </Box>
   )
 }
