@@ -1,50 +1,38 @@
 import { Product } from "@/../generated/prisma"
 
-import { Box, Card, Flex, Text } from "@chakra-ui/react"
-import { MouseEventHandler } from "react"
+import { Flex, RadioCard, Text, VStack } from "@chakra-ui/react"
 
-export default function ProductCard({
-  product,
-  store,
-  onClick,
-  selected,
-}: {
-  product: Product
-  store: string
-  onClick: MouseEventHandler
-  selected: boolean
-}) {
+export default function ProductCard({ product, store }: { product: Product; store: string }) {
   return (
-    <Card.Root
-      flexShrink={"0"}
-      onClick={onClick}
-      filter={selected ? "invert(0.1)" : "none"}
-      cursor={selected ? "default" : "pointer"}
-      size="sm"
+    <RadioCard.Item
+      flex={"0 0 auto"}
+      value={product.id.toString()}
       p={"4"}
+      mb={2}
       maxWidth={"80%"}
       scrollSnapAlign={"start"}
     >
-      <Card.Header pb={1}>
-        <Card.Title fontSize="lg" fontWeight="semibold">
-          {product.name}
-        </Card.Title>
-      </Card.Header>
-      <Card.Body pt={0}>
-        <Text fontSize="md" color="gray.fg" fontWeight="bold" mr={2}>
-          {store}
-        </Text>
-        <Box pt={4}>
-          <Flex alignItems="baseline">
-            <Text fontSize="xl" fontWeight="bold" mr={2}>
-              £{(product.price / 100).toFixed(2)}
-            </Text>
-            <Text fontSize="sm" color="gray.fg" fontWeight="thin">
-              £{(product.pricePerUnit / 100).toFixed(2)}/{product.unit}
-            </Text>
-          </Flex>
-        </Box>
-      </Card.Body>
-    </Card.Root>
+      <RadioCard.ItemHiddenInput />
+      <RadioCard.ItemControl>
+        <RadioCard.ItemContent height={"100%"}>
+          <RadioCard.ItemText pb={1}>{product.name}</RadioCard.ItemText>
+          <RadioCard.ItemDescription height={"100%"}>
+            <VStack align={"start"} justify={"space-between"} height={"100%"}>
+              <Text fontSize="md" color="gray.fg" fontWeight="bold" mr={2}>
+                {store}
+              </Text>
+              <Flex alignItems="baseline">
+                <Text fontSize="xl" fontWeight="bold" mr={2}>
+                  £{(product.price / 100).toFixed(2)}
+                </Text>
+                <Text fontSize="sm" color="gray.fg" fontWeight="thin">
+                  £{(product.pricePerUnit / 100).toFixed(2)}/{product.unit}
+                </Text>
+              </Flex>
+            </VStack>
+          </RadioCard.ItemDescription>
+        </RadioCard.ItemContent>
+      </RadioCard.ItemControl>
+    </RadioCard.Item>
   )
 }
