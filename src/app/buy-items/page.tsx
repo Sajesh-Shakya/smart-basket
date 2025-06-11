@@ -236,9 +236,15 @@ export default function ListView() {
         <Text fontWeight="bold" mb={4} fontSize="lg">
           Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
         </Text>
-        <Box maxW="600px" mx="auto" mt={6}>
-          <StoreMap />
-        </Box>
+        {storeItems.length > 0 && (
+          <Box maxW="600px" mx="auto" mt={6}>
+            <StoreMap
+              lat={storeItems[0].store.latitude}
+              lng={storeItems[0].store.longitude}
+              storeName={storeItems[0].store.name}
+            />
+          </Box>
+        )}
       </Box>
     </Box>
   )
