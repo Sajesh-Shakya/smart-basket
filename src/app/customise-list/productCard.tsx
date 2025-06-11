@@ -5,10 +5,12 @@ import { MouseEventHandler } from "react"
 
 export default function ProductCard({
   product,
+  store,
   onClick,
   selected,
 }: {
   product: Product
+  store: string
   onClick: MouseEventHandler
   selected: boolean
 }) {
@@ -29,6 +31,9 @@ export default function ProductCard({
         </Card.Title>
       </Card.Header>
       <Card.Body pt={0}>
+        <Text fontSize="md" color="gray.fg" fontWeight="bold" mr={2}>
+          {store}
+        </Text>
         <Box pt={4}>
           <Flex alignItems="baseline">
             <Text fontSize="xl" fontWeight="bold" mr={2}>

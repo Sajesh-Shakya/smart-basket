@@ -1,5 +1,4 @@
-import { Product } from "@/../../generated/prisma"
-
+import { ProductWithStore } from "./page"
 import ProductCard from "./productCard"
 
 import { Button, Card, Flex, Stack } from "@chakra-ui/react"
@@ -12,7 +11,7 @@ export default function ProductOption({
   selectedProductID,
 }: {
   category: string
-  products: Product[]
+  products: ProductWithStore[]
   handleSelect: (id: number) => void
   selectedProductID: number
 }) {
@@ -42,6 +41,7 @@ export default function ProductOption({
             ? products.map((product, index) => (
                 <ProductCard
                   product={product}
+                  store={product.store}
                   key={index}
                   onClick={() => handleSelect(product.id)}
                   selected={product.id === selectedProductID}
@@ -49,7 +49,7 @@ export default function ProductOption({
               ))
             : products.slice(0, 1).map((product, index) => (
                 <Fragment key={index}>
-                  <ProductCard product={product} selected={true} onClick={() => {}} />
+                  <ProductCard product={product} store={product.store} selected={true} onClick={() => {}} />
                 </Fragment>
               ))}
         </Stack>

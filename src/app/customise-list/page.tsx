@@ -16,7 +16,7 @@ type SelectedProducts = {
   [key: string]: number
 }
 
-type ProductWithStore = Product & {
+export type ProductWithStore = Product & {
   store: string
 }
 
