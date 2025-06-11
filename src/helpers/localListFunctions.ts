@@ -1,5 +1,5 @@
 interface Product {
-  id: string
+  id: number
   name: string
   price: number
   store: {
@@ -36,8 +36,17 @@ const setCategories = (categories: CategoryProducts) => {
 const addCategory = (categoryName: string) => {
   // This function should add a new category
   const categories = getCategories()
-  if (!categories[categoryName]) {
+  if (!(categoryName in categories)) {
     categories[categoryName] = null // Initialize with no product
+    setCategories(categories)
+  }
+}
+
+const removeCategory = (categoryName: string) => {
+  // This function should remove a category
+  const categories = getCategories()
+  if (categoryName in categories) {
+    delete categories[categoryName] // Remove the category
     setCategories(categories)
   }
 }
@@ -45,7 +54,7 @@ const addCategory = (categoryName: string) => {
 const assignProductToCategory = (categoryName: string, product: Product) => {
   // This function should assign a product to a category
   const categories = getCategories()
-  if (categories[categoryName]) {
+  if (categoryName in categories) {
     categories[categoryName] = { ...product, checked: false } // Add product with checked status
     setCategories(categories)
   }
@@ -53,26 +62,41 @@ const assignProductToCategory = (categoryName: string, product: Product) => {
 
 const fetchCategories = getCategories
 
-const fetchProducts = (): Product[] => {
+export type ProductsByStore = { store: string; products: Product[] }[]
+
+const fetchProductsByStore = (): { store: string; products: Product[] }[] => {
   // This function should return all products from local storage
   const categories = getCategories()
-  return Object.values(categories).filter(product => product !== null) as Product[]
+  const productsByStore: { store: string; products: Product[] }[] = []
+  for (const categoryName in categories) {
+    const product = categories[categoryName]
+    if (product) {
+      const storeName = product.store.name
+      const existingStore = productsByStore.find(s => s.store === storeName)
+      if (existingStore) {
+        existingStore.products.push(product)
+      } else {
+        productsByStore.push({ store: storeName, products: [product] })
+      }
+    }
+  }
+  return productsByStore
 }
 
-const markProductAsChecked = (productId: string) => {
+const markProductAsChecked = (productId: number, checked: boolean) => {
   // This function should mark a product as checked
   const categories = getCategories()
   for (const categoryName in categories) {
     const product = categories[categoryName]
     if (product && product.id === productId) {
-      product.checked = true
+      product.checked = checked
       setCategories(categories)
       return
     }
   }
 }
 
-const deleteProduct = (productId: string) => {
+const deleteProduct = (productId: number) => {
   // This function should also delete the category
 
   const categories = getCategories()
@@ -93,10 +117,12 @@ const clearCategoriesAndProducts = () => {
 }
 
 export {
+  setCategories,
   addCategory,
+  removeCategory,
   assignProductToCategory,
   fetchCategories,
-  fetchProducts,
+  fetchProductsByStore,
   markProductAsChecked,
   deleteProduct,
   clearCategoriesAndProducts,

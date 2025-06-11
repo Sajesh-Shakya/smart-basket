@@ -4,6 +4,7 @@ import { InputBox } from "@/app/build-list/inputBox"
 import { InputList } from "@/app/build-list/inputList"
 import SaveList from "@/app/build-list/saveList"
 import JourneySteps from "@/components/journeySteps"
+import { addCategory, fetchCategories, removeCategory } from "@/helpers/localListFunctions"
 
 import { StackDivider } from "@chakra-ui/layout"
 import { Box, Button, Dialog, Group, Heading, Icon, IconButton, List, Text, VStack } from "@chakra-ui/react"
@@ -18,34 +19,26 @@ export default function BuildList() {
   const router = useRouter()
 
   useEffect(() => {
-    // Check for initial products in URL
-    const params = new URLSearchParams(window.location.search)
-    const initialProducts = params.get("initialProducts")
-    if (initialProducts) {
-      const decodedItems = decodeURIComponent(initialProducts).split(",")
-      setProducts(prevItems => [...new Set([...prevItems, ...decodedItems])])
-      // Clean up URL
-      const newUrl = new URL(window.location.href)
-      newUrl.searchParams.delete("initialProducts")
-      window.history.replaceState({}, "", newUrl.toString())
-    }
+    // Check for initial categories in local storage
+    const initialCategories = Object.keys(fetchCategories())
+    setProducts(initialCategories)
   }, [])
 
-  const enterItem = (value: string | string[]) => {
-    const items = Array.isArray(value)
-      ? value
-      : value
-          .split(/[,\n]+/)
-          .map(item => item.trim())
-          .filter(item => item.length > 0)
+  const enterItem = (item: string) => {
+    if (!item.trim()) return // Ignore empty input
 
-    setProducts(prev => [...new Set([...prev, ...items])])
+    addCategory(item.trim()) // Save the item in local storage
+    setProducts(prev => [...new Set([...prev, item.trim()])])
   }
 
-  const submitToPage = (page: string) => {
+  const removeItem = (item: string) => {
+    setProducts(prev => prev.filter(i => i !== item))
+    removeCategory(item) // Remove the item from local storage
+  }
+
+  const continueToCustomise = () => {
     if (products.length > 0) {
-      const productsParam = products.map(item => `${encodeURIComponent(item)}`).join(",")
-      router.push(`/${page}?products=${productsParam}`)
+      router.push("/customise-list")
     }
   }
 
@@ -84,12 +77,7 @@ export default function BuildList() {
                 <Box flex="1" mr="4">
                   {item}
                 </Box>
-                <Box
-                  cursor="pointer"
-                  onClick={() => {
-                    setProducts(products.filter(i => i !== item))
-                  }}
-                >
+                <Box cursor="pointer" onClick={() => removeItem(item)}>
                   <Icon>
                     <FaTrash />
                   </Icon>
@@ -114,7 +102,7 @@ export default function BuildList() {
 
       <Button
         disabled={products.length === 0}
-        onClick={() => submitToPage("customise-list")}
+        onClick={continueToCustomise}
         size={"xl"}
         variant="subtle"
         colorPalette={"blue"}

@@ -2,6 +2,7 @@
 
 import { Category, ShoppingList } from "@/../generated/prisma"
 import getShoppingLists from "@/actions/getShoppingLists"
+import { setCategories } from "@/helpers/localListFunctions"
 
 import { Alert, Box, Button, Card, Flex, Heading, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
 import { useRouter } from "next/navigation"
@@ -12,6 +13,8 @@ type ShoppingListWithCategories = ShoppingList & {
 }
 
 function SavedList({ list }: { list: ShoppingListWithCategories }) {
+  const router = useRouter()
+
   return (
     <Card.Root rounded="xl">
       <Card.Header fontWeight="semibold">{list.name || "Untitled List"}</Card.Header>
@@ -47,13 +50,10 @@ function SavedList({ list }: { list: ShoppingListWithCategories }) {
               const categoryNames = list.categories.map(category => category.name.split("_")[0]).filter(Boolean)
 
               if (categoryNames.length > 0) {
-                // Encode the category names for URL
-                const encodedItems = encodeURIComponent(categoryNames.join(","))
-                // Redirect to home with items as URL parameter
-                window.location.href = `/customise-list?products=${encodedItems}`
-              } else {
-                // If no categories, just go to home
-                window.location.href = "/"
+                // Save products to local storage and navigate to build list page
+                const categories = Object.fromEntries(categoryNames.map(item => [item.toLowerCase(), null]))
+                setCategories(categories)
+                router.push("/build-list")
               }
             }}
           >

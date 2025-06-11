@@ -1,14 +1,14 @@
 "use client"
 
 import getProducts, { StoreProduct } from "@/actions/getProducts"
-import writeBasket from "@/actions/writeBasket"
 import JourneySteps from "@/components/journeySteps"
+import { assignProductToCategory, fetchCategories } from "@/helpers/localListFunctions"
 
 import ProductOption from "./productOption"
 
 import { Button, Heading, Icon, Portal, Select, Spinner, Stack, VStack, createListCollection } from "@chakra-ui/react"
-import { useRouter, useSearchParams } from "next/navigation"
-import React, { useEffect, useMemo, useState } from "react"
+import { useRouter } from "next/navigation"
+import React, { useEffect, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
 
 type SelectedProducts = {
@@ -61,18 +61,7 @@ function StoreSelector({ storeProducts, selectedStore, setSelectedStore }: Store
 }
 
 export default function ShoppingList() {
-  const searchParams = useSearchParams()
-  const categories = useMemo(
-    () =>
-      searchParams
-        .get("products")
-        ?.split(",")
-        .map(item => item.trim().toLowerCase()) || [],
-    [searchParams],
-  )
   const router = useRouter()
-
-  const [saving, setSaving] = useState(false)
 
   // Selected product ID for each category
   const [selectedProducts, setSelectedProducts] = useState<SelectedProducts>({})
@@ -84,18 +73,21 @@ export default function ShoppingList() {
   // Fetch products for the selected categories
   useEffect(() => {
     const fetchProducts = async () => {
+      const categories = Object.keys(fetchCategories()) // Fetch categories from local storage
+
+      // fetch products from the server and sort them
       const products = (await getProducts(categories)).sort((storeProductA, storeProductB) => {
-        // pick store which has more matching items
+        // prioritise store which has more matching items
         const storeANumCategories = storeProductA.categoryProducts.length
         const storeBNumCategories = storeProductB.categoryProducts.length
 
-        // if stores have different number of matching items,
         if (storeANumCategories !== storeBNumCategories || storeANumCategories === 0) {
           return storeBNumCategories - storeANumCategories
         }
 
         // if stores have the same number of matching items,
         // compare the sum of prices of the cheapest product in each category
+        // and prioritise the store with the cheaper total
         const sumPriceA = storeProductA.categoryProducts.reduce(
           (sum, { products }) => sum + products[0].pricePerUnit,
           0,
@@ -110,7 +102,7 @@ export default function ShoppingList() {
       setProducts(products)
     }
     fetchProducts()
-  }, [categories])
+  }, [])
 
   useEffect(() => {
     if (!products.length) return
@@ -118,9 +110,17 @@ export default function ShoppingList() {
     // select the first item in each product group by default
     if (categoryProducts && categoryProducts.length > 0) {
       const initialSelection: SelectedProducts = {}
-      categoryProducts.forEach(({ category, products }) => {
+      categoryProducts.forEach(({ category, products: items }) => {
         if (products.length > 0) {
-          initialSelection[category] = products[0].id
+          initialSelection[category] = items[0].id
+          assignProductToCategory(category, {
+            name: items[0].name,
+            id: items[0].id,
+            price: items[0].price,
+            store: {
+              name: products[0].store,
+            },
+          })
         }
       })
       setSelectedProducts(initialSelection)
@@ -132,17 +132,7 @@ export default function ShoppingList() {
   }
 
   const saveBasket = () => {
-    setSaving(true)
-    const selectedProductIds = Object.values(selectedProducts)
-    writeBasket(selectedProductIds, Number(localStorage.uid!))
-      .then(() => {
-        router.push("/buy-items")
-      })
-      .catch(error => {
-        setSaving(false)
-        console.error("Error generating shopping list:", error)
-        alert("Failed to generate shopping list, check the console for details.")
-      })
+    router.push("/buy-items")
   }
 
   return (
@@ -159,25 +149,18 @@ export default function ShoppingList() {
             <StoreSelector storeProducts={products} selectedStore={selectedStore} setSelectedStore={setSelectedStore} />
             {products[selectedStore]?.categoryProducts
               ?.filter(({ products }) => products.length > 0)
-              .map(({ category, products }, index) => (
+              .map(({ category, products: items }, index) => (
                 <ProductOption
                   key={index}
                   category={category}
-                  products={products}
+                  products={items}
                   handleSelect={id => selectProduct(category, id)}
                   selectedProductID={selectedProducts[category]}
+                  store={products[selectedStore].store}
                 />
               ))}
           </Stack>
-          <Button
-            onClick={saveBasket}
-            loading={saving}
-            loadingText="Saving..."
-            variant="subtle"
-            w={"100%"}
-            size={"xl"}
-            colorPalette={"blue"}
-          >
+          <Button onClick={saveBasket} variant="subtle" w={"100%"} size={"xl"} colorPalette={"blue"}>
             Continue
             <Icon>
               <FaArrowRight />

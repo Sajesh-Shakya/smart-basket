@@ -1,4 +1,4 @@
-import HomeFAB from "@/components"
+import HomeFAB from "@/components/homeFAB"
 import { Provider } from "@/components/ui/provider"
 
 import "./globals.css"

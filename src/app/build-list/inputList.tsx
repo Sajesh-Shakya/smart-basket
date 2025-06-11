@@ -1,4 +1,5 @@
 import { getAllCategories } from "@/actions/categories"
+import { setCategories } from "@/helpers/localListFunctions"
 
 import { Box, Button, CloseButton, Dialog, HStack, Portal, Text, Textarea, VStack } from "@chakra-ui/react"
 import React, { useState } from "react"
@@ -46,7 +47,11 @@ export const InputList = ({ setItems, closeDialog }: InputListProps) => {
 
       // Add matched categories to the items list
       if (matched.length > 0) {
-        setItems(prevItems => [...new Set([...prevItems, ...matched])])
+        setItems(prevItems => {
+          const newCategories = [...new Set([...prevItems, ...matched])]
+          setCategories(Object.fromEntries(newCategories.map(category => [category.toLowerCase(), null]))) // Save to local storage
+          return newCategories
+        })
       }
 
       // Update unprocessed items

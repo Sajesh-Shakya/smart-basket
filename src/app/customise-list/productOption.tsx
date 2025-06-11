@@ -1,4 +1,5 @@
 import { Product } from "@/../../generated/prisma"
+import { assignProductToCategory } from "@/helpers/localListFunctions"
 
 import ProductCard from "./productCard"
 
@@ -10,13 +11,29 @@ export default function ProductOption({
   products,
   handleSelect,
   selectedProductID,
+  store,
 }: {
   category: string
   products: Product[]
   handleSelect: (id: number) => void
   selectedProductID: number
+  store: string
 }) {
   const [expanded, setExpanded] = useState(false)
+
+  const selectProduct = (id: number) => {
+    const product = products.find(product => product.id === id)!
+    assignProductToCategory(category, {
+      id,
+      name: product.name,
+      price: product.price,
+      store: {
+        name: store,
+      },
+    })
+    console.log("selected a thing")
+    handleSelect(id)
+  }
 
   return (
     <Card.Root p={"2"} width={"100%"} size={"sm"}>
@@ -43,7 +60,7 @@ export default function ProductOption({
                 <ProductCard
                   product={product}
                   key={index}
-                  onClick={() => handleSelect(product.id)}
+                  onClick={() => selectProduct(product.id)}
                   selected={product.id === selectedProductID}
                 />
               ))

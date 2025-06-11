@@ -1,6 +1,7 @@
 "use client"
 
 import { getAllCategories } from "@/actions/categories"
+import { setCategories } from "@/helpers/localListFunctions"
 
 import { Box, Button, Card, FileUpload, Group, Heading, Text, Textarea, VStack } from "@chakra-ui/react"
 import { useRouter } from "next/navigation"
@@ -141,7 +142,10 @@ export default function ImportList() {
       .filter(Boolean)
 
     if (items.length > 0) {
-      router.push(`/build-list?initialProducts=${encodeURIComponent(items.join(","))}`)
+      // Save products to local storage and navigate to build list page
+      const categories = Object.fromEntries(items.map(item => [item.toLowerCase(), null]))
+      setCategories(categories)
+      router.push("/build-list")
     }
   }
 

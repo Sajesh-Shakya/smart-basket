@@ -33,12 +33,6 @@ model ShoppingList {
   userId Int
 }
 
-model Basket {
-  id        Int       @id @default(autoincrement())
-  createdAt DateTime  @default(now())
-  products  Product[]
-}
-
 model Product {
   id           Int        @id @default(autoincrement())
   createdAt    DateTime   @default(now())
@@ -49,7 +43,6 @@ model Product {
   categories   Category[]
   store        Store      @relation(fields: [storeId], references: [id])
   storeId      Int
-  baskets      Basket[]
 }
 
 model Category {
