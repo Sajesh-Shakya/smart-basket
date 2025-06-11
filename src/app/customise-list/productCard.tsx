@@ -2,7 +2,15 @@ import { Product } from "@/../generated/prisma"
 
 import { Flex, RadioCard, Text, VStack } from "@chakra-ui/react"
 
-export default function ProductCard({ product, store }: { product: Product; store: string }) {
+export default function ProductCard({
+  product,
+  store,
+  onClick,
+}: {
+  product: Product
+  store: string
+  onClick: () => void
+}) {
   return (
     <RadioCard.Item
       flex={"0 0 auto"}
@@ -11,6 +19,7 @@ export default function ProductCard({ product, store }: { product: Product; stor
       mb={2}
       maxWidth={"80%"}
       scrollSnapAlign={"start"}
+      onClick={onClick}
     >
       <RadioCard.ItemHiddenInput />
       <RadioCard.ItemControl>

@@ -1,6 +1,7 @@
 "use server"
 
-import { PrismaClient, Product, Store } from "@/../generated/prisma"
+import { PrismaClient, Store } from "@/../generated/prisma"
+import { SelectedProducts } from "@/app/customise-list/page"
 
 const prisma = new PrismaClient()
 
@@ -10,24 +11,37 @@ const prisma = new PrismaClient()
  */
 export type ProductsByStore = {
   store: Store
-  products: Product[]
+  products: {
+    name: string
+    price: number
+    quantity: number
+    id: number
+  }[]
 }
 
 /** * Fetches the cart for a given user ID and groups products by store.
- * @param uid - The user ID (basket ID).
  * @returns A promise that resolves to an array of products grouped by store.
  */
-export async function getCartByStore(uid: number): Promise<ProductsByStore[]> {
-  const basket = await prisma.basket.findUnique({
-    where: { id: uid },
-    include: {
-      products: {
-        include: {
-          store: true,
-        },
+export async function getCartByStore(selectedProducts: SelectedProducts): Promise<ProductsByStore[]> {
+  // fetch the products from the db
+  const fetchedProducts = await prisma.product.findMany({
+    where: {
+      id: {
+        in: Object.values(selectedProducts).map(p => p.id), // Convert keys to numbers
       },
     },
+    include: {
+      store: true, // Include store information
+    },
   })
+
+  // Map fetched products to the expected format
+  const basket = {
+    products: fetchedProducts.map(product => ({
+      ...product,
+      quantity: Object.values(selectedProducts).find(p => p.id === product.id)?.quantity || 1,
+    })),
+  }
 
   // Group products by store
   const productsByStore: Record<number, ProductsByStore> = {}
@@ -45,7 +59,12 @@ export async function getCartByStore(uid: number): Promise<ProductsByStore[]> {
     }
 
     // Add the product to the corresponding store
-    productsByStore[store.id].products.push(product)
+    productsByStore[store.id].products.push({
+      name: product.name,
+      id: product.id,
+      price: product.price, // Assuming pricePerUnit is the price of the product
+      quantity: product.quantity || 1, // Default to 1 if quantity is not specified
+    })
   })
 
   // Convert record to array
