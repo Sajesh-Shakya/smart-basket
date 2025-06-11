@@ -23,7 +23,7 @@ export const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void;
     filter: contains,
   })
 
-  // Use tanstack virtualizer to handle large lists efficiently
+  // Must use tanstack virtualizer to handle large lists efficiently
   // See https://chakra-ui.com/docs/components/combobox#virtualization
   const virtualizer = useVirtualizer({
     count: collection.size,
