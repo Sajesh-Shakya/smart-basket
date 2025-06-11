@@ -7,7 +7,18 @@ import JourneySteps from "@/components/journeySteps"
 
 import ProductOption from "./productOption"
 
-import { Button, Heading, Icon, Portal, Select, Spinner, Stack, VStack, createListCollection } from "@chakra-ui/react"
+import {
+  Button,
+  Heading,
+  Icon,
+  List,
+  Portal,
+  Select,
+  Spinner,
+  Stack,
+  VStack,
+  createListCollection,
+} from "@chakra-ui/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
@@ -202,15 +213,17 @@ export default function ShoppingList() {
               selectedStores={selectedStores}
               setSelectedStores={setSelectedStores}
             />
-            {categories.map((category, index) => (
-              <ProductOption
-                key={index}
-                category={category}
-                products={getProductOptions(category, selectedStores, products)}
-                handleSelect={id => selectProduct(category, id)}
-                selectedProductID={selectedProducts[category]}
-              />
-            ))}
+            <List.Root>
+              {categories.map((category, index) => (
+                <ProductOption
+                  key={index}
+                  category={category}
+                  products={getProductOptions(category, selectedStores, products)}
+                  handleSelect={id => selectProduct(category, id)}
+                  selectedProductID={selectedProducts[category]}
+                />
+              ))}
+            </List.Root>
           </Stack>
           <Button
             onClick={saveBasket}

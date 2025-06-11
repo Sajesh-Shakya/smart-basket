@@ -1,8 +1,9 @@
 import { ProductWithStore } from "./page"
 import ProductCard from "./productCard"
 
-import { Button, Flex, HStack, Heading, RadioCard } from "@chakra-ui/react"
+import { HStack, Heading, IconButton, List, RadioCard, Text, VStack } from "@chakra-ui/react"
 import React, { useState } from "react"
+import { FaEdit } from "react-icons/fa"
 
 export default function ProductOption({
   category,
@@ -16,32 +17,49 @@ export default function ProductOption({
   selectedProductID: number
 }) {
   const [expanded, setExpanded] = useState(false)
+  const selectedProduct = products.find(product => product.id === selectedProductID)
 
   return (
-    <RadioCard.Root
-      p={"2"}
-      width={"100%"}
-      size={"sm"}
-      value={selectedProductID?.toString()}
-      onValueChange={e => handleSelect(parseInt(e.value!))}
-    >
-      <RadioCard.Label>
-        <Flex justifyContent={"space-between"} alignItems={"center"} w={"100%"}>
-          <Heading>{category}</Heading>
-          {!expanded && products.length > 1 && (
-            <Button variant={"outline"} onClick={() => setExpanded(true)} ml={"2"} size={"md"}>
-              🔎 Alternatives
-            </Button>
-          )}
-        </Flex>
-      </RadioCard.Label>
-      <HStack align={"stretch"} overflowX={"auto"} scrollSnapType="x" scrollSnapStrictness="proximity">
-        {expanded
-          ? products.map((product, index) => <ProductCard product={product} store={product.store} key={index} />)
-          : products
-              .slice(0, 1)
-              .map((product, index) => <ProductCard product={product} store={product.store} key={index} />)}
-      </HStack>
-    </RadioCard.Root>
+    selectedProduct &&
+    (expanded ? (
+      <RadioCard.Root
+        p={"2"}
+        width={"100%"}
+        size={"sm"}
+        value={selectedProductID?.toString()}
+        onValueChange={e => {
+          handleSelect(parseInt(e.value!))
+          setExpanded(false)
+        }}
+      >
+        <RadioCard.Label w={"100%"}>
+          <Heading>Pick {category}:</Heading>
+        </RadioCard.Label>
+        <HStack align={"stretch"} overflowX={"auto"} scrollSnapType="x" scrollSnapStrictness="proximity">
+          {products.map((product, index) => (
+            <ProductCard
+              product={product}
+              store={product.store}
+              key={index}
+              onClick={() => product.id === selectedProductID && setExpanded(false)}
+            />
+          ))}
+        </HStack>
+      </RadioCard.Root>
+    ) : (
+      <List.Item ml={"5"} mb={4}>
+        <HStack justify={"space-between"}>
+          <VStack align={"start"}>
+            <Text>{selectedProduct.name}</Text>
+            <Text fontSize={"sm"} fontWeight={"light"}>
+              (£{(selectedProduct.price / 100).toFixed(2)} • {selectedProduct.store})
+            </Text>
+          </VStack>
+          <IconButton variant={"ghost"} onClick={() => setExpanded(true)}>
+            <FaEdit />
+          </IconButton>
+        </HStack>
+      </List.Item>
+    ))
   )
 }
