@@ -1,8 +1,16 @@
 "use client"
 
-import { Box, Button, CloseButton, Dialog, Heading, Icon, Link, Portal, VStack } from "@chakra-ui/react"
+import { Box, Button, CloseButton, Dialog, Heading, Icon, Link, Portal, VStack, useDisclosure } from "@chakra-ui/react"
+import { useRouter } from "next/navigation"
 import { useEffect, useState } from "react"
 import { FaFileImport, FaInfoCircle, FaList, FaMapMarked } from "react-icons/fa"
+import { getLocationFromBrowser, getUserLocation } from "@/utils/location"
+
+declare global {
+  interface Window {
+    toast: any; // Using any to avoid adding toast type dependencies
+  }
+}
 
 const createUID = () => {
   if (!localStorage.uid) {
@@ -11,7 +19,36 @@ const createUID = () => {
 }
 
 export default function Home() {
+  const router = useRouter()
+  const [isLoading, setIsLoading] = useState(false)
   const [open, setOpen] = useState(false)
+  
+  // Get user's location when component mounts
+  useEffect(() => {
+    const getLocation = async () => {
+      try {
+        // Check if we already have a recent location
+        const storedLocation = getUserLocation()
+        const isLocationRecent = storedLocation && (Date.now() - storedLocation.timestamp < 1000 * 60 * 30) // 30 minutes
+        
+        if (!isLocationRecent) {
+          // Only request location if we don't have a recent one
+          await getLocationFromBrowser()
+        }
+      } catch (error) {
+        console.error('Error getting location:', error)
+        // Simple browser alert as fallback
+        if (typeof window !== 'undefined') {
+          window.alert('Please enable location services for a better experience')
+        }
+      }
+    }
+    
+    // Only run on client side
+    if (typeof window !== 'undefined') {
+      getLocation()
+    }
+  }, [])
 
   useEffect(() => {
     createUID()

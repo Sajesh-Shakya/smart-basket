@@ -4,11 +4,13 @@ import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import StoreMap from "@/components/StoreMap"
 import JourneySteps from "@/components/journeySteps"
+import TravelTimes from "@/components/TravelTimes"
 
-import { Box, ButtonGroup, Container, Heading, Text } from "@chakra-ui/react"
+import { Box, ButtonGroup, Container, Flex, Heading, Text, Tooltip } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
-import { FaChevronDown, FaChevronUp, FaEdit, FaTrash } from "react-icons/fa"
+import { FaChevronDown, FaChevronUp, FaEdit, FaTrash, FaInfoCircle } from "react-icons/fa"
+import { useUserLocation } from "@/hooks/useUserLocation"
 
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
@@ -147,6 +149,8 @@ export default function ListView() {
     setExpandedStores(prev => (prev.includes(storeId) ? prev.filter(id => id !== storeId) : [...prev, storeId]))
   }
 
+  const { userLocation, isLoading: isLoadingLocation, error: locationError } = useUserLocation();
+
   return (
     <Box p={4}>
       <JourneySteps step={boughtEverything ? 4 : 3} />
@@ -155,6 +159,12 @@ export default function ListView() {
           <Heading as="h1" size="xl" mb={6} textAlign="center">
             Your Shopping List
           </Heading>
+          {locationError && (
+            <Box bg="yellow.50" p={3} borderRadius="md" mb={4} display="flex" alignItems="center" gap={2}>
+              <FaInfoCircle color="#D69E2E" />
+              <Text color="yellow.800" fontSize="sm">{locationError}</Text>
+            </Box>
+          )}
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             {storeItems.map(storeItem => (
               <Box
@@ -172,15 +182,31 @@ export default function ListView() {
                 transition="all 0.2s"
               >
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                  <h2
-                    style={{
-                      fontSize: "1.25rem",
-                      fontWeight: "bold",
-                      color: selectedStoreId === storeItem.store.id ? "#3182ce" : "inherit",
-                    }}
-                  >
-                    {storeItem.store.name}
-                  </h2>
+                  <Flex direction="column">
+                    <h2
+                      style={{
+                        fontSize: "1.25rem",
+                        fontWeight: "bold",
+                        color: selectedStoreId === storeItem.store.id ? "#3182ce" : "inherit",
+                        margin: 0
+                      }}
+                    >
+                      {storeItem.store.name}
+                    </h2>
+                    {!isLoadingLocation && userLocation && (
+                      <Box mt={1}>
+                        <TravelTimes
+                          origin={userLocation}
+                          destination={{
+                            lat: storeItem.store.latitude,
+                            lng: storeItem.store.longitude,
+                            label: storeItem.store.name
+                          }}
+                          compact={true}
+                        />
+                      </Box>
+                    )}
+                  </Flex>
                   <button
                     onClick={e => {
                       e.stopPropagation()
