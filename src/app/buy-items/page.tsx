@@ -3,14 +3,14 @@
 import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import StoreMap from "@/components/StoreMap"
-import JourneySteps from "@/components/journeySteps"
 import TravelTimes from "@/components/TravelTimes"
+import JourneySteps from "@/components/journeySteps"
+import { useUserLocation } from "@/hooks/useUserLocation"
 
 import { Box, ButtonGroup, Container, Flex, Heading, Text } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
-import { FaChevronDown, FaChevronUp, FaEdit, FaTrash, FaInfoCircle } from "react-icons/fa"
-import { useUserLocation } from "@/hooks/useUserLocation"
+import { FaChevronDown, FaChevronUp, FaEdit, FaInfoCircle, FaTrash } from "react-icons/fa"
 
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
@@ -50,7 +50,7 @@ export default function ListView() {
       }
     }
     fetchProducts()
-  }, [])
+  }, [selectedStoreId])
 
   const handleDeleteItem = (storeId: number, productId: number) => {
     setStoreItems(prevItems =>
@@ -149,7 +149,7 @@ export default function ListView() {
     setExpandedStores(prev => (prev.includes(storeId) ? prev.filter(id => id !== storeId) : [...prev, storeId]))
   }
 
-  const { userLocation, isLoading: isLoadingLocation, error: locationError } = useUserLocation();
+  const { userLocation, isLoading: isLoadingLocation, error: locationError } = useUserLocation()
 
   return (
     <Box p={4}>
@@ -162,7 +162,9 @@ export default function ListView() {
           {locationError && (
             <Box bg="yellow.50" p={3} borderRadius="md" mb={4} display="flex" alignItems="center" gap={2}>
               <FaInfoCircle color="#D69E2E" />
-              <Text color="yellow.800" fontSize="sm">{locationError}</Text>
+              <Text color="yellow.800" fontSize="sm">
+                {locationError}
+              </Text>
             </Box>
           )}
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
@@ -188,7 +190,7 @@ export default function ListView() {
                         fontSize: "1.25rem",
                         fontWeight: "bold",
                         color: selectedStoreId === storeItem.store.id ? "#3182ce" : "inherit",
-                        margin: 0
+                        margin: 0,
                       }}
                     >
                       {storeItem.store.name}
@@ -200,7 +202,7 @@ export default function ListView() {
                           destination={{
                             lat: storeItem.store.latitude,
                             lng: storeItem.store.longitude,
-                            label: storeItem.store.name
+                            label: storeItem.store.name,
                           }}
                           compact={true}
                         />
