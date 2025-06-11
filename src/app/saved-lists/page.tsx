@@ -4,8 +4,12 @@ import { Category, ShoppingList } from "@/../generated/prisma"
 import getShoppingLists from "@/actions/getShoppingLists"
 
 import { Alert, Box, Button, Card, Flex, Heading, Spinner, Stack, Text, VStack } from "@chakra-ui/react"
+import { createClient } from "@supabase/supabase-js"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
+
+const supabaseKey =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNwdXlnanp0dm9pb2VxbmJteW9yIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDk2NTY4MDAsImV4cCI6MjA2NTIzMjgwMH0.PLWpsqPBmE2utZnXo4QF8D-BdLCSFYV9aemgS2QY-2g"
 
 type ShoppingListWithCategories = ShoppingList & {
   categories: Category[]
@@ -69,6 +73,31 @@ export default function SavedLists() {
   const [savedLists, setSavedLists] = useState<ShoppingListWithCategories[]>([])
   const [loading, setLoading] = useState(true)
   const router = useRouter()
+
+  const supabaseUrl = "https://spuygjztvoioeqnbmyor.supabase.co"
+  const supabase = createClient(supabaseUrl, supabaseKey)
+
+  useEffect(() => {
+    const channel = supabase
+      .channel("shopping-lists-channel")
+      .on(
+        //@ts-ignore
+        "postgres_changes",
+        {
+          event: "INSERT",
+          schema: "public",
+          table: "ShoppingList",
+        },
+        payload => {
+          alert("New shopping list added with name " + (payload.new as ShoppingList).name)
+        },
+      )
+      .subscribe()
+
+    return () => {
+      supabase.removeChannel(channel)
+    }
+  }, [supabase])
 
   useEffect(() => {
     const fetchSavedLists = async () => {

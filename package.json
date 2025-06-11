@@ -27,6 +27,7 @@
     "@next/eslint-plugin-next": "^15.3.2",
     "@prisma/client": "^6.8.2",
     "@prisma/nextjs-monorepo-workaround-plugin": "^6.8.2",
+    "@supabase/supabase-js": "^2.50.0",
     "@tanstack/react-virtual": "^3.13.9",
     "@trivago/prettier-plugin-sort-imports": "^5.2.2",
     "framer-motion": "^12.16.0",
