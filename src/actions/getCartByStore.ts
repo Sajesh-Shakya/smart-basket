@@ -62,7 +62,7 @@ export async function getCartByStore(selectedProducts: SelectedProducts): Promis
     productsByStore[store.id].products.push({
       name: product.name,
       id: product.id,
-      price: product.pricePerUnit, // Assuming pricePerUnit is the price of the product
+      price: product.price, // Assuming pricePerUnit is the price of the product
       quantity: product.quantity || 1, // Default to 1 if quantity is not specified
     })
   })

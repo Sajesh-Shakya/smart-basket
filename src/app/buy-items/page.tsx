@@ -149,7 +149,7 @@ export default function ListView() {
       storeItem.products.forEach(product => {
         const productId = product.id
         if (checkedItems[storeId]?.[productId]) {
-          total += product.price
+          total += product.price * product.quantity
         }
       })
     })
@@ -194,7 +194,7 @@ export default function ListView() {
                                 as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
                                 color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "inherit"}
                               >
-                                {product.quantity}x {product.name} - £{(product.price / 100).toFixed(2)}
+                                {product.quantity}x {product.name} - £{(product.price / 100).toFixed(2)} each
                               </Text>
                             </Checkbox.Label>
                           </Checkbox.Root>
