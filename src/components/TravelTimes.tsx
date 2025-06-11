@@ -33,8 +33,8 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
       setIsLoading(true);
       setError(null);
       
-      if (!window.google?.maps) {
-        setError('Google Maps API not loaded');
+      if (!window.google?.maps?.DistanceMatrixService) {
+        setError('Distance Matrix API not loaded');
         setIsLoading(false);
         return;
       }
@@ -47,11 +47,15 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
         // Process each travel mode in parallel
         await Promise.all(travelModes.map(async (mode) => {
           try {
+            // Create LatLng objects once
+            const originLatLng = new google.maps.LatLng(origin.lat, origin.lng);
+            const destinationLatLng = new google.maps.LatLng(destination.lat, destination.lng);
+            
             const response = await service.getDistanceMatrix({
-              origins: [new google.maps.LatLng(origin.lat, origin.lng)],
-              destinations: [new google.maps.LatLng(destination.lat, destination.lng)],
+              origins: [originLatLng],
+              destinations: [destinationLatLng],
               travelMode: google.maps.TravelMode[mode.toUpperCase() as keyof typeof google.maps.TravelMode],
-              unitSystem: google.maps.UnitSystem.METRIC,
+              unitSystem: google.maps.UnitSystem.METRIC
             });
 
             const element = response.rows[0]?.elements[0];
@@ -103,7 +107,7 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
   if (compact) {
     return (
       <Box display="flex" gap={2} flexWrap="wrap">
-        {Object.entries(MODE_STYLES).map(([mode, { icon: Icon, color, label }]) => (
+        {Object.entries(MODE_STYLES).map(([mode, { icon: Icon, color }]) => (
           <Box 
             key={mode} 
             display="flex" 

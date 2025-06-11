@@ -6,7 +6,7 @@ import StoreMap from "@/components/StoreMap"
 import JourneySteps from "@/components/journeySteps"
 import TravelTimes from "@/components/TravelTimes"
 
-import { Box, ButtonGroup, Container, Flex, Heading, Text, Tooltip } from "@chakra-ui/react"
+import { Box, ButtonGroup, Container, Flex, Heading, Text } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 import { FaChevronDown, FaChevronUp, FaEdit, FaTrash, FaInfoCircle } from "react-icons/fa"

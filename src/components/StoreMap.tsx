@@ -68,6 +68,27 @@ const StoreMap: React.FC<StoreMapProps> = ({
     libraries: ['places', 'geometry', 'routes']
   });
 
+  // Initialize Distance Matrix service
+  useEffect(() => {
+    if (isGoogleMapsLoaded) {
+      // Ensure DistanceMatrixService is available
+      if (!window.google?.maps?.DistanceMatrixService) {
+        console.error('DistanceMatrixService is not available');
+        return;
+      }
+    }
+  }, [isGoogleMapsLoaded]);
+
+  useEffect(() => {
+    if (isGoogleMapsLoaded) {
+      // Ensure DistanceMatrixService is available
+      if (!window.google?.maps?.DistanceMatrixService) {
+        console.error('DistanceMatrixService is not available');
+        return;
+      }
+    }
+  }, [isGoogleMapsLoaded]);
+
   // Helper function to get user's location from localStorage if available
   const getStoredUserLocation = useCallback((): { latitude: number; longitude: number } | null => {
     if (typeof window === 'undefined') return null;
@@ -218,9 +239,9 @@ const StoreMap: React.FC<StoreMapProps> = ({
       if (error instanceof Error) {
         errorMessage = error.message;
         // Check if it's a GeolocationPositionError
-        if ('code' in error) {
-          errorCode = String((error as any).code);
-          errorMessage = getGeolocationErrorMessage(Number(errorCode));
+        if ('code' in error && typeof error.code === 'number') {
+          errorCode = String(error.code);
+          errorMessage = getGeolocationErrorMessage(error.code);
           isPermissionDenied = errorCode === '1' || errorMessage.includes('denied');
         } else if (error.message === 'PERMISSION_DENIED') {
           isPermissionDenied = true;
