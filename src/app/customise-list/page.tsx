@@ -1,5 +1,6 @@
 "use client"
 
+import { Product } from "@/../generated/prisma"
 import getProducts, { StoreProduct } from "@/actions/getProducts"
 import writeBasket from "@/actions/writeBasket"
 import JourneySteps from "@/components/journeySteps"
@@ -15,13 +16,17 @@ type SelectedProducts = {
   [key: string]: number
 }
 
-interface StoreSelectorProps {
-  storeProducts: StoreProduct[]
-  selectedStore: number
-  setSelectedStore: (store: number) => void
+type ProductWithStore = Product & {
+  store: string
 }
 
-function StoreSelector({ storeProducts, selectedStore, setSelectedStore }: StoreSelectorProps) {
+interface StoreSelectorProps {
+  storeProducts: StoreProduct[]
+  selectedStores: number[]
+  setSelectedStores: (stores: number[]) => void
+}
+
+function StoreSelector({ storeProducts, selectedStores, setSelectedStores }: StoreSelectorProps) {
   const storesCollection = createListCollection({
     items: storeProducts.map(({ store }, index) => ({
       value: index.toString(),
@@ -32,8 +37,9 @@ function StoreSelector({ storeProducts, selectedStore, setSelectedStore }: Store
   return (
     <Select.Root
       collection={storesCollection}
-      value={[selectedStore.toString()]}
-      onValueChange={e => setSelectedStore(parseInt(e.value[0]))}
+      value={selectedStores.map(store => store.toString())}
+      onValueChange={e => setSelectedStores(e.value.map(value => parseInt(value)))}
+      multiple
     >
       <Select.HiddenSelect />
       <Select.Control>
@@ -60,6 +66,30 @@ function StoreSelector({ storeProducts, selectedStore, setSelectedStore }: Store
   )
 }
 
+const getProductOptions = (
+  category: string,
+  selectedStores: number[],
+  products: StoreProduct[],
+): ProductWithStore[] => {
+  // get all possible products for the selected category across the selected stores
+  const options: ProductWithStore[] = []
+  selectedStores.forEach(storeIndex => {
+    const storeProduct = products[storeIndex]
+    if (storeProduct) {
+      const categoryProduct = storeProduct.categoryProducts.find(cp => cp.category === category)
+      if (categoryProduct) {
+        categoryProduct.products.forEach(product => {
+          options.push({ ...product, store: storeProduct.store })
+        })
+      }
+    }
+  })
+
+  // sort options by pricePerUnit
+  options.sort((a, b) => a.pricePerUnit - b.pricePerUnit)
+  return options
+}
+
 export default function ShoppingList() {
   const searchParams = useSearchParams()
   const categories = useMemo(
@@ -79,12 +109,17 @@ export default function ShoppingList() {
 
   const [products, setProducts] = useState<StoreProduct[]>([])
 
-  const [selectedStore, setSelectedStore] = useState<number>(0)
+  const [selectedStores, setSelectedStores] = useState<number[]>([0])
 
-  // Fetch products for the selected categories
   useEffect(() => {
     const fetchProducts = async () => {
-      const products = (await getProducts(categories)).sort((storeProductA, storeProductB) => {
+      // get all stores that have products in the selected categories,
+      // each store has a list of categoryProducts,
+      // where each categoryProduct has a category and a list of products in that category, sorted by pricePerUnit
+      const storeProducts = await getProducts(categories)
+
+      // sort stores based on the number of matching items, then the sum of prices of the cheapest product (price per unit) in each category
+      const sortedStoreProducts = storeProducts.sort((storeProductA, storeProductB) => {
         // pick store which has more matching items
         const storeANumCategories = storeProductA.categoryProducts.length
         const storeBNumCategories = storeProductB.categoryProducts.length
@@ -107,14 +142,20 @@ export default function ShoppingList() {
         return sumPriceA - sumPriceB
       })
 
-      setProducts(products)
+      setProducts(sortedStoreProducts)
     }
     fetchProducts()
   }, [categories])
 
   useEffect(() => {
     if (!products.length) return
-    const categoryProducts = products[selectedStore].categoryProducts
+    const categoryProducts = categories
+      .map(category => ({
+        category,
+        products: getProductOptions(category, selectedStores, products),
+      }))
+      .filter(({ products }) => products.length > 0)
+
     // select the first item in each product group by default
     if (categoryProducts && categoryProducts.length > 0) {
       const initialSelection: SelectedProducts = {}
@@ -125,7 +166,7 @@ export default function ShoppingList() {
       })
       setSelectedProducts(initialSelection)
     }
-  }, [products, selectedStore])
+  }, [categories, products, selectedStores])
 
   const selectProduct = (category: string, id: number) => {
     setSelectedProducts(prev => ({ ...prev, [category]: id }))
@@ -156,18 +197,20 @@ export default function ShoppingList() {
       ) : (
         <>
           <Stack direction={"column"} width={"100%"}>
-            <StoreSelector storeProducts={products} selectedStore={selectedStore} setSelectedStore={setSelectedStore} />
-            {products[selectedStore]?.categoryProducts
-              ?.filter(({ products }) => products.length > 0)
-              .map(({ category, products }, index) => (
-                <ProductOption
-                  key={index}
-                  category={category}
-                  products={products}
-                  handleSelect={id => selectProduct(category, id)}
-                  selectedProductID={selectedProducts[category]}
-                />
-              ))}
+            <StoreSelector
+              storeProducts={products}
+              selectedStores={selectedStores}
+              setSelectedStores={setSelectedStores}
+            />
+            {categories.map((category, index) => (
+              <ProductOption
+                key={index}
+                category={category}
+                products={getProductOptions(category, selectedStores, products)}
+                handleSelect={id => selectProduct(category, id)}
+                selectedProductID={selectedProducts[category]}
+              />
+            ))}
           </Stack>
           <Button
             onClick={saveBasket}
