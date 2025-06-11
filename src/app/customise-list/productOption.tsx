@@ -1,3 +1,5 @@
+import QuantityAdjuster from "@/components/quantityAdjuster"
+
 import { ProductWithStore } from "./page"
 import ProductCard from "./productCard"
 
@@ -54,6 +56,7 @@ export default function ProductOption({
             <Text fontSize={"sm"} fontWeight={"light"}>
               (£{(selectedProduct.price / 100).toFixed(2)} • {selectedProduct.store})
             </Text>
+            <QuantityAdjuster onChange={console.log} />
           </VStack>
           <IconButton variant={"ghost"} onClick={() => setExpanded(true)}>
             <FaEdit />
