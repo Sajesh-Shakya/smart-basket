@@ -12,11 +12,13 @@ export default function ProductOption({
   products,
   handleSelect,
   selectedProductID,
+  onQuantityChange,
 }: {
   category: string
   products: ProductWithStore[]
   handleSelect: (id: number) => void
   selectedProductID: number
+  onQuantityChange: (quantity: number) => void
 }) {
   const [expanded, setExpanded] = useState(false)
   const selectedProduct = products.find(product => product.id === selectedProductID)
@@ -56,7 +58,7 @@ export default function ProductOption({
             <Text fontSize={"sm"} fontWeight={"light"}>
               (£{(selectedProduct.price / 100).toFixed(2)} • {selectedProduct.store})
             </Text>
-            <QuantityAdjuster onChange={console.log} />
+            <QuantityAdjuster onChange={onQuantityChange} />
           </VStack>
           <IconButton variant={"ghost"} onClick={() => setExpanded(true)}>
             <FaEdit />

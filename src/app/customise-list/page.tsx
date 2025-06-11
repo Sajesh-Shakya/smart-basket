@@ -24,7 +24,10 @@ import React, { useEffect, useMemo, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
 
 type SelectedProducts = {
-  [key: string]: number
+  [key: string]: {
+    id: number
+    quantity: number
+  }
 }
 
 export type ProductWithStore = Product & {
@@ -172,7 +175,7 @@ export default function ShoppingList() {
       const initialSelection: SelectedProducts = {}
       categoryProducts.forEach(({ category, products }) => {
         if (products.length > 0) {
-          initialSelection[category] = products[0].id
+          initialSelection[category] = { id: products[0].id, quantity: 1 }
         }
       })
       setSelectedProducts(initialSelection)
@@ -180,12 +183,12 @@ export default function ShoppingList() {
   }, [categories, products, selectedStores])
 
   const selectProduct = (category: string, id: number) => {
-    setSelectedProducts(prev => ({ ...prev, [category]: id }))
+    setSelectedProducts(prev => ({ ...prev, [category]: { id, quantity: 1 } }))
   }
 
   const saveBasket = () => {
     setSaving(true)
-    const selectedProductIds = Object.values(selectedProducts)
+    const selectedProductIds = Object.values(selectedProducts).map(x => x.id)
     writeBasket(selectedProductIds, Number(localStorage.uid!))
       .then(() => {
         router.push("/buy-items")
@@ -220,7 +223,13 @@ export default function ShoppingList() {
                   category={category}
                   products={getProductOptions(category, selectedStores, products)}
                   handleSelect={id => selectProduct(category, id)}
-                  selectedProductID={selectedProducts[category]}
+                  selectedProductID={selectedProducts[category]?.id}
+                  onQuantityChange={quantity =>
+                    setSelectedProducts(prev => ({
+                      ...prev,
+                      [category]: { ...prev[category], quantity },
+                    }))
+                  }
                 />
               ))}
             </List.Root>
