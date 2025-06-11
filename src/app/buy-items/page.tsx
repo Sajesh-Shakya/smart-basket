@@ -1,7 +1,7 @@
 "use client"
 
-import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
+import { SelectedProducts } from "@/app/customise-list/page"
 import JourneySteps from "@/components/journeySteps"
 
 import {
@@ -35,9 +35,11 @@ export default function ListView() {
     const fetchProducts = async () => {
       try {
         // will return localStorage uid or 0 if not set
-        const uid = Number(localStorage.getItem("uid") || "0")
 
-        const products = await getCartByStore(uid)
+        const selectedProducts: SelectedProducts = JSON.parse(localStorage.getItem("basket") || "{}")
+
+        const products = await getCartByStore(selectedProducts)
+
         setStoreItems(products)
 
         // Set the first store as expanded by default( if any stores exist)
@@ -99,7 +101,7 @@ export default function ListView() {
   }
 
   // Calculate if all products in a store are checked
-  const areAllStoreProductsChecked = (storeId: number, products: Product[]) => {
+  const areAllStoreProductsChecked = (storeId: number, products: { id: number }[]) => {
     if (!checkedItems[storeId]) return false
 
     return products.every(product => checkedItems[storeId][product.id])
@@ -192,7 +194,7 @@ export default function ListView() {
                                 as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
                                 color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "inherit"}
                               >
-                                {product.name} - £{(product.price / 100).toFixed(2)}
+                                {product.quantity}x {product.name} - £{(product.price / 100).toFixed(2)}
                               </Text>
                             </Checkbox.Label>
                           </Checkbox.Root>

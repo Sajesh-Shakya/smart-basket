@@ -2,7 +2,6 @@
 
 import { Product } from "@/../generated/prisma"
 import getProducts, { StoreProduct } from "@/actions/getProducts"
-import writeBasket from "@/actions/writeBasket"
 import JourneySteps from "@/components/journeySteps"
 
 import ProductOption from "./productOption"
@@ -23,7 +22,7 @@ import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
 
-type SelectedProducts = {
+export type SelectedProducts = {
   [key: string]: {
     id: number
     quantity: number
@@ -188,16 +187,8 @@ export default function ShoppingList() {
 
   const saveBasket = () => {
     setSaving(true)
-    const selectedProductIds = Object.values(selectedProducts).map(x => x.id)
-    writeBasket(selectedProductIds, Number(localStorage.uid!))
-      .then(() => {
-        router.push("/buy-items")
-      })
-      .catch(error => {
-        setSaving(false)
-        console.error("Error generating shopping list:", error)
-        alert("Failed to generate shopping list, check the console for details.")
-      })
+    localStorage.setItem("basket", JSON.stringify(selectedProducts))
+    router.push("/buy-items")
   }
 
   return (
