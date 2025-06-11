@@ -13,6 +13,7 @@ import { FaChevronDown, FaChevronUp, FaEdit, FaTrash } from "react-icons/fa"
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
   const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
+  const [selectedStoreId, setSelectedStoreId] = useState<number | null>(null)
   const [checkedItems, setCheckedItems] = useState<{
     [storeId: number]: {
       [productId: number]: boolean
@@ -27,6 +28,11 @@ export default function ListView() {
 
         const products = await getCartByStore(uid)
         setStoreItems(products)
+
+        // Set the first store as selected by default
+        if (products.length > 0 && !selectedStoreId) {
+          setSelectedStoreId(products[0].store.id)
+        }
 
         // Initialize checkedItems state
         const initialCheckedItems: { [storeId: number]: { [productId: number]: boolean } } = {}
@@ -151,21 +157,40 @@ export default function ListView() {
           </Heading>
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             {storeItems.map(storeItem => (
-              <Box key={storeItem.store.id} borderWidth="1px" borderRadius="lg" p={4}>
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                    cursor: "pointer",
-                    marginBottom: expandedStores.includes(storeItem.store.id) ? "16px" : "0",
-                  }}
-                  onClick={() => toggleStore(storeItem.store.id)}
-                >
-                  <Text fontWeight="bold">{storeItem.store.name}</Text>
-                  {expandedStores.includes(storeItem.store.id) ? <FaChevronUp /> : <FaChevronDown />}
+              <Box
+                key={storeItem.store.id}
+                borderWidth="1px"
+                borderRadius="lg"
+                p={4}
+                cursor="pointer"
+                onClick={() => {
+                  setSelectedStoreId(storeItem.store.id)
+                  toggleStore(storeItem.store.id)
+                }}
+                borderColor={selectedStoreId === storeItem.store.id ? "blue.500" : "gray.200"}
+                style={{ borderWidth: selectedStoreId === storeItem.store.id ? "2px" : "1px" }}
+                transition="all 0.2s"
+              >
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                  <h2
+                    style={{
+                      fontSize: "1.25rem",
+                      fontWeight: "bold",
+                      color: selectedStoreId === storeItem.store.id ? "#3182ce" : "inherit",
+                    }}
+                  >
+                    {storeItem.store.name}
+                  </h2>
+                  <button
+                    onClick={e => {
+                      e.stopPropagation()
+                      toggleStore(storeItem.store.id)
+                    }}
+                    style={{ background: "none", border: "none", cursor: "pointer" }}
+                  >
+                    {expandedStores.includes(storeItem.store.id) ? <FaChevronUp /> : <FaChevronDown />}
+                  </button>
                 </div>
-
                 {expandedStores.includes(storeItem.store.id) && (
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                     {storeItem.products.map(product => (
@@ -236,15 +261,17 @@ export default function ListView() {
         <Text fontWeight="bold" mb={4} fontSize="lg">
           Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
         </Text>
-        {storeItems.length > 0 && (
-          <Box maxW="600px" mx="auto" mt={6}>
-            <StoreMap
-              lat={storeItems[0].store.latitude}
-              lng={storeItems[0].store.longitude}
-              storeName={storeItems[0].store.name}
-            />
-          </Box>
-        )}
+        {storeItems.length > 0 &&
+          selectedStoreId &&
+          (() => {
+            const selectedStore =
+              storeItems.find(item => item.store.id === selectedStoreId)?.store || storeItems[0].store
+            return (
+              <Box maxW="600px" mx="auto" mt={6}>
+                <StoreMap lat={selectedStore.latitude} lng={selectedStore.longitude} storeName={selectedStore.name} />
+              </Box>
+            )
+          })()}
       </Box>
     </Box>
   )
