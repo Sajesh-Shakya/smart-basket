@@ -11,6 +11,7 @@ import {
   Clipboard,
   Dialog,
   Flex,
+  HStack,
   Heading,
   Icon,
   IconButton,
@@ -23,7 +24,7 @@ import {
 import { createClient } from "@supabase/supabase-js"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
-import { FaArrowRight } from "react-icons/fa"
+import { FaArrowRight, FaUser, FaUserMinus, FaUserPlus } from "react-icons/fa"
 
 type ListItems = {
   [id: number]: { categoryName: string; assignee: string | null }
@@ -76,13 +77,16 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
         setItems(formattedItems)
       } else {
         console.error("Shared list not found")
+        alert("Shared list not found. Please check the link or contact the owner.")
+        router.push("/")
+        return
       }
 
       setLoading(false)
     }
 
     fetchList()
-  }, [listId])
+  }, [listId, router])
 
   useEffect(() => {
     const channel = supabase
@@ -131,8 +135,11 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   }, [items])
 
   const assignItem = (itemId: number) => {
-    // Update the database with the new assignment
     assignCategory(itemId, localStorage.getItem("userName")!)
+  }
+
+  const unassignItem = (itemId: number) => {
+    assignCategory(itemId, null)
   }
 
   const continueSubmit = () => {
@@ -143,114 +150,125 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   }
 
   return (
-    <>
-      <VStack w="100%" align={"stretch"}>
-        <JourneySteps step={isOwner ? 2 : 0} journey={isOwner ? "group-host" : "group-guest"} />
-        <Heading size="2xl" alignSelf={"center"}>
-          Shared List
-        </Heading>
+    <VStack w="100%" align={"stretch"}>
+      <JourneySteps step={isOwner ? 2 : 0} journey={isOwner ? "group-host" : "group-guest"} />
+      <Heading size="2xl" alignSelf={"center"}>
+        Shared List
+      </Heading>
 
-        <Dialog.Root open={open}>
-          <Dialog.Trigger />
-          <Dialog.Backdrop />
-          <Dialog.Positioner>
-            <Dialog.Content maxW={"400px"}>
-              <Dialog.CloseTrigger />
-              <Dialog.Header>
-                <Dialog.Title w="100%" textAlign={"center"}>
-                  What&apos;s your name?
-                </Dialog.Title>
-              </Dialog.Header>
-              <Dialog.Body>
-                <Input value={userName} onChange={e => setUserName(e.target.value)} placeholder="Your name..." />
-                <Button
-                  onClick={() => {
-                    if (!userName) return
-                    localStorage.setItem("userName", userName)
-                    setOpen(false)
-                  }}
-                  disabled={!userName}
-                  w="100%"
-                  size="md"
-                  mt={4}
-                >
-                  Confirm
-                </Button>
-              </Dialog.Body>
-              <Dialog.Footer />
-            </Dialog.Content>
-          </Dialog.Positioner>
-        </Dialog.Root>
+      <Dialog.Root open={open}>
+        <Dialog.Trigger />
+        <Dialog.Backdrop />
+        <Dialog.Positioner>
+          <Dialog.Content maxW={"400px"}>
+            <Dialog.CloseTrigger />
+            <Dialog.Header>
+              <Dialog.Title w="100%" textAlign={"center"}>
+                What&apos;s your name?
+              </Dialog.Title>
+            </Dialog.Header>
+            <Dialog.Body>
+              <Input value={userName} onChange={e => setUserName(e.target.value)} placeholder="Your name..." />
+              <Button
+                onClick={() => {
+                  if (!userName) return
+                  localStorage.setItem("userName", userName)
+                  setOpen(false)
+                }}
+                disabled={!userName}
+                w="100%"
+                size="md"
+                mt={4}
+              >
+                Confirm
+              </Button>
+            </Dialog.Body>
+            <Dialog.Footer />
+          </Dialog.Content>
+        </Dialog.Positioner>
+      </Dialog.Root>
 
-        {loading ? (
-          <VStack>
-            <Spinner />
-            <Text>Loading...</Text>
-          </VStack>
-        ) : (
-          <>
-            {isOwner && (
-              <Box my={6}>
-                <Heading size="md" mb={2}>
-                  Send to friends
-                </Heading>
-                <Clipboard.Root value={document.location.href}>
-                  <Clipboard.Label textStyle="label">Copy this link and send to group members</Clipboard.Label>
-                  <InputGroup endElement={<ClipboardIconButton />}>
-                    <Clipboard.Input asChild>
-                      <Input />
-                    </Clipboard.Input>
-                  </InputGroup>
-                </Clipboard.Root>
-              </Box>
-            )}
+      {loading ? (
+        <VStack>
+          <Spinner />
+          <Text>Loading...</Text>
+        </VStack>
+      ) : (
+        <>
+          {isOwner && (
+            <Box my={6}>
+              <Heading size="md" mb={2}>
+                Send to friends
+              </Heading>
+              <Clipboard.Root value={document.location.href}>
+                <Clipboard.Label textStyle="label">Copy this link and send to group members</Clipboard.Label>
+                <InputGroup endElement={<ClipboardIconButton />}>
+                  <Clipboard.Input asChild>
+                    <Input />
+                  </Clipboard.Input>
+                </InputGroup>
+              </Clipboard.Root>
+            </Box>
+          )}
 
-            <Text mb={4}>Click &quot;Assign to me&quot; to claim an item.</Text>
-
-            <VStack gap={4} align="stretch">
-              {Object.entries(items)
-                .sort((a, b) => (a[1].assignee ? 1 : -1) - (b[1].assignee ? 1 : -1))
-                .map(([id, { categoryName, assignee }]) => (
-                  <Box key={id} p={4} borderWidth="1px" borderRadius="md">
-                    <Flex justifyContent="space-between" alignItems="center">
-                      <Text fontSize="lg">{categoryName}</Text>
-                      {assignee ? (
-                        <Box px={4} py={1} borderRadius="md">
-                          {assignee}
-                        </Box>
-                      ) : (
-                        <Button size="sm" onClick={() => assignItem(parseInt(id))}>
-                          Assign to me
+          <VStack gap={4} align="stretch">
+            {Object.entries(items)
+              .sort((a, b) => (a[1].assignee ? 1 : -1) - (b[1].assignee ? 1 : -1))
+              .map(([id, { categoryName, assignee }]) => (
+                <Box key={id} p={4} borderWidth="1px" borderRadius="md">
+                  <Flex justifyContent="space-between" alignItems="center">
+                    <Text fontSize="lg">{categoryName}</Text>
+                    {assignee ? (
+                      assignee === localStorage.getItem("userName") ? (
+                        <Button size="sm" onClick={() => unassignItem(parseInt(id))} colorPalette={"red"}>
+                          <Icon size={"sm"}>
+                            <FaUserMinus />
+                          </Icon>
+                          Unclaim
                         </Button>
-                      )}
-                    </Flex>
-                  </Box>
-                ))}
-            </VStack>
+                      ) : (
+                        <Button size="sm" variant="plain" cursor={"default"}>
+                          <Icon size="sm">
+                            <FaUser />
+                          </Icon>{" "}
+                          {assignee}
+                        </Button>
+                      )
+                    ) : (
+                      <Button size="sm" onClick={() => assignItem(parseInt(id))} colorPalette={"blue"}>
+                        <Icon size={"sm"}>
+                          <FaUserPlus />
+                        </Icon>
+                        Claim
+                      </Button>
+                    )}
+                  </Flex>
+                </Box>
+              ))}
+          </VStack>
 
-            <Button
-              onClick={continueSubmit}
-              disabled={myItems.length === 0}
-              size={"xl"}
-              variant="subtle"
-              colorPalette={"blue"}
-              mt={4}
-            >
-              Continue
-              <Icon>
-                <FaArrowRight />
-              </Icon>
-            </Button>
+          <Button
+            onClick={continueSubmit}
+            disabled={myItems.length === 0}
+            size={"xl"}
+            variant="subtle"
+            colorPalette={"blue"}
+            mt={4}
+          >
+            Continue
+            <Icon>
+              <FaArrowRight />
+            </Icon>
+          </Button>
 
-            {myItems.length === 0 && (
-              <Alert.Root status="info" title="No items selected">
-                <Alert.Indicator />
-                <Alert.Title>You need to select some items to continue</Alert.Title>
-              </Alert.Root>
-            )}
-          </>
-        )}
-      </VStack>
-    </>
+          {myItems.length === 0 && (
+            <Alert.Root status="info" title="No items selected">
+              <Alert.Indicator />
+              <Alert.Title>You need to select some items to continue</Alert.Title>
+            </Alert.Root>
+          )}
+        </>
+      )}
+    </VStack>
   )
 }

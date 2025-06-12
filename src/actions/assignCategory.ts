@@ -4,7 +4,7 @@ import { PrismaClient } from "@/../generated/prisma"
 
 const prisma = new PrismaClient()
 
-export default async function assignCategory(sharedCategoryId: number, assignee: string): Promise<void> {
+export default async function assignCategory(sharedCategoryId: number, assignee: string | null): Promise<void> {
   try {
     await prisma.claimedSharedCategory.update({
       where: { id: sharedCategoryId },
