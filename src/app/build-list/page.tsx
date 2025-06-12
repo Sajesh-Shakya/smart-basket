@@ -17,8 +17,11 @@ export default function BuildList() {
   const [listInputOpen, setListInputOpen] = useState(false)
   const [saveListOpen, setSaveListOpen] = useState(false)
   const router = useRouter()
+  const [isGroup, setIsGroup] = useState<boolean>(false)
 
   useEffect(() => {
+    setIsGroup(localStorage.getItem("isGroup") === "true")
+
     // Check for initial products in URL
     const params = new URLSearchParams(window.location.search)
     const initialProducts = params.get("initialProducts")
@@ -126,7 +129,7 @@ export default function BuildList() {
         </Dialog.Trigger>
       </Dialog.Root>
 
-      {localStorage.getItem("isGroup") === "true" ? (
+      {isGroup ? (
         <Button
           disabled={products.length === 0}
           onClick={handleDistributeToGroup}
