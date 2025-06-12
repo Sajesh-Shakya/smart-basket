@@ -17,11 +17,15 @@ import {
   Text,
   VStack,
 } from "@chakra-ui/react"
-import { useEffect, useState } from "react"
+import { createClient } from "@supabase/supabase-js"
+import React, { useEffect, useState } from "react"
 
 type ListItems = {
   [id: number]: { categoryName: string; assignee: string | null }
 }
+
+const supabaseKey =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNwdXlnanp0dm9pb2VxbmJteW9yIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDk2NTY4MDAsImV4cCI6MjA2NTIzMjgwMH0.PLWpsqPBmE2utZnXo4QF8D-BdLCSFYV9aemgS2QY-2g"
 
 const ClipboardIconButton = () => {
   return (
@@ -42,11 +46,14 @@ const setUserName = () => {
   localStorage.setItem("userName", name)
 }
 
-export default function SharedListPage({ params }: { params: { id: string } }) {
-  const listId = params.id
+export default function SharedListPage({ params }: { params: Promise<{ id: string }> }) {
+  const listId = React.use(params).id
   const [items, setItems] = useState<ListItems>([])
   const [loading, setLoading] = useState(true)
   const [isOwner, setIsOwner] = useState(false)
+
+  const supabaseUrl = "https://spuygjztvoioeqnbmyor.supabase.co/"
+  const supabase = createClient(supabaseUrl, supabaseKey)
 
   // Fetch list data
   useEffect(() => {
@@ -69,8 +76,41 @@ export default function SharedListPage({ params }: { params: { id: string } }) {
       }
       setLoading(false)
     }
+
     fetchList()
   }, [listId])
+
+  useEffect(() => {
+    const channel = supabase
+      .channel("claimed-shared-categories-channel")
+      .on(
+        "postgres_changes",
+        {
+          event: "UPDATE",
+          schema: "public",
+          table: "ClaimedSharedCategory",
+          filter: `sharedListId=eq.${listId}`,
+        },
+        payload => {
+          const updatedItem = payload.new
+          setItems(prevItems => {
+            const prevItem = prevItems[updatedItem.id]
+            return {
+              ...prevItems,
+              [updatedItem.id]: {
+                categoryName: prevItem.categoryName,
+                assignee: updatedItem.name || null,
+              },
+            }
+          })
+        },
+      )
+      .subscribe()
+
+    return () => {
+      supabase.removeChannel(channel)
+    }
+  }, [listId, supabase])
 
   useEffect(() => {
     setUserName()

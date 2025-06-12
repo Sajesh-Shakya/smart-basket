@@ -3,9 +3,20 @@
 import JourneySteps from "@/components/journeySteps"
 
 import { Button, Group, Heading, Icon, Link, RadioCard, VStack } from "@chakra-ui/react"
+import { useEffect, useState } from "react"
 import { FaArrowRight, FaUser, FaUsers } from "react-icons/fa"
 
 export default function SetPreferences() {
+  const [isGroup, setIsGroup] = useState<boolean>(false)
+
+  useEffect(() => {
+    setIsGroup(localStorage.getItem("isGroup") === "true")
+  }, [])
+
+  useEffect(() => {
+    localStorage.setItem("isGroup", isGroup ? "true" : "false")
+  }, [isGroup])
+
   return (
     <VStack w="100%" align={"stretch"}>
       <JourneySteps step={0} />
@@ -15,10 +26,10 @@ export default function SetPreferences() {
       <RadioCard.Root
         orientation="vertical"
         align="center"
-        defaultValue={(typeof window !== "undefined" && localStorage.getItem("isGroup")) || "false"}
+        value={isGroup ? "true" : "false"}
         my={"4"}
         size={"lg"}
-        onValueChange={e => localStorage.setItem("isGroup", e.value!)}
+        onValueChange={e => setIsGroup(e.value === "true")}
       >
         <Group attached orientation={"horizontal"}>
           <RadioCard.Item value={"false"}>
