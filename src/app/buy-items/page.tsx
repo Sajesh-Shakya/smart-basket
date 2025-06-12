@@ -1,6 +1,5 @@
 "use client"
 
-import { Product } from "@/../generated/prisma"
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import StoreMap from "@/components/StoreMap"
 import TravelTimes from "@/components/TravelTimes"
@@ -26,9 +25,11 @@ export default function ListView() {
     const fetchProducts = async () => {
       try {
         // will return localStorage uid or 0 if not set
-        const uid = Number(localStorage.getItem("uid") || "0")
 
-        const products = await getCartByStore(uid)
+        const selectedProducts: SelectedProducts = JSON.parse(localStorage.getItem("basket") || "{}")
+
+        const products = await getCartByStore(selectedProducts)
+
         setStoreItems(products)
 
         // Set the first store as selected by default
@@ -90,7 +91,7 @@ export default function ListView() {
   }
 
   // Calculate if all products in a store are checked
-  const areAllStoreProductsChecked = (storeId: number, products: Product[]) => {
+  const areAllStoreProductsChecked = (storeId: number, products: { id: number }[]) => {
     if (!checkedItems[storeId]) return false
 
     return products.every(product => checkedItems[storeId][product.id])
@@ -136,7 +137,7 @@ export default function ListView() {
       storeItem.products.forEach(product => {
         const productId = product.id
         if (checkedItems[storeId]?.[productId]) {
-          total += product.price
+          total += product.price * product.quantity
         }
       })
     })
