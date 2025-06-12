@@ -46,10 +46,10 @@ export default function BuildList() {
     setProducts(prev => [...new Set([...prev, ...items])])
   }
 
-  const submitToPage = (page: string) => {
+  const continueSubmit = () => {
     if (products.length > 0) {
       const productsParam = products.map(item => `${encodeURIComponent(item)}`).join(",")
-      router.push(`/${page}?products=${productsParam}`)
+      router.push(`/customise-list?products=${productsParam}`)
     }
   }
 
@@ -145,7 +145,7 @@ export default function BuildList() {
       ) : (
         <Button
           disabled={products.length === 0}
-          onClick={() => submitToPage("customise-list")}
+          onClick={continueSubmit}
           size={"xl"}
           variant="subtle"
           colorPalette={"blue"}

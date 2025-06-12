@@ -4,12 +4,14 @@ import assignCategory from "@/actions/assignCategory"
 import getSharedList from "@/actions/getSharedList"
 
 import {
+  Alert,
   Box,
   Button,
   Clipboard,
   Container,
   Flex,
   Heading,
+  Icon,
   IconButton,
   Input,
   InputGroup,
@@ -18,7 +20,9 @@ import {
   VStack,
 } from "@chakra-ui/react"
 import { createClient } from "@supabase/supabase-js"
+import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
+import { FaArrowRight } from "react-icons/fa"
 
 type ListItems = {
   [id: number]: { categoryName: string; assignee: string | null }
@@ -51,6 +55,8 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   const [items, setItems] = useState<ListItems>([])
   const [loading, setLoading] = useState(true)
   const [isOwner, setIsOwner] = useState(false)
+  const [myItems, setMyItems] = useState<string[]>([])
+  const router = useRouter()
 
   const supabaseUrl = "https://spuygjztvoioeqnbmyor.supabase.co/"
   const supabase = createClient(supabaseUrl, supabaseKey)
@@ -74,6 +80,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
       } else {
         console.error("Shared list not found")
       }
+
       setLoading(false)
     }
 
@@ -116,14 +123,23 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
     setUserName()
   }, [])
 
+  useEffect(() => {
+    const mySelectedItems = Object.values(items)
+      .filter(item => item.assignee === localStorage.getItem("userName"))
+      .map(item => item.categoryName)
+    setMyItems(mySelectedItems)
+  }, [items])
+
   const assignItem = (itemId: number) => {
     // Update the database with the new assignment
     assignCategory(itemId, localStorage.getItem("userName")!)
   }
 
-  const confirmAssignments = () => {
-    // In a real app, this would send the final assignments to your backend
-    alert("Assignments confirmed! Your item assignments have been saved.")
+  const continueSubmit = () => {
+    if (myItems.length > 0) {
+      const productsParam = myItems.map(item => `${encodeURIComponent(item)}`).join(",")
+      router.push(`/customise-list?products=${productsParam}`)
+    }
   }
 
   return loading ? (
@@ -173,9 +189,25 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
           </Box>
         )}
 
-        <Button size="lg" mt={4} onClick={confirmAssignments}>
-          Confirm assignments
+        <Button
+          onClick={continueSubmit}
+          disabled={myItems.length === 0}
+          size={"xl"}
+          variant="subtle"
+          colorPalette={"blue"}
+        >
+          Continue
+          <Icon>
+            <FaArrowRight />
+          </Icon>
         </Button>
+
+        {myItems.length === 0 && (
+          <Alert.Root status="info" title="No items selected">
+            <Alert.Indicator />
+            <Alert.Title>You need to select some items to carry on</Alert.Title>
+          </Alert.Root>
+        )}
       </VStack>
     </Container>
   )
