@@ -11,7 +11,6 @@ import {
   Clipboard,
   Dialog,
   Flex,
-  HStack,
   Heading,
   Icon,
   IconButton,
