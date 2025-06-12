@@ -4,10 +4,10 @@ import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import { SelectedProducts } from "@/app/customise-list/page"
 import StoreMap from "@/components/StoreMap"
 import TravelTimes from "@/components/TravelTimes"
-import JourneySteps from "@/components/journeySteps"
+import JourneySteps, { Journey } from "@/components/journeySteps"
 import { useUserLocation } from "@/hooks/useUserLocation"
 
-import { Box, ButtonGroup, Container, Flex, Heading, Text } from "@chakra-ui/react"
+import { Box, ButtonGroup, Container, Flex, Heading, Text, VStack } from "@chakra-ui/react"
 import React from "react"
 import { useEffect, useState } from "react"
 import { FaChevronDown, FaChevronUp, FaEdit, FaInfoCircle, FaTrash } from "react-icons/fa"
@@ -155,6 +155,18 @@ export default function ListView() {
     return total
   }
 
+  const getJourney = (): [number, Journey] => {
+    const isGroup = localStorage.getItem("isGroup") === "true"
+    const isOwner = localStorage.getItem("isHost") === "true"
+    if (isGroup && isOwner) {
+      return [4, "group-host"]
+    } else if (isGroup) {
+      return [2, "group-guest"]
+    } else {
+      return [3, "single"]
+    }
+  }
+
   const [expandedStores, setExpandedStores] = useState<number[]>([])
 
   const toggleStore = (storeId: number) => {
@@ -164,13 +176,15 @@ export default function ListView() {
   const { userLocation, isLoading: isLoadingLocation, error: locationError } = useUserLocation()
 
   return (
-    <Box p={4}>
-      <JourneySteps step={boughtEverything ? 4 : 3} />
+    <VStack w="100%" align={"stretch"}>
+      {typeof localStorage !== "undefined" && (
+        <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
+      )}
+      <Heading size="2xl" alignSelf={"center"}>
+        Your Shopping List
+      </Heading>
       <Container maxW="container.xl">
         <Box mt={8}>
-          <Heading as="h1" size="xl" mb={6} textAlign="center">
-            Your Shopping List
-          </Heading>
           {locationError && (
             <Box bg="yellow.50" p={3} borderRadius="md" mb={4} display="flex" alignItems="center" gap={2}>
               <FaInfoCircle color="#D69E2E" />
@@ -320,6 +334,6 @@ export default function ListView() {
             )
           })()}
       </Box>
-    </Box>
+    </VStack>
   )
 }

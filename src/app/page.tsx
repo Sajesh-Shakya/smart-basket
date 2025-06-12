@@ -17,12 +17,6 @@ declare global {
   }
 }
 
-const createUID = () => {
-  if (!localStorage.uid) {
-    localStorage.uid = Math.round(Math.random() * 1000000)
-  }
-}
-
 export default function Home() {
   const [open, setOpen] = useState(false)
 
@@ -51,10 +45,6 @@ export default function Home() {
     if (typeof window !== "undefined") {
       getLocation()
     }
-  }, [])
-
-  useEffect(() => {
-    createUID()
   }, [])
 
   return (

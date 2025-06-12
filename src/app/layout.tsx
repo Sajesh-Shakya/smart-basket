@@ -1,5 +1,6 @@
-import HomeFAB from "@/components"
+import HomeFAB from "@/components/homeFAB"
 import { Provider } from "@/components/ui/provider"
+import UIDProvider from "@/components/uidProvider"
 
 import "./globals.css"
 
@@ -17,8 +18,10 @@ export default function RootLayout(props: { children: React.ReactNode }) {
             <Provider>
               <Flex align="center" justify="center" p="5" width="100%">
                 <Suspense>
-                  <HomeFAB />
-                  {children}
+                  <UIDProvider>
+                    <HomeFAB />
+                    {children}
+                  </UIDProvider>
                 </Suspense>
               </Flex>
             </Provider>

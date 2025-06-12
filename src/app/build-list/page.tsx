@@ -1,5 +1,6 @@
 "use client"
 
+import { createSharedList } from "@/actions/createSharedList"
 import { InputBox } from "@/app/build-list/inputBox"
 import { InputList } from "@/app/build-list/inputList"
 import SaveList from "@/app/build-list/saveList"
@@ -16,8 +17,11 @@ export default function BuildList() {
   const [listInputOpen, setListInputOpen] = useState(false)
   const [saveListOpen, setSaveListOpen] = useState(false)
   const router = useRouter()
+  const [isGroup, setIsGroup] = useState<boolean>(false)
 
   useEffect(() => {
+    setIsGroup(localStorage.getItem("isGroup") === "true")
+
     // Check for initial products in URL
     const params = new URLSearchParams(window.location.search)
     const initialProducts = params.get("initialProducts")
@@ -42,16 +46,29 @@ export default function BuildList() {
     setProducts(prev => [...new Set([...prev, ...items])])
   }
 
-  const submitToPage = (page: string) => {
+  const continueSubmit = () => {
     if (products.length > 0) {
       const productsParam = products.map(item => `${encodeURIComponent(item)}`).join(",")
-      router.push(`/${page}?products=${productsParam}`)
+      router.push(`/customise-list?products=${productsParam}`)
+    }
+  }
+
+  const handleDistributeToGroup = () => {
+    if (products.length > 0) {
+      createSharedList(products, parseInt(localStorage.getItem("uid")!))
+        .then(listId => {
+          router.push(`/shared-list/${listId}`)
+        })
+        .catch(error => {
+          console.error("Error creating shared list:", error)
+          alert("Failed to distribute list to group. Please try again.")
+        })
     }
   }
 
   return (
     <VStack w="100%" align={"stretch"}>
-      <JourneySteps step={1} />
+      <JourneySteps step={1} journey={isGroup ? "group-host" : "single"} />
       <Heading size="2xl" alignSelf={"center"}>
         Build Your List
       </Heading>
@@ -109,21 +126,36 @@ export default function BuildList() {
               <FaSave />
             </Icon>
           </Button>
-        </Dialog.Trigger>{" "}
+        </Dialog.Trigger>
       </Dialog.Root>
 
-      <Button
-        disabled={products.length === 0}
-        onClick={() => submitToPage("customise-list")}
-        size={"xl"}
-        variant="subtle"
-        colorPalette={"blue"}
-      >
-        Continue
-        <Icon>
-          <FaArrowRight />
-        </Icon>
-      </Button>
+      {isGroup ? (
+        <Button
+          disabled={products.length === 0}
+          onClick={handleDistributeToGroup}
+          size={"xl"}
+          variant="subtle"
+          colorPalette={"blue"}
+        >
+          Distribute to Group
+          <Icon>
+            <FaArrowRight />
+          </Icon>
+        </Button>
+      ) : (
+        <Button
+          disabled={products.length === 0}
+          onClick={continueSubmit}
+          size={"xl"}
+          variant="subtle"
+          colorPalette={"blue"}
+        >
+          Continue
+          <Icon>
+            <FaArrowRight />
+          </Icon>
+        </Button>
+      )}
     </VStack>
   )
 }
