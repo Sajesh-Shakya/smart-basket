@@ -167,7 +167,9 @@ export default function ListView() {
 
   return (
     <VStack w="100%" align={"stretch"}>
-      <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
+      {typeof localStorage !== "undefined" && (
+        <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
+      )}
       <Heading size="2xl" alignSelf={"center"}>
         Your Shopping List
       </Heading>
