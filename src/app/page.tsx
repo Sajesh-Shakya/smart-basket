@@ -1,21 +1,11 @@
 "use client"
 
 import { Box, Button, CloseButton, Dialog, Heading, Icon, Link, Portal, VStack } from "@chakra-ui/react"
-import { useEffect, useState } from "react"
+import { useState } from "react"
 import { FaFileImport, FaInfoCircle, FaList, FaMapMarked } from "react-icons/fa"
-
-const createUID = () => {
-  if (!localStorage.uid) {
-    localStorage.uid = Math.round(Math.random() * 1000000)
-  }
-}
 
 export default function Home() {
   const [open, setOpen] = useState(false)
-
-  useEffect(() => {
-    createUID()
-  }, [])
 
   return (
     <VStack w="100%" align={"stretch"}>

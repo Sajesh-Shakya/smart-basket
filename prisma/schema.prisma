@@ -39,12 +39,12 @@ model ClaimedSharedCategory {
   categoryId   Int
   category     Category   @relation(fields: [categoryId], references: [id])
   name         String?
-  sharedListId Int
+  sharedListId String
   sharedList   SharedList @relation(fields: [sharedListId], references: [id])
 }
 
 model SharedList {
-  id                Int                     @id @default(autoincrement())
+  id                String                     @id
   createdAt         DateTime                @default(now())
   ownerId           Int
   claimedCategories ClaimedSharedCategory[]
