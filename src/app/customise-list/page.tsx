@@ -2,7 +2,7 @@
 
 import { Product } from "@/../generated/prisma"
 import getProducts, { StoreProduct } from "@/actions/getProducts"
-import JourneySteps from "@/components/journeySteps"
+import JourneySteps, { Journey } from "@/components/journeySteps"
 
 import ProductOption from "./productOption"
 
@@ -191,9 +191,21 @@ export default function ShoppingList() {
     router.push("/buy-items")
   }
 
+  const getJourney = (): [number, Journey] => {
+    const isGroup = localStorage.getItem("isGroup") === "true"
+    const isOwner = localStorage.getItem("isHost") === "true"
+    if (isGroup && isOwner) {
+      return [3, "group-host"]
+    } else if (isGroup) {
+      return [1, "group-guest"]
+    } else {
+      return [2, "single"]
+    }
+  }
+
   return (
     <VStack w="100%" align={"stretch"}>
-      <JourneySteps step={2} />
+      <JourneySteps step={getJourney()[0]} journey={getJourney()[1]} />
       <Heading size="2xl" alignSelf={"center"}>
         Customise Your List
       </Heading>

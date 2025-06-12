@@ -2,13 +2,13 @@
 
 import assignCategory from "@/actions/assignCategory"
 import getSharedList from "@/actions/getSharedList"
+import JourneySteps from "@/components/journeySteps"
 
 import {
   Alert,
   Box,
   Button,
   Clipboard,
-  Container,
   Flex,
   Heading,
   Icon,
@@ -65,7 +65,10 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   useEffect(() => {
     async function fetchList() {
       const sharedList = await getSharedList(listId)
-      setIsOwner(sharedList?.ownerId === parseInt(localStorage.getItem("uid")!))
+      if (sharedList?.ownerId === parseInt(localStorage.getItem("uid")!)) {
+        setIsOwner(true)
+        localStorage.setItem("isHost", "true")
+      }
 
       if (sharedList) {
         const formattedItems = sharedList.claimedCategories.reduce((acc, item) => {
@@ -120,6 +123,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   }, [listId, supabase])
 
   useEffect(() => {
+    localStorage.setItem("isGroup", "true")
     setUserName()
   }, [])
 
@@ -142,73 +146,81 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
     }
   }
 
-  return loading ? (
-    <VStack>
-      <Spinner />
-      <Text>Loading...</Text>
-    </VStack>
-  ) : (
-    <Container maxW="container.md" py={8}>
-      <VStack gap={6} align="stretch">
-        <Heading size="xl" textAlign="center">
-          Distribute Items
-        </Heading>
+  return (
+    <VStack w="100%" align={"stretch"}>
+      <JourneySteps step={isOwner ? 2 : 0} journey={isOwner ? "group-host" : "group-guest"} />
+      <Heading size="2xl" alignSelf={"center"}>
+        Shared List
+      </Heading>
 
-        <VStack gap={4} align="stretch">
-          {Object.entries(items).map(([id, { categoryName, assignee }]) => (
-            <Box key={id} p={4} borderWidth="1px" borderRadius="md">
-              <Flex justifyContent="space-between" alignItems="center">
-                <Text fontSize="lg">{categoryName}</Text>
-                {assignee ? (
-                  <Box px={4} py={1} borderRadius="md">
-                    {assignee}
-                  </Box>
-                ) : (
-                  <Button size="sm" onClick={() => assignItem(parseInt(id))}>
-                    Assign to me
-                  </Button>
-                )}
-              </Flex>
-            </Box>
-          ))}
+      {loading ? (
+        <VStack>
+          <Spinner />
+          <Text>Loading...</Text>
         </VStack>
+      ) : (
+        <>
+          {isOwner && (
+            <Box my={6}>
+              <Heading size="md" mb={2}>
+                Send to friends
+              </Heading>
+              <Clipboard.Root value={document.location.href}>
+                <Clipboard.Label textStyle="label">Copy this link and send to group members</Clipboard.Label>
+                <InputGroup endElement={<ClipboardIconButton />}>
+                  <Clipboard.Input asChild>
+                    <Input />
+                  </Clipboard.Input>
+                </InputGroup>
+              </Clipboard.Root>
+            </Box>
+          )}
 
-        {isOwner && (
-          <Box mt={6}>
-            <Heading size="md" mb={2}>
-              Send to friends
-            </Heading>
-            <Clipboard.Root value={document.location.href}>
-              <Clipboard.Label textStyle="label">Copy this link and send to group members</Clipboard.Label>
-              <InputGroup endElement={<ClipboardIconButton />}>
-                <Clipboard.Input asChild>
-                  <Input />
-                </Clipboard.Input>
-              </InputGroup>
-            </Clipboard.Root>
-          </Box>
-        )}
+          <Text mb={4}>Click &quot;Assign to me&quot; to claim an item.</Text>
 
-        <Button
-          onClick={continueSubmit}
-          disabled={myItems.length === 0}
-          size={"xl"}
-          variant="subtle"
-          colorPalette={"blue"}
-        >
-          Continue
-          <Icon>
-            <FaArrowRight />
-          </Icon>
-        </Button>
+          <VStack gap={4} align="stretch">
+            {Object.entries(items)
+              .sort((a, b) => (a[1].assignee ? 1 : -1) - (b[1].assignee ? 1 : -1))
+              .map(([id, { categoryName, assignee }]) => (
+                <Box key={id} p={4} borderWidth="1px" borderRadius="md">
+                  <Flex justifyContent="space-between" alignItems="center">
+                    <Text fontSize="lg">{categoryName}</Text>
+                    {assignee ? (
+                      <Box px={4} py={1} borderRadius="md">
+                        {assignee}
+                      </Box>
+                    ) : (
+                      <Button size="sm" onClick={() => assignItem(parseInt(id))}>
+                        Assign to me
+                      </Button>
+                    )}
+                  </Flex>
+                </Box>
+              ))}
+          </VStack>
 
-        {myItems.length === 0 && (
-          <Alert.Root status="info" title="No items selected">
-            <Alert.Indicator />
-            <Alert.Title>You need to select some items to carry on</Alert.Title>
-          </Alert.Root>
-        )}
-      </VStack>
-    </Container>
+          <Button
+            onClick={continueSubmit}
+            disabled={myItems.length === 0}
+            size={"xl"}
+            variant="subtle"
+            colorPalette={"blue"}
+            mt={4}
+          >
+            Continue
+            <Icon>
+              <FaArrowRight />
+            </Icon>
+          </Button>
+
+          {myItems.length === 0 && (
+            <Alert.Root status="info" title="No items selected">
+              <Alert.Indicator />
+              <Alert.Title>You need to select some items to continue</Alert.Title>
+            </Alert.Root>
+          )}
+        </>
+      )}
+    </VStack>
   )
 }

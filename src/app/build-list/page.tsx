@@ -68,7 +68,7 @@ export default function BuildList() {
 
   return (
     <VStack w="100%" align={"stretch"}>
-      <JourneySteps step={1} />
+      <JourneySteps step={1} journey={isGroup ? "group-host" : "single"} />
       <Heading size="2xl" alignSelf={"center"}>
         Build Your List
       </Heading>

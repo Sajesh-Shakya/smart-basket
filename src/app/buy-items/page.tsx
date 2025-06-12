@@ -2,7 +2,7 @@
 
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
 import { SelectedProducts } from "@/app/customise-list/page"
-import JourneySteps from "@/components/journeySteps"
+import JourneySteps, { Journey } from "@/components/journeySteps"
 
 import {
   Accordion,
@@ -156,9 +156,21 @@ export default function ListView() {
     return total
   }
 
+  const getJourney = (): [number, Journey] => {
+    const isGroup = localStorage.getItem("isGroup") === "true"
+    const isOwner = localStorage.getItem("isHost") === "true"
+    if (isGroup && isOwner) {
+      return [4, "group-host"]
+    } else if (isGroup) {
+      return [2, "group-guest"]
+    } else {
+      return [3, "single"]
+    }
+  }
+
   return (
     <VStack w="100%" align={"stretch"}>
-      <JourneySteps step={boughtEverything ? 4 : 3} />
+      <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
       <Heading size="2xl" alignSelf={"center"}>
         Buy Your Items
       </Heading>

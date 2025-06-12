@@ -19,7 +19,7 @@ export default function SetPreferences() {
 
   return (
     <VStack w="100%" align={"stretch"}>
-      <JourneySteps step={0} />
+      <JourneySteps step={0} journey={isGroup ? "group-host" : "single"} />
       <Heading size="2xl" alignSelf={"center"}>
         Tell Us Your Requirements
       </Heading>
