@@ -1,5 +1,4 @@
-import { Box, Icon, Stack, Text } from "@chakra-ui/react"
-import { Spinner } from "@chakra-ui/react"
+import { Box, Spinner, Stack, Text } from "@chakra-ui/react"
 import { useEffect, useState } from "react"
 import { FaBicycle, FaBus, FaCar, FaInfoCircle, FaWalking } from "react-icons/fa"
 
@@ -44,11 +43,9 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
       const results: Partial<TravelTimeResult> = {}
 
       try {
-        // Process each travel mode in parallel
         await Promise.all(
           travelModes.map(async mode => {
             try {
-              // Create LatLng objects once
               const originLatLng = new google.maps.LatLng(origin.lat, origin.lng)
               const destinationLatLng = new google.maps.LatLng(destination.lat, destination.lng)
 
@@ -60,21 +57,15 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
               })
 
               const element = response.rows[0]?.elements[0]
-              if (element?.status === "OK" && element.duration) {
-                results[mode] = element.duration.text
-              } else {
-                results[mode] = "N/A"
-              }
-            } catch (err) {
-              console.error(`Error getting ${mode} time:`, err)
+              results[mode] = element?.status === "OK" && element.duration ? element.duration.text : "N/A"
+            } catch {
               results[mode] = "Error"
             }
           }),
         )
 
         setTimes(results)
-      } catch (err) {
-        console.error("Error getting travel times:", err)
+      } catch {
         setError("Failed to load travel times")
       } finally {
         setIsLoading(false)
@@ -84,48 +75,52 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
     getTravelTimes()
   }, [origin, destination])
 
+  /* ------------ Loading ------------ */
   if (isLoading) {
     return (
-      <Box p={4} bg="white" borderRadius="md" boxShadow="sm" textAlign="center">
+      <Box p={4} borderRadius="md" boxShadow="sm" bg="white" _dark={{ bg: "gray.800" }} textAlign="center">
         <Spinner size="sm" mr={2} />
-        <Text>Calculating travel times...</Text>
+        <Text color="gray.800" _dark={{ color: "gray.100" }}>
+          Calculating travel times...
+        </Text>
       </Box>
     )
   }
 
+  /* ------------ Error ------------ */
   if (error) {
     return compact ? (
-      <Text fontSize="xs" color="gray.500">
+      <Text fontSize="xs" color="gray.600" _dark={{ color: "gray.500" }}>
         Travel times unavailable
       </Text>
     ) : (
-      <Box p={4} bg="red.50" borderRadius="md" color="red.600">
+      <Box p={4} borderRadius="md" bg="red.50" color="red.600" _dark={{ bg: "red.900", color: "red.200" }}>
         <Stack direction="row" gap={3}>
-          <Icon as={FaInfoCircle} />
+          <Box as={FaInfoCircle} />
           <Text>{error}</Text>
         </Stack>
       </Box>
     )
   }
 
+  /* ----------- Compact view ---------- */
   if (compact) {
     return (
       <Box display="flex" gap={2} flexWrap="wrap">
-        {Object.entries(MODE_STYLES).map(([mode, { icon: Icon, color }]) => (
+        {Object.entries(MODE_STYLES).map(([mode, { color }]) => (
           <Box
             key={mode}
             display="flex"
             alignItems="center"
             gap={1}
-            bg="gray.50"
             px={2}
             py={0.5}
             borderRadius="md"
-            borderLeft={`2px solid`}
+            borderLeft="2px solid"
             borderLeftColor={color}
           >
-            <Icon size={10} color={color} />
-            <Text fontSize="xs" fontWeight="medium">
+            <Box as={MODE_STYLES[mode as keyof typeof MODE_STYLES].icon} color={color} boxSize={4} />
+            <Text fontSize="xs" fontWeight="medium" color="gray.800" _dark={{ color: "gray.100" }} ml={1}>
               {times[mode as keyof TravelTimeResult] || "..."}
             </Text>
           </Box>
@@ -134,25 +129,28 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
     )
   }
 
+  /* ----------- Full view ----------- */
   return (
-    <Box p={4} bg="white" borderRadius="md" boxShadow="sm">
-      <Text fontWeight="bold" mb={3} fontSize="lg">
+    <Box p={4} borderRadius="md" boxShadow="sm">
+      <Text fontWeight="bold" mb={3} fontSize="lg" color="gray.800" _dark={{ color: "gray.100" }}>
         Travel Times {origin.label && destination.label && `from ${origin.label} to ${destination.label}`}
       </Text>
       <Stack direction="column" gap={3} align="stretch">
-        {Object.entries(MODE_STYLES).map(([mode, { icon: Icon, color, label }]) => (
+        {Object.entries(MODE_STYLES).map(([mode, { color, label }]) => (
           <Box key={mode} borderLeftWidth="3px" borderLeftColor={color} pl={3} py={1}>
             <Stack direction="row" gap={3} align="center">
-              <Icon color={color} />
-              <Text flex={1} fontSize="sm" color="gray.600">
+              <Box as={MODE_STYLES[mode as keyof typeof MODE_STYLES].icon} color={color} boxSize={4} />
+              <Text flex={1} fontSize="sm" color="gray.600" _dark={{ color: "gray.400" }} ml={1}>
                 {label}
               </Text>
-              <Text fontWeight="medium">{times[mode as keyof TravelTimeResult] || "N/A"}</Text>
+              <Text fontWeight="medium" color="gray.800" _dark={{ color: "gray.100" }}>
+                {times[mode as keyof TravelTimeResult] || "N/A"}
+              </Text>
             </Stack>
           </Box>
         ))}
       </Stack>
-      <Text mt={2} fontSize="xs" color="gray.500" fontStyle="italic">
+      <Text mt={2} fontSize="xs" fontStyle="italic" color="gray.600" _dark={{ color: "gray.400" }}>
         Times are approximate and may vary based on traffic conditions
       </Text>
     </Box>
