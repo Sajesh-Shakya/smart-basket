@@ -15,7 +15,7 @@ export default function SetPreferences() {
       <RadioCard.Root
         orientation="vertical"
         align="center"
-        defaultValue="false"
+        defaultValue={localStorage.getItem("isGroup") || "false"}
         my={"4"}
         size={"lg"}
         onValueChange={e => localStorage.setItem("isGroup", e.value!)}

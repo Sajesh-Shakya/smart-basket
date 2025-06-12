@@ -1,5 +1,6 @@
 "use client"
 
+import { createSharedList } from "@/actions/createSharedList"
 import { InputBox } from "@/app/build-list/inputBox"
 import { InputList } from "@/app/build-list/inputList"
 import SaveList from "@/app/build-list/saveList"
@@ -46,6 +47,19 @@ export default function BuildList() {
     if (products.length > 0) {
       const productsParam = products.map(item => `${encodeURIComponent(item)}`).join(",")
       router.push(`/${page}?products=${productsParam}`)
+    }
+  }
+
+  const handleDistributeToGroup = () => {
+    if (products.length > 0) {
+      createSharedList(products, parseInt(localStorage.getItem("uid")!))
+        .then(listId => {
+          router.push(`/shared-list/${listId}`)
+        })
+        .catch(error => {
+          console.error("Error creating shared list:", error)
+          alert("Failed to distribute list to group. Please try again.")
+        })
     }
   }
 
@@ -109,21 +123,36 @@ export default function BuildList() {
               <FaSave />
             </Icon>
           </Button>
-        </Dialog.Trigger>{" "}
+        </Dialog.Trigger>
       </Dialog.Root>
 
-      <Button
-        disabled={products.length === 0}
-        onClick={() => submitToPage("customise-list")}
-        size={"xl"}
-        variant="subtle"
-        colorPalette={"blue"}
-      >
-        Continue
-        <Icon>
-          <FaArrowRight />
-        </Icon>
-      </Button>
+      {localStorage.getItem("isGroup") === "true" ? (
+        <Button
+          disabled={products.length === 0}
+          onClick={handleDistributeToGroup}
+          size={"xl"}
+          variant="subtle"
+          colorPalette={"blue"}
+        >
+          Distribute to Group
+          <Icon>
+            <FaArrowRight />
+          </Icon>
+        </Button>
+      ) : (
+        <Button
+          disabled={products.length === 0}
+          onClick={() => submitToPage("customise-list")}
+          size={"xl"}
+          variant="subtle"
+          colorPalette={"blue"}
+        >
+          Continue
+          <Icon>
+            <FaArrowRight />
+          </Icon>
+        </Button>
+      )}
     </VStack>
   )
 }
