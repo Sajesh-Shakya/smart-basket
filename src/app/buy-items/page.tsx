@@ -22,37 +22,47 @@ export default function ListView() {
     }
   }>({})
 
-  useEffect(() => {
-    const fetchProducts = async () => {
-      try {
-        // will return localStorage uid or 0 if not set
+  const fetchProducts = React.useCallback(async () => {
+    try {
+      const selectedProducts: SelectedProducts = JSON.parse(localStorage.getItem("basket") || "{}")
+      const products = await getCartByStore(selectedProducts)
 
-        const selectedProducts: SelectedProducts = JSON.parse(localStorage.getItem("basket") || "{}")
-
-        const products = await getCartByStore(selectedProducts)
-
-        setStoreItems(products)
-
-        // Set the first store as selected by default
-        if (products.length > 0 && !selectedStoreId) {
-          setSelectedStoreId(products[0].store.id)
+      setStoreItems(prevItems => {
+        // Only update if the products have actually changed
+        if (JSON.stringify(prevItems) !== JSON.stringify(products)) {
+          return products
         }
+        return prevItems
+      })
 
-        // Initialize checkedItems state
-        const initialCheckedItems: { [storeId: number]: { [productId: number]: boolean } } = {}
-        products.forEach(storeItem => {
-          initialCheckedItems[storeItem.store.id] = {}
-          storeItem.products.forEach(product => {
-            initialCheckedItems[storeItem.store.id][product.id] = false
-          })
-        })
-        setCheckedItems(initialCheckedItems)
-      } catch (error) {
-        console.error("Error fetching products:", error)
+      // Set the first store as selected by default if none is selected
+      if (products.length > 0 && !selectedStoreId) {
+        setSelectedStoreId(products[0].store.id)
       }
+
+      // Only update checkedItems if it's empty (initial load)
+      setCheckedItems(prev => {
+        if (Object.keys(prev).length === 0) {
+          const initialCheckedItems: { [storeId: number]: { [productId: number]: boolean } } = {}
+          products.forEach(storeItem => {
+            initialCheckedItems[storeItem.store.id] = {}
+            storeItem.products.forEach(product => {
+              initialCheckedItems[storeItem.store.id][product.id] = false
+            })
+          })
+          return initialCheckedItems
+        }
+        return prev
+      })
+    } catch (error) {
+      console.error("Error fetching products:", error)
     }
-    fetchProducts()
   }, [selectedStoreId])
+
+  // Load products on initial mount only
+  useEffect(() => {
+    fetchProducts()
+  }, [fetchProducts])
 
   const handleDeleteItem = (storeId: number, productId: number) => {
     setStoreItems(prevItems =>
@@ -170,9 +180,9 @@ export default function ListView() {
             </Box>
           )}
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            {storeItems.map(storeItem => (
+            {storeItems.map((storeItem, index) => (
               <Box
-                key={storeItem.store.id}
+                key={`${storeItem.store.id}-${index}`}
                 borderWidth="1px"
                 borderRadius="lg"
                 p={4}
@@ -225,11 +235,18 @@ export default function ListView() {
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                     {storeItem.products.map(product => (
                       <div key={product.id} style={{ display: "flex", justifyContent: "space-between", gap: "16px" }}>
-                        <div style={{ display: "flex", gap: "16px", alignItems: "center" }}>
+                        <div
+                          style={{ display: "flex", gap: "16px", alignItems: "center" }}
+                          onClick={e => e.stopPropagation()}
+                        >
                           <input
                             type="checkbox"
                             checked={checkedItems[storeItem.store.id]?.[product.id] || false}
-                            onChange={e => handleCheckboxChange(storeItem.store.id, product.id, e.target.checked)}
+                            onChange={e => {
+                              e.stopPropagation()
+                              handleCheckboxChange(storeItem.store.id, product.id, e.target.checked)
+                            }}
+                            onClick={e => e.stopPropagation()}
                             style={{
                               width: "18px",
                               height: "18px",
