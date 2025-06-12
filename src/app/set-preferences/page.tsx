@@ -12,7 +12,14 @@ export default function SetPreferences() {
       <Heading size="2xl" alignSelf={"center"}>
         Tell Us Your Requirements
       </Heading>
-      <RadioCard.Root orientation="vertical" align="center" defaultValue="false" my={"4"} size={"lg"}>
+      <RadioCard.Root
+        orientation="vertical"
+        align="center"
+        defaultValue="false"
+        my={"4"}
+        size={"lg"}
+        onValueChange={e => localStorage.setItem("isGroup", e.value!)}
+      >
         <Group attached orientation={"horizontal"}>
           <RadioCard.Item value={"false"}>
             <RadioCard.ItemHiddenInput />
