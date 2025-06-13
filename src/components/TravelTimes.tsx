@@ -1,5 +1,6 @@
-import { Box, Spinner, Stack, Text } from "@chakra-ui/react"
-import { useEffect, useState } from "react"
+import { Box, Flex, HStack, Spinner, Stack, Tag, Text } from "@chakra-ui/react"
+import React, { useEffect, useState } from "react"
+import { IconType } from "react-icons"
 import { FaBicycle, FaBus, FaCar, FaInfoCircle, FaWalking } from "react-icons/fa"
 
 interface TravelTimesProps {
@@ -15,11 +16,17 @@ interface TravelTimeResult {
   walking: string
 }
 
+type ModeStyle = {
+  icon: IconType
+  color: string
+  label: string
+}
+
 const MODE_STYLES = {
-  driving: { icon: FaCar, color: "blue.500", label: "Driving" },
-  bicycling: { icon: FaBicycle, color: "green.500", label: "Cycling" },
-  transit: { icon: FaBus, color: "purple.500", label: "Public Transport" },
-  walking: { icon: FaWalking, color: "orange.500", label: "Walking" },
+  driving: { icon: FaCar, color: "blue", label: "Driving" },
+  bicycling: { icon: FaBicycle, color: "green", label: "Cycling" },
+  transit: { icon: FaBus, color: "purple", label: "Public Transport" },
+  walking: { icon: FaWalking, color: "orange", label: "Walking" },
 } as const
 
 const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps) => {
@@ -106,26 +113,18 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
   /* ----------- Compact view ---------- */
   if (compact) {
     return (
-      <Box display="flex" gap={2} flexWrap="wrap">
-        {Object.entries(MODE_STYLES).map(([mode, { color }]) => (
-          <Box
-            key={mode}
-            display="flex"
-            alignItems="center"
-            gap={1}
-            px={2}
-            py={0.5}
-            borderRadius="md"
-            borderLeft="2px solid"
-            borderLeftColor={color}
-          >
-            <Box as={MODE_STYLES[mode as keyof typeof MODE_STYLES].icon} color={color} boxSize={4} />
-            <Text fontSize="xs" fontWeight="medium" color="gray.800" _dark={{ color: "gray.100" }} ml={1}>
-              {times[mode as keyof TravelTimeResult] || "..."}
-            </Text>
-          </Box>
+      <Flex wrap={"wrap"} gap={"2"} mb={4}>
+        {Object.entries(MODE_STYLES).map(([mode, { color, label, icon: TravelIcon }]: [string, ModeStyle]) => (
+          <Tag.Root key={mode} colorPalette={color}>
+            <Tag.StartElement>
+              <TravelIcon />
+            </Tag.StartElement>
+            <Tag.Label fontWeight="medium">
+              {label} {times[mode as keyof typeof MODE_STYLES]}
+            </Tag.Label>
+          </Tag.Root>
         ))}
-      </Box>
+      </Flex>
     )
   }
 
@@ -135,21 +134,30 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
       <Text fontWeight="bold" mb={3} fontSize="lg" color="gray.800" _dark={{ color: "gray.100" }}>
         Travel Times {origin.label && destination.label && `from ${origin.label} to ${destination.label}`}
       </Text>
-      <Stack direction="column" gap={3} align="stretch">
-        {Object.entries(MODE_STYLES).map(([mode, { color, label }]) => (
-          <Box key={mode} borderLeftWidth="3px" borderLeftColor={color} pl={3} py={1}>
-            <Stack direction="row" gap={3} align="center">
-              <Box as={MODE_STYLES[mode as keyof typeof MODE_STYLES].icon} color={color} boxSize={4} />
-              <Text flex={1} fontSize="sm" color="gray.600" _dark={{ color: "gray.400" }} ml={1}>
-                {label}
-              </Text>
-              <Text fontWeight="medium" color="gray.800" _dark={{ color: "gray.100" }}>
-                {times[mode as keyof TravelTimeResult] || "N/A"}
-              </Text>
-            </Stack>
-          </Box>
+      <HStack gap={3} align="stretch">
+        {Object.entries(MODE_STYLES).map(([mode, { color, label, icon: Icon }]: [string, ModeStyle]) => (
+          <Tag.Root key={mode}>
+            <Tag.StartElement>
+              <Icon />
+            </Tag.StartElement>
+            <Tag.Label color={color} fontWeight="medium">
+              {label} {times[mode as keyof typeof MODE_STYLES]}
+            </Tag.Label>
+          </Tag.Root>
+
+          // <Box key={mode} borderLeftWidth="3px" borderLeftColor={color} pl={3} py={1}>
+          //   <Stack direction="row" gap={3} align="center">
+          //     <Box as={MODE_STYLES[mode as keyof typeof MODE_STYLES].icon} color={color} boxSize={4} />
+          //     <Text flex={1} fontSize="sm" color="gray.600" _dark={{ color: "gray.400" }} ml={1}>
+          //       {label}
+          //     </Text>
+          //     <Text fontWeight="medium" color="gray.800" _dark={{ color: "gray.100" }}>
+          //       {times[mode as keyof TravelTimeResult] || "N/A"}
+          //     </Text>
+          //   </Stack>
+          // </Box>
         ))}
-      </Stack>
+      </HStack>
       <Text mt={2} fontSize="xs" fontStyle="italic" color="gray.600" _dark={{ color: "gray.400" }}>
         Times are approximate and may vary based on traffic conditions
       </Text>
