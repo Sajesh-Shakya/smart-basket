@@ -27,10 +27,43 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
   const [isLoading, setIsLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
 
+  // Generate a unique key for localStorage based on origin and destination
+  const getCacheKey = () => {
+    return `travelTimes_${origin.lat},${origin.lng}_${destination.lat},${destination.lng}`
+  }
+
+  // Load cached times from localStorage
+  const loadCachedTimes = (): Partial<TravelTimeResult> | null => {
+    try {
+      const cached = localStorage.getItem(getCacheKey())
+      return cached ? JSON.parse(cached) : null
+    } catch (e) {
+      console.error("Failed to load cached travel times", e)
+      return null
+    }
+  }
+
+  // Save times to localStorage
+  const saveTimesToCache = (times: Partial<TravelTimeResult>) => {
+    try {
+      localStorage.setItem(getCacheKey(), JSON.stringify(times))
+    } catch (e) {
+      console.error("Failed to cache travel times", e)
+    }
+  }
+
   useEffect(() => {
     const getTravelTimes = async () => {
       setIsLoading(true)
       setError(null)
+
+      // Check for cached times first
+      const cachedTimes = loadCachedTimes()
+      if (cachedTimes) {
+        setTimes(cachedTimes)
+        setIsLoading(false)
+        return
+      }
 
       if (!window.google?.maps?.DistanceMatrixService) {
         setError("Distance Matrix API not loaded")
@@ -65,7 +98,9 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
         )
 
         setTimes(results)
-      } catch {
+        saveTimesToCache(results)
+      } catch (e) {
+        console.error("Error fetching travel times:", e)
         setError("Failed to load travel times")
       } finally {
         setIsLoading(false)
