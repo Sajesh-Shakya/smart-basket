@@ -223,14 +223,14 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
                           <Icon size={"sm"}>
                             <FaUserMinus />
                           </Icon>
-                          Unclaim
+                          <Text>Unclaim</Text>
                         </Button>
                       ) : (
                         <Button size="sm" variant="plain" cursor={"default"}>
                           <Icon size="sm">
                             <FaUser />
                           </Icon>{" "}
-                          {assignee}
+                          <Text>{assignee}</Text>
                         </Button>
                       )
                     ) : (
@@ -238,7 +238,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
                         <Icon size={"sm"}>
                           <FaUserPlus />
                         </Icon>
-                        Claim
+                        <Text>Claim</Text>
                       </Button>
                     )}
                   </Flex>
