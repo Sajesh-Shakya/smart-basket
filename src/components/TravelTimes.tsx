@@ -1,5 +1,5 @@
 import { Box, Flex, HStack, Spinner, Stack, Tag, Text } from "@chakra-ui/react"
-import React, { useEffect, useState } from "react"
+import React, { useCallback, useEffect, useState } from "react"
 import { IconType } from "react-icons"
 import { FaBicycle, FaBus, FaCar, FaInfoCircle, FaWalking } from "react-icons/fa"
 
@@ -35,12 +35,12 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
   const [error, setError] = useState<string | null>(null)
 
   // Generate a unique key for localStorage based on origin and destination
-  const getCacheKey = () => {
+  const getCacheKey = useCallback(() => {
     return `travelTimes_${origin.lat},${origin.lng}_${destination.lat},${destination.lng}`
-  }
+  }, [destination.lat, destination.lng, origin.lat, origin.lng])
 
   // Load cached times from localStorage
-  const loadCachedTimes = (): Partial<TravelTimeResult> | null => {
+  const loadCachedTimes = useCallback((): Partial<TravelTimeResult> | null => {
     try {
       const cached = localStorage.getItem(getCacheKey())
       return cached ? JSON.parse(cached) : null
@@ -48,16 +48,19 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
       console.error("Failed to load cached travel times", e)
       return null
     }
-  }
+  }, [getCacheKey])
 
   // Save times to localStorage
-  const saveTimesToCache = (times: Partial<TravelTimeResult>) => {
-    try {
-      localStorage.setItem(getCacheKey(), JSON.stringify(times))
-    } catch (e) {
-      console.error("Failed to cache travel times", e)
-    }
-  }
+  const saveTimesToCache = useCallback(
+    (times: Partial<TravelTimeResult>) => {
+      try {
+        localStorage.setItem(getCacheKey(), JSON.stringify(times))
+      } catch (e) {
+        console.error("Failed to cache travel times", e)
+      }
+    },
+    [getCacheKey],
+  )
 
   useEffect(() => {
     const getTravelTimes = async () => {
@@ -115,7 +118,7 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
     }
 
     getTravelTimes()
-  }, [origin, destination])
+  }, [origin, destination, loadCachedTimes, saveTimesToCache])
 
   /* ------------ Loading ------------ */
   if (isLoading) {
