@@ -1,26 +1,41 @@
 "use client"
 
 import { ProductsByStore, getCartByStore } from "@/actions/getCartByStore"
+import { StoreItems } from "@/app/buy-items/storeItems"
 import { SelectedProducts } from "@/app/customise-list/page"
 import StoreMap from "@/components/StoreMap"
 import TravelTimes from "@/components/TravelTimes"
 import JourneySteps, { Journey } from "@/components/journeySteps"
+import QuantityAdjuster from "@/components/quantityAdjuster"
 import { useUserLocation } from "@/hooks/useUserLocation"
 
-import { Box, ButtonGroup, Container, Flex, Heading, Text, VStack } from "@chakra-ui/react"
-import React from "react"
-import { useEffect, useState } from "react"
-import { FaChevronDown, FaChevronUp, FaEdit, FaInfoCircle, FaTrash } from "react-icons/fa"
+import {
+  Alert,
+  Box,
+  Button,
+  Dialog,
+  Field,
+  Heading,
+  Input,
+  InputGroup,
+  NumberInput,
+  RadioCard,
+  Text,
+  VStack,
+} from "@chakra-ui/react"
+import React, { useEffect, useState } from "react"
+
+export type CheckedItems = {
+  [storeId: number]: {
+    [productId: number]: boolean
+  }
+}
 
 export default function ListView() {
   const [boughtEverything, setBoughtEverything] = useState(false)
   const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
-  const [selectedStoreId, setSelectedStoreId] = useState<number | null>(null)
-  const [checkedItems, setCheckedItems] = useState<{
-    [storeId: number]: {
-      [productId: number]: boolean
-    }
-  }>({})
+  const [selectedStoreId, setSelectedStoreId] = useState<number>(0)
+  const [checkedItems, setCheckedItems] = useState<CheckedItems>({})
 
   const fetchProducts = React.useCallback(async () => {
     try {
@@ -167,173 +182,146 @@ export default function ListView() {
     }
   }
 
-  const [expandedStores, setExpandedStores] = useState<number[]>([])
+  const { userLocation, isLoading: isLoadingLocation, error: locationError } = useUserLocation()
 
-  const toggleStore = (storeId: number) => {
-    setExpandedStores(prev => (prev.includes(storeId) ? prev.filter(id => id !== storeId) : [...prev, storeId]))
+  function renderStoreMap() {
+    const selectedStore = storeItems.find(item => item.store.id === selectedStoreId)?.store || storeItems[0].store
+    return <StoreMap lat={selectedStore.latitude} lng={selectedStore.longitude} storeName={selectedStore.name} />
   }
 
-  const { userLocation, isLoading: isLoadingLocation, error: locationError } = useUserLocation()
+  // For item editing
+  const [itemEditName, setItemEditName] = React.useState("")
+  const [itemEditPrice, setItemEditPrice] = React.useState<number | null>(0)
+  const [itemEditQuantity, setItemEditQuantity] = React.useState(1)
+  const [editingItem, setEditingItem] = React.useState<{ storeId: number; productId: number } | null>(null)
+
+  const submitEdit = () => {
+    if (editingItem) {
+      const { storeId, productId } = editingItem
+      setStoreItems(prevItems =>
+        prevItems.map(storeItem => {
+          if (storeItem.store.id === storeId) {
+            return {
+              ...storeItem,
+              products: storeItem.products.map(product => {
+                if (product.id === productId) {
+                  return {
+                    ...product,
+                    name: itemEditName,
+                    price: (itemEditPrice || 0) * 100,
+                    quantity: itemEditQuantity,
+                  }
+                }
+                return product
+              }),
+            }
+          }
+          return storeItem
+        }),
+      )
+      setEditingItem(null)
+    }
+  }
 
   return (
     <VStack w="100%" align={"stretch"}>
-      {typeof localStorage !== "undefined" && (
-        <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
-      )}
-      <Heading size="2xl" alignSelf={"center"}>
-        Your Shopping List
-      </Heading>
-      <Container maxW="container.xl">
-        <Box mt={8}>
-          {locationError && (
-            <Box bg="yellow.50" p={3} borderRadius="md" mb={4} display="flex" alignItems="center" gap={2}>
-              <FaInfoCircle color="#D69E2E" />
-              <Text color="yellow.800" fontSize="sm">
-                {locationError}
-              </Text>
-            </Box>
-          )}
-          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            {storeItems.map((storeItem, index) => (
-              <Box
-                key={`${storeItem.store.id}-${index}`}
-                borderWidth="1px"
-                borderRadius="lg"
-                p={4}
-                cursor="pointer"
-                onClick={() => {
-                  setSelectedStoreId(storeItem.store.id)
-                  toggleStore(storeItem.store.id)
-                }}
-                borderColor={selectedStoreId === storeItem.store.id ? "blue.500" : "gray.200"}
-                style={{ borderWidth: selectedStoreId === storeItem.store.id ? "2px" : "1px" }}
-                transition="all 0.2s"
-              >
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                  <Flex direction="column">
-                    <h2
-                      style={{
-                        fontSize: "1.25rem",
-                        fontWeight: "bold",
-                        color: selectedStoreId === storeItem.store.id ? "#3182ce" : "inherit",
-                        margin: 0,
-                      }}
-                    >
-                      {storeItem.store.name}
-                    </h2>
-                    {!isLoadingLocation && userLocation && (
-                      <Box mt={1}>
-                        <TravelTimes
-                          origin={userLocation}
-                          destination={{
-                            lat: storeItem.store.latitude,
-                            lng: storeItem.store.longitude,
-                            label: storeItem.store.name,
-                          }}
-                          compact={true}
-                        />
-                      </Box>
-                    )}
-                  </Flex>
-                  <button
-                    onClick={e => {
-                      e.stopPropagation()
-                      toggleStore(storeItem.store.id)
-                    }}
-                    style={{ background: "none", border: "none", cursor: "pointer" }}
+      <Dialog.Root placement={"center"} open={editingItem !== null} onOpenChange={() => setEditingItem(null)}>
+        <Dialog.Backdrop />
+        <Dialog.Positioner>
+          <Dialog.Content m={4}>
+            <Dialog.CloseTrigger />
+            <Dialog.Header>
+              <Dialog.Title>Edit Item</Dialog.Title>
+            </Dialog.Header>
+            <Dialog.Body>
+              <VStack gap={4}>
+                <Field.Root required>
+                  <Field.Label>
+                    Item Name <Field.RequiredIndicator />
+                  </Field.Label>
+                  <Input
+                    value={itemEditName}
+                    onChange={e => setItemEditName(e.target.value)}
+                    placeholder="Enter item name"
+                  />
+                </Field.Root>
+                <Field.Root required>
+                  <Field.Label>
+                    Item Price <Field.RequiredIndicator />
+                  </Field.Label>
+                  <NumberInput.Root
+                    step={0.01}
+                    value={itemEditPrice?.toString()}
+                    onValueChange={e => setItemEditPrice(isNaN(e.valueAsNumber) ? null : e.valueAsNumber)}
                   >
-                    {expandedStores.includes(storeItem.store.id) ? <FaChevronUp /> : <FaChevronDown />}
-                  </button>
-                </div>
-                {expandedStores.includes(storeItem.store.id) && (
-                  <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                    {storeItem.products.map(product => (
-                      <div key={product.id} style={{ display: "flex", justifyContent: "space-between", gap: "16px" }}>
-                        <div
-                          style={{ display: "flex", gap: "16px", alignItems: "center" }}
-                          onClick={e => e.stopPropagation()}
-                        >
-                          <input
-                            type="checkbox"
-                            checked={checkedItems[storeItem.store.id]?.[product.id] || false}
-                            onChange={e => {
-                              e.stopPropagation()
-                              handleCheckboxChange(storeItem.store.id, product.id, e.target.checked)
-                            }}
-                            onClick={e => e.stopPropagation()}
-                            style={{
-                              width: "18px",
-                              height: "18px",
-                              cursor: "pointer",
-                            }}
-                          />
-                          <Text
-                            as={checkedItems[storeItem.store.id]?.[product.id] ? "s" : "span"}
-                            color={checkedItems[storeItem.store.id]?.[product.id] ? "gray.500" : "inherit"}
-                          >
-                            {product.name} - £{(product.price / 100).toFixed(2)}
-                          </Text>
-                        </div>
-                        <ButtonGroup size="sm" variant="ghost">
-                          <button
-                            aria-label="Edit item"
-                            onClick={(e: React.MouseEvent<HTMLButtonElement>) => {
-                              e.stopPropagation()
-                              // TODO: Implement edit functionality
-                            }}
-                            style={{
-                              background: "none",
-                              border: "none",
-                              cursor: "pointer",
-                              padding: "4px",
-                              margin: "0 2px",
-                            }}
-                          >
-                            <FaEdit />
-                          </button>
-                          <button
-                            aria-label="Delete item"
-                            onClick={(e: React.MouseEvent<HTMLButtonElement>) => {
-                              e.stopPropagation()
-                              handleDeleteItem(storeItem.store.id, product.id)
-                            }}
-                            style={{
-                              background: "none",
-                              border: "none",
-                              cursor: "pointer",
-                              padding: "4px",
-                              margin: "0 2px",
-                              color: "#E53E3E",
-                            }}
-                          >
-                            <FaTrash />
-                          </button>
-                        </ButtonGroup>
-                      </div>
-                    ))}
-                  </div>
+                    <NumberInput.Control />
+                    <InputGroup startAddon={"£"}>
+                      <NumberInput.Input placeholder="Enter item price" />
+                    </InputGroup>
+                  </NumberInput.Root>
+                </Field.Root>
+                <Field.Root required>
+                  <Field.Label>
+                    Item Quantity <Field.RequiredIndicator />
+                  </Field.Label>
+                  <QuantityAdjuster onChange={setItemEditQuantity} initialValue={itemEditQuantity} />
+                </Field.Root>
+                <Button onClick={submitEdit}>Confirm</Button>
+              </VStack>
+            </Dialog.Body>
+          </Dialog.Content>
+        </Dialog.Positioner>
+        {typeof localStorage !== "undefined" && (
+          <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
+        )}
+        <Heading size="2xl" alignSelf={"center"}>
+          Your Shopping List
+        </Heading>
+
+        <RadioCard.Root value={selectedStoreId.toString()} onValueChange={e => setSelectedStoreId(parseInt(e.value!))}>
+          {storeItems.map((storeItem, index) => (
+            <Box onClick={() => setSelectedStoreId(storeItem.store.id)} key={index}>
+              <StoreItems
+                storeItems={storeItem}
+                checkedItems={checkedItems}
+                handleCheckboxChange={handleCheckboxChange}
+                handleDeleteItem={handleDeleteItem}
+                setItemEditName={setItemEditName}
+                setItemEditPrice={setItemEditPrice}
+                setItemEditQuantity={setItemEditQuantity}
+                setItemEditStoreId={productId => setEditingItem({ storeId: storeItem.store.id, productId })}
+              >
+                {!isLoadingLocation && userLocation && (
+                  <TravelTimes
+                    origin={userLocation}
+                    destination={{
+                      lat: storeItem.store.latitude,
+                      lng: storeItem.store.longitude,
+                      label: storeItem.store.name,
+                    }}
+                    compact={true}
+                  />
                 )}
-              </Box>
-            ))}
-          </div>
-        </Box>
-      </Container>
-      <Box borderTop="1px" borderColor="gray.200" pt={6} pb={6}>
+              </StoreItems>
+            </Box>
+          ))}
+        </RadioCard.Root>
+
         <Text fontWeight="bold" mb={4} fontSize="lg">
           Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
         </Text>
-        {storeItems.length > 0 &&
-          selectedStoreId &&
-          (() => {
-            const selectedStore =
-              storeItems.find(item => item.store.id === selectedStoreId)?.store || storeItems[0].store
-            return (
-              <Box maxW="600px" mx="auto" mt={6}>
-                <StoreMap lat={selectedStore.latitude} lng={selectedStore.longitude} storeName={selectedStore.name} />
-              </Box>
-            )
-          })()}
-      </Box>
+
+        {storeItems.length > 0 && selectedStoreId && renderStoreMap()}
+        {locationError && (
+          <Alert.Root status="warning" mb={4}>
+            <Alert.Indicator />
+            <Alert.Content>
+              <Alert.Title fontWeight="bold">Location Error</Alert.Title>
+              <Alert.Description>{locationError}</Alert.Description>
+            </Alert.Content>
+          </Alert.Root>
+        )}
+      </Dialog.Root>
     </VStack>
   )
 }
