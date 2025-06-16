@@ -152,14 +152,12 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
   if (compact) {
     return (
       <Flex wrap={"wrap"} gap={"2"} mb={4}>
-        {Object.entries(MODE_STYLES).map(([mode, { color, label, icon: TravelIcon }]: [string, ModeStyle]) => (
+        {Object.entries(MODE_STYLES).map(([mode, { color, icon: TravelIcon }]: [string, ModeStyle]) => (
           <Tag.Root key={mode} colorPalette={color}>
             <Tag.StartElement>
               <TravelIcon />
             </Tag.StartElement>
-            <Tag.Label fontWeight="medium">
-              {label} {times[mode as keyof typeof MODE_STYLES]}
-            </Tag.Label>
+            <Tag.Label fontWeight="medium">{times[mode as keyof typeof MODE_STYLES]}</Tag.Label>
           </Tag.Root>
         ))}
       </Flex>

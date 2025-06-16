@@ -6,9 +6,23 @@ import { SelectedProducts } from "@/app/customise-list/page"
 import StoreMap from "@/components/StoreMap"
 import TravelTimes from "@/components/TravelTimes"
 import JourneySteps, { Journey } from "@/components/journeySteps"
+import QuantityAdjuster from "@/components/quantityAdjuster"
 import { useUserLocation } from "@/hooks/useUserLocation"
 
-import { Alert, Box, Heading, RadioCard, Text, VStack } from "@chakra-ui/react"
+import {
+  Alert,
+  Box,
+  Button,
+  Dialog,
+  Field,
+  Heading,
+  Input,
+  InputGroup,
+  NumberInput,
+  RadioCard,
+  Text,
+  VStack,
+} from "@chakra-ui/react"
 import React, { useEffect, useState } from "react"
 
 export type CheckedItems = {
@@ -175,54 +189,143 @@ export default function ListView() {
     return <StoreMap lat={selectedStore.latitude} lng={selectedStore.longitude} storeName={selectedStore.name} />
   }
 
+  // For item editing
+  const [itemEditName, setItemEditName] = React.useState("")
+  const [itemEditPrice, setItemEditPrice] = React.useState<number | null>(0)
+  const [itemEditQuantity, setItemEditQuantity] = React.useState(1)
+  const [editingItem, setEditingItem] = React.useState<{ storeId: number; productId: number } | null>(null)
+
+  const submitEdit = () => {
+    if (editingItem) {
+      const { storeId, productId } = editingItem
+      console.log(editingItem)
+      setStoreItems(prevItems => {
+        const toReturn = prevItems.map(storeItem => {
+          if (storeItem.store.id === storeId) {
+            return {
+              ...storeItem,
+              products: storeItem.products.map(product => {
+                if (product.id === productId) {
+                  console.log("gottem")
+                  return {
+                    ...product,
+                    name: itemEditName,
+                    price: (itemEditPrice || 0) * 100,
+                    quantity: itemEditQuantity,
+                  }
+                }
+                return product
+              }),
+            }
+          }
+          return storeItem
+        })
+        console.log(toReturn)
+        return toReturn
+      })
+      setEditingItem(null)
+    }
+  }
+
   return (
     <VStack w="100%" align={"stretch"}>
-      {typeof localStorage !== "undefined" && (
-        <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
-      )}
-      <Heading size="2xl" alignSelf={"center"}>
-        Your Shopping List
-      </Heading>
+      <Dialog.Root placement={"center"} open={editingItem !== null} onOpenChange={() => setEditingItem(null)}>
+        <Dialog.Backdrop />
+        <Dialog.Positioner>
+          <Dialog.Content m={4}>
+            <Dialog.CloseTrigger />
+            <Dialog.Header>
+              <Dialog.Title>Edit Item</Dialog.Title>
+            </Dialog.Header>
+            <Dialog.Body>
+              <VStack gap={4}>
+                <Field.Root required>
+                  <Field.Label>
+                    Item Name <Field.RequiredIndicator />
+                  </Field.Label>
+                  <Input
+                    value={itemEditName}
+                    onChange={e => setItemEditName(e.target.value)}
+                    placeholder="Enter item name"
+                  />
+                </Field.Root>
+                <Field.Root required>
+                  <Field.Label>
+                    Item Price <Field.RequiredIndicator />
+                  </Field.Label>
+                  <NumberInput.Root
+                    step={0.01}
+                    value={itemEditPrice?.toString()}
+                    onValueChange={e => setItemEditPrice(isNaN(e.valueAsNumber) ? null : e.valueAsNumber)}
+                  >
+                    <NumberInput.Control />
+                    <InputGroup startAddon={"£"}>
+                      <NumberInput.Input placeholder="Enter item price" />
+                    </InputGroup>
+                  </NumberInput.Root>
+                </Field.Root>
+                <Field.Root required>
+                  <Field.Label>
+                    Item Quantity <Field.RequiredIndicator />
+                  </Field.Label>
+                  <QuantityAdjuster onChange={setItemEditQuantity} initialValue={itemEditQuantity} />
+                </Field.Root>
+                <Button onClick={submitEdit}>Confirm</Button>
+              </VStack>
+            </Dialog.Body>
+          </Dialog.Content>
+        </Dialog.Positioner>
+        {typeof localStorage !== "undefined" && (
+          <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
+        )}
+        <Heading size="2xl" alignSelf={"center"}>
+          Your Shopping List
+        </Heading>
 
-      <RadioCard.Root value={selectedStoreId.toString()} onValueChange={e => setSelectedStoreId(parseInt(e.value!))}>
-        {storeItems.map((storeItem, index) => (
-          <Box onClick={() => setSelectedStoreId(storeItem.store.id)} key={index}>
-            <StoreItems
-              storeItem={storeItem}
-              checkedItems={checkedItems}
-              handleCheckboxChange={handleCheckboxChange}
-              handleDeleteItem={handleDeleteItem}
-            >
-              {!isLoadingLocation && userLocation && (
-                <TravelTimes
-                  origin={userLocation}
-                  destination={{
-                    lat: storeItem.store.latitude,
-                    lng: storeItem.store.longitude,
-                    label: storeItem.store.name,
-                  }}
-                  compact={true}
-                />
-              )}
-            </StoreItems>
-          </Box>
-        ))}
-      </RadioCard.Root>
+        <RadioCard.Root value={selectedStoreId.toString()} onValueChange={e => setSelectedStoreId(parseInt(e.value!))}>
+          {storeItems.map((storeItem, index) => (
+            <Box onClick={() => setSelectedStoreId(storeItem.store.id)} key={index}>
+              <StoreItems
+                storeItems={storeItem}
+                checkedItems={checkedItems}
+                handleCheckboxChange={handleCheckboxChange}
+                handleDeleteItem={handleDeleteItem}
+                setItemEditName={setItemEditName}
+                setItemEditPrice={setItemEditPrice}
+                setItemEditQuantity={setItemEditQuantity}
+                setItemEditStoreId={productId => setEditingItem({ storeId: storeItem.store.id, productId })}
+              >
+                {!isLoadingLocation && userLocation && (
+                  <TravelTimes
+                    origin={userLocation}
+                    destination={{
+                      lat: storeItem.store.latitude,
+                      lng: storeItem.store.longitude,
+                      label: storeItem.store.name,
+                    }}
+                    compact={true}
+                  />
+                )}
+              </StoreItems>
+            </Box>
+          ))}
+        </RadioCard.Root>
 
-      <Text fontWeight="bold" mb={4} fontSize="lg">
-        Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
-      </Text>
+        <Text fontWeight="bold" mb={4} fontSize="lg">
+          Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
+        </Text>
 
-      {locationError && (
-        <Alert.Root status="warning" mb={4}>
-          <Alert.Indicator />
-          <Alert.Content>
-            <Alert.Title fontWeight="bold">Location Error</Alert.Title>
-            <Alert.Description>{locationError}</Alert.Description>
-          </Alert.Content>
-        </Alert.Root>
-      )}
-      {storeItems.length > 0 && selectedStoreId && renderStoreMap()}
+        {storeItems.length > 0 && selectedStoreId && renderStoreMap()}
+        {locationError && (
+          <Alert.Root status="warning" mb={4}>
+            <Alert.Indicator />
+            <Alert.Content>
+              <Alert.Title fontWeight="bold">Location Error</Alert.Title>
+              <Alert.Description>{locationError}</Alert.Description>
+            </Alert.Content>
+          </Alert.Root>
+        )}
+      </Dialog.Root>
     </VStack>
   )
 }
