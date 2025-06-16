@@ -11,9 +11,14 @@ export default function HomeFAB() {
 
   return (
     pathname !== "/" && (
-      <Box position="absolute" bottom={5} left={5}>
+      <Box
+        position="fixed"
+        bottom={"10px"}
+        left={"calc(calc(calc(100vw - min(100vw, calc(100vh * 9 / 16))) / 2) + 10px)"}
+        zIndex={10000}
+      >
         <Link href="/">
-          <IconButton aria-label="Home" size="lg" rounded="full">
+          <IconButton aria-label="Home" size="lg" rounded="full" shadow={"lg"}>
             <FaHome />
           </IconButton>
         </Link>
