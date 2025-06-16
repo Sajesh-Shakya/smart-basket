@@ -2,22 +2,12 @@
 
 import { Product } from "@/../generated/prisma"
 import getProducts, { StoreProduct } from "@/actions/getProducts"
+import { StoreSelector } from "@/app/customise-list/storeSelector"
 import JourneySteps, { Journey } from "@/components/journeySteps"
 
 import ProductOption from "./productOption"
 
-import {
-  Button,
-  Heading,
-  Icon,
-  List,
-  Portal,
-  Select,
-  Spinner,
-  Stack,
-  VStack,
-  createListCollection,
-} from "@chakra-ui/react"
+import { Button, Heading, Icon, List, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
@@ -31,52 +21,6 @@ export type SelectedProducts = {
 
 export type ProductWithStore = Product & {
   store: string
-}
-
-interface StoreSelectorProps {
-  storeProducts: StoreProduct[]
-  selectedStores: number[]
-  setSelectedStores: (stores: number[]) => void
-}
-
-function StoreSelector({ storeProducts, selectedStores, setSelectedStores }: StoreSelectorProps) {
-  const storesCollection = createListCollection({
-    items: storeProducts.map(({ store }, index) => ({
-      value: index.toString(),
-      label: store,
-    })),
-  })
-
-  return (
-    <Select.Root
-      collection={storesCollection}
-      value={selectedStores.map(store => store.toString())}
-      onValueChange={e => setSelectedStores(e.value.map(value => parseInt(value)))}
-      multiple
-    >
-      <Select.HiddenSelect />
-      <Select.Control>
-        <Select.Trigger>
-          <Select.ValueText placeholder="Select a shop" />
-        </Select.Trigger>
-        <Select.IndicatorGroup>
-          <Select.Indicator />
-        </Select.IndicatorGroup>
-      </Select.Control>
-      <Portal>
-        <Select.Positioner>
-          <Select.Content>
-            {storesCollection.items.map(store => (
-              <Select.Item item={store} key={store.value}>
-                <Select.ItemText>{store.label}</Select.ItemText>
-                <Select.ItemIndicator />
-              </Select.Item>
-            ))}
-          </Select.Content>
-        </Select.Positioner>
-      </Portal>
-    </Select.Root>
-  )
 }
 
 const getProductOptions = (
@@ -122,7 +66,7 @@ export default function ShoppingList() {
 
   const [products, setProducts] = useState<StoreProduct[]>([])
 
-  const [selectedStores, setSelectedStores] = useState<number[]>([0])
+  const [selectedStores, setSelectedStores] = useState<number[]>([])
 
   useEffect(() => {
     const fetchProducts = async () => {
