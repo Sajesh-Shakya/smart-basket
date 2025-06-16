@@ -1,13 +1,31 @@
-import { Steps } from "@chakra-ui/react"
-import { FaEdit, FaPen, FaShoppingCart, FaSlidersH, FaUsers } from "react-icons/fa"
+import { Box, Steps } from "@chakra-ui/react"
+import {
+  FaBook,
+  FaBullhorn, FaClock,
+  FaEdit, FaLightbulb,
+  FaNewspaper,
+  FaPen, FaPuzzlePiece,
+  FaQuestion,
+  FaShoppingCart,
+  FaSlidersH,
+  FaUser,
+  FaUsers,
+} from "react-icons/fa"
+import { FaBookAtlas, FaMagnifyingGlass, FaRepeat } from "react-icons/fa6"
+
+
+
+
 
 export type Journey = keyof typeof journeys
 
 export default function JourneySteps({ step, journey }: { step: number; journey: Journey }) {
-  const journeySteps = journeys[journey]
+  const journeySteps = journeys.slides
+  step = 0
 
   return (
-    <Steps.Root step={step} count={journeySteps.length} colorPalette={"blue"}>
+    <Box p={1}>
+    <Steps.Root step={step} count={journeySteps.length} colorPalette={"blue"} size={"lg"}>
       <Steps.List>
         {journeySteps.map((step, index) => (
           <Steps.Item key={index} index={index} title={step.name}>
@@ -19,8 +37,36 @@ export default function JourneySteps({ step, journey }: { step: number; journey:
         ))}
       </Steps.List>
     </Steps.Root>
+    </Box>
   )
 }
+
+const slidesSteps = [
+  {
+    name: "Pitch",
+    icon: <FaBullhorn />,
+  },
+  {
+    name: "Persona",
+    icon: <FaUser />,
+  },
+  {
+    name: "Desk Research",
+    icon: <FaMagnifyingGlass />,
+  },
+  {
+    name: "The Problem",
+    icon: <FaLightbulb />,
+  },
+  {
+    name: "User Stories",
+    icon: <FaBook />,
+  },
+  {
+    name: "Review",
+    icon: <FaClock />,
+  }
+]
 
 const singleJourneySteps = [
   {
@@ -80,6 +126,7 @@ const groupJourneyStepsGuest = [
 ]
 
 const journeys = {
+  slides: slidesSteps,
   single: singleJourneySteps,
   "group-host": groupJourneyStepsHost,
   "group-guest": groupJourneyStepsGuest,
