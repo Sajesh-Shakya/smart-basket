@@ -198,15 +198,13 @@ export default function ListView() {
   const submitEdit = () => {
     if (editingItem) {
       const { storeId, productId } = editingItem
-      console.log(editingItem)
-      setStoreItems(prevItems => {
-        const toReturn = prevItems.map(storeItem => {
+      setStoreItems(prevItems =>
+        prevItems.map(storeItem => {
           if (storeItem.store.id === storeId) {
             return {
               ...storeItem,
               products: storeItem.products.map(product => {
                 if (product.id === productId) {
-                  console.log("gottem")
                   return {
                     ...product,
                     name: itemEditName,
@@ -219,10 +217,8 @@ export default function ListView() {
             }
           }
           return storeItem
-        })
-        console.log(toReturn)
-        return toReturn
-      })
+        }),
+      )
       setEditingItem(null)
     }
   }
