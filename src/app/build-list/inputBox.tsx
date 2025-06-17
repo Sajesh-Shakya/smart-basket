@@ -1,6 +1,6 @@
 import { useAvailableItems } from "@/hooks/useAvailableItems"
 
-import { Box, Combobox, HStack, Portal, useFilter, useListCollection } from "@chakra-ui/react"
+import { Box, Combobox, HStack, Portal, Spinner, useFilter, useListCollection } from "@chakra-ui/react"
 import { useVirtualizer } from "@tanstack/react-virtual"
 import React, { useRef } from "react"
 import { flushSync } from "react-dom"
@@ -59,22 +59,25 @@ export const InputBox = ({ onEnter, items }: { onEnter: (value: string) => void;
       w={"100%"}
     >
       <Combobox.Control>
-        <Combobox.Input
-          placeholder="Type to search"
-          onKeyDown={e => {
-            if (e.key === "Enter") {
-              const value = e.currentTarget.value.trim()
-              if (availableItemsInitialSet.has(value)) {
-                if (!items.includes(value)) {
-                  onEnter(value)
+        <HStack>
+          {availableItemsInitial.length === 0 && <Spinner />}
+          <Combobox.Input
+            placeholder="Type to search"
+            onKeyDown={e => {
+              if (e.key === "Enter") {
+                const value = e.currentTarget.value.trim()
+                if (availableItemsInitialSet.has(value)) {
+                  if (!items.includes(value)) {
+                    onEnter(value)
+                  }
+                } else {
+                  // Prevent closing the combobox if the item is not in the list
+                  e.preventDefault()
                 }
-              } else {
-                // Prevent closing the combobox if the item is not in the list
-                e.preventDefault()
               }
-            }
-          }}
-        />
+            }}
+          />
+        </HStack>
         <Combobox.IndicatorGroup>
           <Combobox.Trigger />
         </Combobox.IndicatorGroup>
