@@ -15,15 +15,18 @@ import {
   Button,
   Dialog,
   Field,
+  HStack,
   Heading,
   Input,
   InputGroup,
   NumberInput,
   RadioCard,
+  Spinner,
   Text,
   VStack,
 } from "@chakra-ui/react"
 import React, { useEffect, useState } from "react"
+import ConfettiExplosion from "react-confetti-explosion"
 
 export type CheckedItems = {
   [storeId: number]: {
@@ -37,6 +40,7 @@ export default function ListView() {
   const [selectedStoreId, setSelectedStoreId] = useState<number>(0)
   const [checkedItems, setCheckedItems] = useState<CheckedItems>({})
   const [googleMapsLoaded, setGoogleMapsLoaded] = useState(false)
+  const [isExploding, setIsExploding] = useState(false)
 
   const fetchProducts = React.useCallback(async () => {
     try {
@@ -79,6 +83,17 @@ export default function ListView() {
   useEffect(() => {
     fetchProducts()
   }, [fetchProducts])
+
+  useEffect(() => {
+    if (boughtEverything) {
+      setIsExploding(boughtEverything)
+      setTimeout(() => {
+        setIsExploding(false)
+      }, 3000) // Reset explosion after 3 seconds
+    } else {
+      setIsExploding(false)
+    }
+  }, [boughtEverything])
 
   const handleDeleteItem = (storeId: number, productId: number) => {
     setStoreItems(prevItems =>
@@ -280,54 +295,72 @@ export default function ListView() {
           </Dialog.Content>
         </Dialog.Positioner>
         {typeof localStorage !== "undefined" && (
-          <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />
+          <HStack gap={0}>
+            <JourneySteps step={getJourney()[0] + (boughtEverything ? 1 : 0)} journey={getJourney()[1]} />{" "}
+            {isExploding && (
+              <Box w={0} overflow={"hidden"}>
+                <ConfettiExplosion duration={3000} particleCount={200} />
+              </Box>
+            )}
+          </HStack>
         )}
-        <Heading size="2xl" alignSelf={"center"}>
+        <Heading size="2xl" alignSelf={"center"} mb={4}>
           Your Shopping List
         </Heading>
 
-        <RadioCard.Root value={selectedStoreId.toString()} onValueChange={e => setSelectedStoreId(parseInt(e.value!))}>
-          {storeItems.map((storeItem, index) => (
-            <Box onClick={() => setSelectedStoreId(storeItem.store.id)} key={index}>
-              <StoreItems
-                storeItems={storeItem}
-                checkedItems={checkedItems}
-                handleCheckboxChange={handleCheckboxChange}
-                handleDeleteItem={handleDeleteItem}
-                setItemEditName={setItemEditName}
-                setItemEditPrice={setItemEditPrice}
-                setItemEditQuantity={setItemEditQuantity}
-                setItemEditStoreId={productId => setEditingItem({ storeId: storeItem.store.id, productId })}
-              >
-                {!isLoadingLocation && userLocation && (
-                  <TravelTimes
-                    origin={userLocation}
-                    destination={{
-                      lat: storeItem.store.latitude,
-                      lng: storeItem.store.longitude,
-                      label: storeItem.store.name,
-                    }}
-                    googleMapsLoaded={googleMapsLoaded}
-                  />
-                )}
-              </StoreItems>
-            </Box>
-          ))}
-        </RadioCard.Root>
+        {storeItems.length === 0 ? (
+          <Box w={"100%"} textAlign={"center"}>
+            <Spinner />
+          </Box>
+        ) : (
+          <>
+            <RadioCard.Root
+              value={selectedStoreId.toString()}
+              onValueChange={e => setSelectedStoreId(parseInt(e.value!))}
+            >
+              {storeItems.map((storeItem, index) => (
+                <Box onClick={() => setSelectedStoreId(storeItem.store.id)} key={index}>
+                  <StoreItems
+                    storeItems={storeItem}
+                    checkedItems={checkedItems}
+                    handleCheckboxChange={handleCheckboxChange}
+                    handleDeleteItem={handleDeleteItem}
+                    setItemEditName={setItemEditName}
+                    setItemEditPrice={setItemEditPrice}
+                    setItemEditQuantity={setItemEditQuantity}
+                    setItemEditStoreId={productId => setEditingItem({ storeId: storeItem.store.id, productId })}
+                  >
+                    {!isLoadingLocation && userLocation && (
+                      <TravelTimes
+                        origin={userLocation}
+                        destination={{
+                          lat: storeItem.store.latitude,
+                          lng: storeItem.store.longitude,
+                          label: storeItem.store.name,
+                        }}
+                        googleMapsLoaded={googleMapsLoaded}
+                      />
+                    )}
+                  </StoreItems>
+                </Box>
+              ))}
+            </RadioCard.Root>
 
-        <Text fontWeight="bold" mb={4} fontSize="lg">
-          Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
-        </Text>
+            <Text fontWeight="bold" my={4} fontSize="lg">
+              Total of checked items: £{(calculateTotal() / 100).toFixed(2)}
+            </Text>
 
-        {storeItems.length > 0 && selectedStoreId && renderStoreMap()}
-        {locationError && (
-          <Alert.Root status="warning" mb={4}>
-            <Alert.Indicator />
-            <Alert.Content>
-              <Alert.Title fontWeight="bold">Location Error</Alert.Title>
-              <Alert.Description>{locationError}</Alert.Description>
-            </Alert.Content>
-          </Alert.Root>
+            {storeItems.length > 0 && selectedStoreId && renderStoreMap()}
+            {locationError && (
+              <Alert.Root status="warning" mb={4}>
+                <Alert.Indicator />
+                <Alert.Content>
+                  <Alert.Title fontWeight="bold">Location Error</Alert.Title>
+                  <Alert.Description>{locationError}</Alert.Description>
+                </Alert.Content>
+              </Alert.Root>
+            )}
+          </>
         )}
       </Dialog.Root>
     </VStack>
