@@ -7,7 +7,7 @@ import JourneySteps, { Journey } from "@/components/journeySteps"
 
 import ProductOption from "./productOption"
 
-import { Button, Heading, Icon, List, Spinner, Stack, VStack } from "@chakra-ui/react"
+import { Box, Button, Heading, Icon, List, Spinner, Stack, VStack } from "@chakra-ui/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import React, { useEffect, useMemo, useState } from "react"
 import { FaArrowRight } from "react-icons/fa"
@@ -154,7 +154,9 @@ export default function ShoppingList() {
         Customise Your List
       </Heading>
       {!products.length ? (
-        <Spinner />
+        <Box w={"100%"} textAlign="center">
+          <Spinner />
+        </Box>
       ) : (
         <>
           <Stack direction={"column"} width={"100%"}>

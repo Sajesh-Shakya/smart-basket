@@ -13,9 +13,11 @@ interface SaveListProps {
 export default function SaveList({ closeDialog, products }: SaveListProps) {
   const [name, setName] = useState("")
   const [description, setDescription] = useState("")
+  const [loading, setLoading] = useState(false)
 
   const handleSave = async (e: React.FormEvent) => {
     e.preventDefault()
+    setLoading(true)
     try {
       // Get user ID from localStorage
       const userId = localStorage.getItem("uid")
@@ -32,6 +34,7 @@ export default function SaveList({ closeDialog, products }: SaveListProps) {
         products,
         userId: parseInt(userId, 10),
       })
+      setLoading(false)
 
       closeDialog()
     } catch (error) {
@@ -76,7 +79,14 @@ export default function SaveList({ closeDialog, products }: SaveListProps) {
                     />
                   </FormControl>
 
-                  <Button type="submit" size="lg" colorPalette={"blue"} disabled={!name.trim()}>
+                  <Button
+                    type="submit"
+                    size="lg"
+                    colorPalette={"blue"}
+                    disabled={!name.trim()}
+                    loading={loading}
+                    loadingText={"Saving..."}
+                  >
                     Save List
                   </Button>
                 </VStack>

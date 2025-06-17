@@ -69,7 +69,7 @@ export default function Home() {
                 <VStack align="stretch">
                   <Box bg="blue.700" p={4} borderRadius="md">
                     <Box as="strong" display="block" fontSize="xl" mb={2}>
-                      Welcome to Smart Shop
+                      Welcome to Smart Basket
                     </Box>
                     <Box>Your intelligent shopping companion for stress-free grocery trips</Box>
                   </Box>
@@ -253,7 +253,7 @@ export default function Home() {
       </Dialog.Root>
 
       <Link href="set-preferences">
-        <Button colorPalette="blue" w={"100%"}>
+        <Button colorPalette="blue" w={"100%"} size={"2xl"}>
           <Icon>
             <FaMapMarked />
           </Icon>
@@ -265,7 +265,7 @@ export default function Home() {
           <Icon>
             <FaFileImport />
           </Icon>
-          Import a list
+          Import from image
         </Button>
       </Link>
       <Link href="/saved-lists">
