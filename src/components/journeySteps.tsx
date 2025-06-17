@@ -1,17 +1,25 @@
-import { Box, Steps } from "@chakra-ui/react"
+import { Box, Steps } from "@chakra-ui/react";
 import {
   FaBook,
-  FaBullhorn, FaClock,
-  FaEdit, FaLightbulb,
+  FaBullhorn,
+  FaCheckCircle,
+  FaClock,
+  FaEdit,
+  FaIdBadge,
+  FaLightbulb,
   FaNewspaper,
-  FaPen, FaPuzzlePiece,
+  FaPen,
+  FaProjectDiagram,
+  FaPuzzlePiece,
   FaQuestion,
+  FaRoute,
+  FaSearch,
   FaShoppingCart,
   FaSlidersH,
   FaUser,
   FaUsers,
 } from "react-icons/fa"
-import { FaBookAtlas, FaMagnifyingGlass, FaRepeat } from "react-icons/fa6"
+import { FaBookAtlas, FaMagnifyingGlass, FaRepeat } from "react-icons/fa6";
 
 
 
@@ -21,7 +29,7 @@ export type Journey = keyof typeof journeys
 
 export default function JourneySteps({ step, journey }: { step: number; journey: Journey }) {
   const journeySteps = journeys.slides
-  step = 0
+  step = 6
 
   return (
     <Box p={1}>
@@ -43,28 +51,28 @@ export default function JourneySteps({ step, journey }: { step: number; journey:
 
 const slidesSteps = [
   {
-    name: "Pitch",
-    icon: <FaBullhorn />,
+    name: "Research",
+    icon: <FaSearch />,
   },
   {
     name: "Persona",
-    icon: <FaUser />,
+    icon: <FaIdBadge />,
   },
   {
-    name: "Desk Research",
-    icon: <FaMagnifyingGlass />,
-  },
-  {
-    name: "The Problem",
+    name: "Opportunity Statement",
     icon: <FaLightbulb />,
   },
   {
-    name: "User Stories",
-    icon: <FaBook />,
+    name: "User Journeys",
+    icon: <FaRoute />,
   },
   {
-    name: "Review",
-    icon: <FaClock />,
+    name: "System Architecture",
+    icon: <FaProjectDiagram />,
+  },
+  {
+    name: "Evaluation",
+    icon: <FaCheckCircle />,
   }
 ]
 
