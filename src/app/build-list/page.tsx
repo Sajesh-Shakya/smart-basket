@@ -18,6 +18,7 @@ export default function BuildList() {
   const [saveListOpen, setSaveListOpen] = useState(false)
   const router = useRouter()
   const [isGroup, setIsGroup] = useState<boolean>(false)
+  const [loadingNext, setLoadingNext] = useState<boolean>(false)
 
   useEffect(() => {
     setIsGroup(localStorage.getItem("isGroup") === "true")
@@ -55,6 +56,7 @@ export default function BuildList() {
 
   const handleDistributeToGroup = () => {
     if (products.length > 0) {
+      setLoadingNext(true)
       createSharedList(products, parseInt(localStorage.getItem("uid")!))
         .then(listId => {
           router.push(`/shared-list/${listId}`)
@@ -136,6 +138,8 @@ export default function BuildList() {
           size={"xl"}
           variant="subtle"
           colorPalette={"blue"}
+          loading={loadingNext}
+          loadingText={"Creating shared list..."}
         >
           Distribute to Group
           <Icon>
