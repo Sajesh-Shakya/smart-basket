@@ -36,6 +36,7 @@ export default function ListView() {
   const [storeItems, setStoreItems] = useState<ProductsByStore[]>([])
   const [selectedStoreId, setSelectedStoreId] = useState<number>(0)
   const [checkedItems, setCheckedItems] = useState<CheckedItems>({})
+  const [googleMapsLoaded, setGoogleMapsLoaded] = useState(false)
 
   const fetchProducts = React.useCallback(async () => {
     try {
@@ -186,7 +187,14 @@ export default function ListView() {
 
   function renderStoreMap() {
     const selectedStore = storeItems.find(item => item.store.id === selectedStoreId)?.store || storeItems[0].store
-    return <StoreMap lat={selectedStore.latitude} lng={selectedStore.longitude} storeName={selectedStore.name} />
+    return (
+      <StoreMap
+        lat={selectedStore.latitude}
+        lng={selectedStore.longitude}
+        storeName={selectedStore.name}
+        onGoogleMapsLoad={() => setGoogleMapsLoaded(true)}
+      />
+    )
   }
 
   // For item editing
@@ -299,7 +307,7 @@ export default function ListView() {
                       lng: storeItem.store.longitude,
                       label: storeItem.store.name,
                     }}
-                    compact={true}
+                    googleMapsLoaded={googleMapsLoaded}
                   />
                 )}
               </StoreItems>

@@ -1,12 +1,12 @@
-import { Box, Flex, HStack, Spinner, Stack, Tag, Text } from "@chakra-ui/react"
+import { Box, Flex, Spinner, Tag, Text } from "@chakra-ui/react"
 import React, { useCallback, useEffect, useState } from "react"
 import { IconType } from "react-icons"
-import { FaBicycle, FaBus, FaCar, FaInfoCircle, FaWalking } from "react-icons/fa"
+import { FaBicycle, FaBus, FaCar, FaWalking } from "react-icons/fa"
 
 interface TravelTimesProps {
   origin: { lat: number; lng: number; label?: string }
   destination: { lat: number; lng: number; label?: string }
-  compact?: boolean
+  googleMapsLoaded: boolean
 }
 
 interface TravelTimeResult {
@@ -29,10 +29,9 @@ const MODE_STYLES = {
   walking: { icon: FaWalking, color: "orange", label: "Walking" },
 } as const
 
-const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps) => {
+const TravelTimes = ({ origin, destination, googleMapsLoaded }: TravelTimesProps) => {
   const [times, setTimes] = useState<Partial<TravelTimeResult>>({})
   const [isLoading, setIsLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
 
   // Generate a unique key for localStorage based on origin and destination
   const getCacheKey = useCallback(() => {
@@ -65,7 +64,6 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
   useEffect(() => {
     const getTravelTimes = async () => {
       setIsLoading(true)
-      setError(null)
 
       // Check for cached times first
       const cachedTimes = loadCachedTimes()
@@ -76,7 +74,6 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
       }
 
       if (!window.google?.maps?.DistanceMatrixService) {
-        setError("Distance Matrix API not loaded")
         setIsLoading(false)
         return
       }
@@ -111,7 +108,6 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
         saveTimesToCache(results)
       } catch (e) {
         console.error("Error fetching travel times:", e)
-        setError("Failed to load travel times")
       } finally {
         setIsLoading(false)
       }
@@ -132,72 +128,20 @@ const TravelTimes = ({ origin, destination, compact = false }: TravelTimesProps)
     )
   }
 
-  /* ------------ Error ------------ */
-  if (error) {
-    return compact ? (
-      <Text fontSize="xs" color="gray.600" _dark={{ color: "gray.500" }}>
-        Travel times unavailable
-      </Text>
-    ) : (
-      <Box p={4} borderRadius="md" bg="red.50" color="red.600" _dark={{ bg: "red.900", color: "red.200" }}>
-        <Stack direction="row" gap={3}>
-          <Box as={FaInfoCircle} />
-          <Text>{error}</Text>
-        </Stack>
-      </Box>
-    )
-  }
-
-  /* ----------- Compact view ---------- */
-  if (compact) {
-    return (
-      <Flex wrap={"wrap"} gap={"2"} mb={4}>
-        {Object.entries(MODE_STYLES).map(([mode, { color, icon: TravelIcon }]: [string, ModeStyle]) => (
-          <Tag.Root key={mode} colorPalette={color}>
-            <Tag.StartElement>
-              <TravelIcon />
-            </Tag.StartElement>
-            <Tag.Label fontWeight="medium">{times[mode as keyof typeof MODE_STYLES]}</Tag.Label>
-          </Tag.Root>
-        ))}
-      </Flex>
-    )
-  }
-
   /* ----------- Full view ----------- */
-  return (
-    <Box p={4} borderRadius="md" boxShadow="sm">
-      <Text fontWeight="bold" mb={3} fontSize="lg" color="gray.800" _dark={{ color: "gray.100" }}>
-        Travel Times {origin.label && destination.label && `from ${origin.label} to ${destination.label}`}
-      </Text>
-      <HStack gap={3} align="stretch">
-        {Object.entries(MODE_STYLES).map(([mode, { color, label, icon: Icon }]: [string, ModeStyle]) => (
-          <Tag.Root key={mode}>
-            <Tag.StartElement>
-              <Icon />
-            </Tag.StartElement>
-            <Tag.Label color={color} fontWeight="medium">
-              {label} {times[mode as keyof typeof MODE_STYLES]}
-            </Tag.Label>
-          </Tag.Root>
-
-          // <Box key={mode} borderLeftWidth="3px" borderLeftColor={color} pl={3} py={1}>
-          //   <Stack direction="row" gap={3} align="center">
-          //     <Box as={MODE_STYLES[mode as keyof typeof MODE_STYLES].icon} color={color} boxSize={4} />
-          //     <Text flex={1} fontSize="sm" color="gray.600" _dark={{ color: "gray.400" }} ml={1}>
-          //       {label}
-          //     </Text>
-          //     <Text fontWeight="medium" color="gray.800" _dark={{ color: "gray.100" }}>
-          //       {times[mode as keyof TravelTimeResult] || "N/A"}
-          //     </Text>
-          //   </Stack>
-          // </Box>
-        ))}
-      </HStack>
-      <Text mt={2} fontSize="xs" fontStyle="italic" color="gray.600" _dark={{ color: "gray.400" }}>
-        Times are approximate and may vary based on traffic conditions
-      </Text>
-    </Box>
+  return !googleMapsLoaded ? (
+    <Spinner />
+  ) : (
+    <Flex wrap={"wrap"} gap={"2"} mb={4}>
+      {Object.entries(MODE_STYLES).map(([mode, { color, icon: TravelIcon }]: [string, ModeStyle]) => (
+        <Tag.Root key={mode} colorPalette={color}>
+          <Tag.StartElement>
+            <TravelIcon />
+          </Tag.StartElement>
+          <Tag.Label fontWeight="medium">{times[mode as keyof typeof MODE_STYLES]}</Tag.Label>
+        </Tag.Root>
+      ))}
+    </Flex>
   )
 }
 

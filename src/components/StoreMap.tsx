@@ -9,6 +9,7 @@ type StoreMapProps = {
   lat?: number | string
   lng?: number | string
   storeName?: string
+  onGoogleMapsLoad: () => void
 }
 
 // Define the Location type
@@ -55,6 +56,7 @@ const StoreMap: React.FC<StoreMapProps> = ({
   lat = DEFAULT_LOCATION.lat,
   lng = DEFAULT_LOCATION.lng,
   storeName = "Store Location",
+  onGoogleMapsLoad,
 }) => {
   const [userLocation, setUserLocation] = useState<Location | null>(null)
   const [isLoading, setIsLoading] = useState(true)
@@ -76,18 +78,10 @@ const StoreMap: React.FC<StoreMapProps> = ({
         console.error("DistanceMatrixService is not available")
         return
       }
+      // Call the provided callback to indicate Google Maps is loaded
+      onGoogleMapsLoad()
     }
-  }, [isGoogleMapsLoaded])
-
-  useEffect(() => {
-    if (isGoogleMapsLoaded) {
-      // Ensure DistanceMatrixService is available
-      if (!window.google?.maps?.DistanceMatrixService) {
-        console.error("DistanceMatrixService is not available")
-        return
-      }
-    }
-  }, [isGoogleMapsLoaded])
+  }, [isGoogleMapsLoaded, onGoogleMapsLoad])
 
   // Helper function to get user's location from localStorage if available
   const getStoredUserLocation = useCallback((): { latitude: number; longitude: number } | null => {
@@ -206,11 +200,6 @@ const StoreMap: React.FC<StoreMapProps> = ({
       }
 
       const { latitude, longitude } = position.coords
-
-      if (typeof latitude !== "number" || typeof longitude !== "number") {
-        console.warn("Invalid coordinates received:", { latitude, longitude })
-        return null
-      }
 
       // Save to localStorage for future use
       if (typeof window !== "undefined") {
