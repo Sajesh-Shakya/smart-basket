@@ -50,6 +50,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   const [myItems, setMyItems] = useState<string[]>([])
   const [open, setOpen] = useState(false)
   const [userName, setUserName] = useState<string>("")
+  const [loadingId, setLoadingId] = useState<number | null>(null)
   const router = useRouter()
 
   const supabaseUrl = "https://spuygjztvoioeqnbmyor.supabase.co/"
@@ -110,6 +111,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
               },
             }
           })
+          setLoadingId(null)
         },
       )
       .subscribe()
@@ -134,10 +136,12 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   }, [items])
 
   const assignItem = (itemId: number) => {
+    setLoadingId(itemId)
     assignCategory(itemId, localStorage.getItem("userName")!)
   }
 
   const unassignItem = (itemId: number) => {
+    setLoadingId(itemId)
     assignCategory(itemId, null)
   }
 
@@ -219,7 +223,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
                     <Text fontSize="lg">{categoryName}</Text>
                     {assignee ? (
                       assignee === localStorage.getItem("userName") ? (
-                        <Button size="sm" onClick={() => unassignItem(parseInt(id))} colorPalette={"red"}>
+                        <Button size="sm" onClick={() => unassignItem(parseInt(id))} colorPalette={"red"} loading={parseInt(id)===loadingId}>
                           <Icon size={"sm"}>
                             <FaUserMinus />
                           </Icon>
@@ -234,7 +238,7 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
                         </Button>
                       )
                     ) : (
-                      <Button size="sm" onClick={() => assignItem(parseInt(id))} colorPalette={"blue"}>
+                      <Button size="sm" onClick={() => assignItem(parseInt(id))} colorPalette={"blue"} loading={parseInt(id)===loadingId}>
                         <Icon size={"sm"}>
                           <FaUserPlus />
                         </Icon>
