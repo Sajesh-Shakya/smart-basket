@@ -1,10 +1,16 @@
 import { HStack, IconButton, NumberInput } from "@chakra-ui/react"
 import { LuMinus, LuPlus } from "react-icons/lu"
 
-export default function QuantityAdjuster({ onChange }: { onChange: (value: number) => void }) {
+export default function QuantityAdjuster({
+  onChange,
+  initialValue,
+}: {
+  onChange: (value: number) => void
+  initialValue?: number
+}) {
   return (
     <NumberInput.Root
-      defaultValue="1"
+      defaultValue={(initialValue || 1).toString()}
       onValueChange={e => onChange(e.valueAsNumber)}
       unstyled
       spinOnPress={false}

@@ -11,8 +11,9 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
 
 model Store {
@@ -33,10 +34,20 @@ model ShoppingList {
   userId Int
 }
 
-model Basket {
-  id        Int       @id @default(autoincrement())
-  createdAt DateTime  @default(now())
-  products  Product[]
+model ClaimedSharedCategory {
+  id           Int        @id @default(autoincrement())
+  categoryId   Int
+  category     Category   @relation(fields: [categoryId], references: [id])
+  name         String?
+  sharedListId String
+  sharedList   SharedList @relation(fields: [sharedListId], references: [id])
+}
+
+model SharedList {
+  id                String                     @id
+  createdAt         DateTime                @default(now())
+  ownerId           Int
+  claimedCategories ClaimedSharedCategory[]
 }
 
 model Product {
@@ -49,12 +60,12 @@ model Product {
   categories   Category[]
   store        Store      @relation(fields: [storeId], references: [id])
   storeId      Int
-  baskets      Basket[]
 }
 
 model Category {
-  id            Int            @id @default(autoincrement())
-  name          String         @unique
-  products      Product[]
-  shoppingLists ShoppingList[]
+  id                Int                     @id @default(autoincrement())
+  name              String                  @unique
+  products          Product[]
+  shoppingLists     ShoppingList[]
+  claimedCategories ClaimedSharedCategory[]
 }

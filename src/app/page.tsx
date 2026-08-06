@@ -1,20 +1,50 @@
 "use client"
 
+import { getLocationFromBrowser, getUserLocation } from "@/utils/location"
+
 import { Box, Button, CloseButton, Dialog, Heading, Icon, Link, Portal, VStack } from "@chakra-ui/react"
 import { useEffect, useState } from "react"
 import { FaFileImport, FaInfoCircle, FaList, FaMapMarked } from "react-icons/fa"
 
-const createUID = () => {
-  if (!localStorage.uid) {
-    localStorage.uid = Math.round(Math.random() * 1000000)
+declare global {
+  interface Window {
+    toast: {
+      success: (message: string) => void
+      error: (message: string) => void
+      info: (message: string) => void
+      warning: (message: string) => void
+    }
   }
 }
 
 export default function Home() {
   const [open, setOpen] = useState(false)
 
+  // Get user's location when component mounts
   useEffect(() => {
-    createUID()
+    const getLocation = async () => {
+      try {
+        // Check if we already have a recent location
+        const storedLocation = getUserLocation()
+        const isLocationRecent = storedLocation && Date.now() - storedLocation.timestamp < 1000 * 60 * 30 // 30 minutes
+
+        if (!isLocationRecent) {
+          // Only request location if we don't have a recent one
+          await getLocationFromBrowser()
+        }
+      } catch (error) {
+        console.error("Error getting location:", error)
+        // Simple browser alert as fallback
+        if (typeof window !== "undefined") {
+          window.alert("Please enable location services for a better experience")
+        }
+      }
+    }
+
+    // Only run on client side
+    if (typeof window !== "undefined") {
+      getLocation()
+    }
   }, [])
 
   return (
@@ -39,7 +69,7 @@ export default function Home() {
                 <VStack align="stretch">
                   <Box bg="blue.700" p={4} borderRadius="md">
                     <Box as="strong" display="block" fontSize="xl" mb={2}>
-                      Welcome to Smart Shop
+                      Welcome to Smart Basket
                     </Box>
                     <Box>Your intelligent shopping companion for stress-free grocery trips</Box>
                   </Box>
@@ -223,7 +253,7 @@ export default function Home() {
       </Dialog.Root>
 
       <Link href="set-preferences">
-        <Button colorPalette="blue" w={"100%"}>
+        <Button colorPalette="blue" w={"100%"} size={"2xl"}>
           <Icon>
             <FaMapMarked />
           </Icon>
@@ -235,7 +265,7 @@ export default function Home() {
           <Icon>
             <FaFileImport />
           </Icon>
-          Import a list
+          Import from image
         </Button>
       </Link>
       <Link href="/saved-lists">

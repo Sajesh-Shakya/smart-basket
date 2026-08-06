@@ -81,7 +81,7 @@ export default function SavedLists() {
     const channel = supabase
       .channel("shopping-lists-channel")
       .on(
-        //@ts-ignore
+        // @ts-expect-error supabase typings for postgres_changes are not aligned with this channel callback
         "postgres_changes",
         {
           event: "INSERT",

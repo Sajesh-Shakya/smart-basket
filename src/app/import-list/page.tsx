@@ -181,6 +181,7 @@ export default function ImportList() {
                     value={text.processed}
                     onChange={e => updateTextState({ processed: e.target.value })}
                     placeholder="Recognized items will appear here..."
+                    autoresize
                     mb={4}
                   />
                 </Box>
@@ -198,6 +199,7 @@ export default function ImportList() {
                     value={text.unprocessed}
                     onChange={e => updateTextState({ unprocessed: e.target.value })}
                     placeholder="Unrecognized items will appear here..."
+                    autoresize
                     mb={4}
                   />
                   <Button

@@ -1,6 +1,6 @@
 import { getAllCategories } from "@/actions/categories"
 
-import { Box, Button, CloseButton, Dialog, HStack, Portal, Text, Textarea, VStack } from "@chakra-ui/react"
+import { Alert, Button, CloseButton, Dialog, HStack, Portal, Text, Textarea, VStack } from "@chakra-ui/react"
 import React, { useState } from "react"
 
 interface InputListProps {
@@ -98,18 +98,20 @@ export const InputList = ({ setItems, closeDialog }: InputListProps) => {
                 resize="vertical"
               />
               {hasProcessed && unprocessedItems.length > 0 && (
-                <Box bg="red.50" p={4} borderRadius="md" borderWidth="1px" borderColor="red.200">
-                  <Text color="red.600" mb={2}>
-                    Could not process the following items. Please check and try again:
-                  </Text>
-                  <Text as="ul" pl={4} mt={2}>
-                    {unprocessedItems.map((item, index) => (
-                      <Text as="li" key={index}>
-                        {item}
-                      </Text>
-                    ))}
-                  </Text>
-                </Box>
+                <Alert.Root status={"error"}>
+                  <Alert.Indicator />
+                  <Alert.Content>
+                    <Alert.Title>Could not process the following items. Please check and try again:</Alert.Title>
+
+                    <Alert.Description>
+                      {unprocessedItems.map((item, index) => (
+                        <Text as="li" key={index}>
+                          {item}
+                        </Text>
+                      ))}
+                    </Alert.Description>
+                  </Alert.Content>
+                </Alert.Root>
               )}
               <HStack>
                 <Button colorScheme="blue" onClick={handleProcess} loading={isProcessing} disabled={!text.trim()}>

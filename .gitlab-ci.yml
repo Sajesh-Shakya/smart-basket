@@ -32,6 +32,7 @@ build:
 
 apply-migrations:
   stage: deploy
+  when: manual
   only:
     - master
   script:
