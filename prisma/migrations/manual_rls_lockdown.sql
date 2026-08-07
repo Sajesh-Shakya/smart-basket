@@ -5,18 +5,23 @@
 -- privileged direct Postgres connection (DATABASE_URL / DIRECT_URL), which
 -- is unaffected by RLS. The Supabase anon/publishable key is used
 -- client-side ONLY for Realtime subscriptions (listening to postgres_changes
--- on ShoppingList and ClaimedSharedCategory).
+-- on ShoppingList and ClaimedSharedCategory, in saved-lists/page.tsx and
+-- shared-list/[id]/page.tsx respectively).
 --
--- Policy: enable RLS on every table, grant NO policies to anon/authenticated.
--- This blocks all direct REST access (select/insert/update/delete) via the
--- API while leaving Realtime change-event delivery working, since Realtime
--- change events are independent of RLS SELECT policies as long as the
--- publication includes the table (see supabase_realtime publication below).
--- If document/data confidentiality mattered for realtime payloads we'd need
--- RLS-aware Realtime policies too, but this app's data (shopping lists,
--- product prices) is not sensitive — the goal here is simply to prevent
--- unrestricted public read/write via the anon key, not to hide the payloads
--- broadcast over the channels the app itself subscribes to.
+-- Policy: enable RLS on every table. Grant NO policies at all except a
+-- SELECT-only policy on the two tables above, for the anon role.
+--
+-- That SELECT policy is required, not optional: Supabase Realtime's
+-- postgres_changes checks RLS on the subscribing role before delivering an
+-- event — confirmed empirically (a channel joins fine with zero policies,
+-- but never receives a broadcast; adding SELECT-only anon policies made
+-- events arrive immediately). REST reads and Realtime delivery are gated by
+-- the same SELECT permission in Postgres; they can't be separated. Given
+-- this app's data (shopping lists, product prices) isn't sensitive and
+-- there's no real auth to scope by, opening SELECT with USING (true) on
+-- just these two tables is an acceptable, minimal trade-off — every other
+-- table keeps zero grants, and INSERT/UPDATE/DELETE stay blocked
+-- everywhere, verified against the live REST API (42501 on write attempts).
 
 ALTER TABLE "Store" ENABLE ROW LEVEL SECURITY;
 ALTER TABLE "Product" ENABLE ROW LEVEL SECURITY;
@@ -27,8 +32,22 @@ ALTER TABLE "ClaimedSharedCategory" ENABLE ROW LEVEL SECURITY;
 ALTER TABLE "_CategoryToProduct" ENABLE ROW LEVEL SECURITY;
 ALTER TABLE "_CategoryToShoppingList" ENABLE ROW LEVEL SECURITY;
 
--- No CREATE POLICY statements: with RLS enabled and zero policies, every
--- role except the table owner (the Postgres user Prisma connects as) is
--- denied all access by default. anon/authenticated (used by the anon key)
--- get nothing. Prisma's DATABASE_URL/DIRECT_URL connect as the "postgres"
--- role (table owner), which always bypasses RLS regardless of policies.
+-- With RLS enabled and no policy, every role except the table owner (the
+-- Postgres user Prisma connects as) is denied all access by default.
+-- Prisma's DATABASE_URL/DIRECT_URL connect as the "postgres" role (table
+-- owner), which always bypasses RLS regardless of policies — the app's own
+-- reads/writes are unaffected by anything below.
+
+CREATE POLICY "realtime_select" ON "ShoppingList"
+  FOR SELECT TO anon USING (true);
+
+CREATE POLICY "realtime_select" ON "ClaimedSharedCategory"
+  FOR SELECT TO anon USING (true);
+
+-- Realtime publication: on a fresh Supabase project supabase_realtime starts
+-- with NO tables attached. Without this, postgres_changes never fires
+-- regardless of RLS — the publication controls what change events exist at
+-- all; RLS then controls who receives them. Add exactly the tables the app
+-- subscribes to, not every table, to keep the change-event surface minimal.
+ALTER PUBLICATION supabase_realtime ADD TABLE "ShoppingList";
+ALTER PUBLICATION supabase_realtime ADD TABLE "ClaimedSharedCategory";
