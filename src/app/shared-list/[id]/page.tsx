@@ -29,8 +29,8 @@ type ListItems = {
   [id: number]: { categoryName: string; assignee: string | null }
 }
 
-const supabaseKey =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNwdXlnanp0dm9pb2VxbmJteW9yIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDk2NTY4MDAsImV4cCI6MjA2NTIzMjgwMH0.PLWpsqPBmE2utZnXo4QF8D-BdLCSFYV9aemgS2QY-2g"
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 
 const ClipboardIconButton = () => {
   return (
@@ -53,7 +53,6 @@ export default function SharedListPage({ params }: { params: Promise<{ id: strin
   const [loadingId, setLoadingId] = useState<number | null>(null)
   const router = useRouter()
 
-  const supabaseUrl = "https://spuygjztvoioeqnbmyor.supabase.co/"
   const supabase = createClient(supabaseUrl, supabaseKey)
 
   // Fetch list data

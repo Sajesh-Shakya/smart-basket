@@ -66,7 +66,7 @@ const StoreMap: React.FC<StoreMapProps> = ({
 
   const { isLoaded: isGoogleMapsLoaded } = useJsApiLoader({
     id: "google-map-script",
-    googleMapsApiKey: "AIzaSyDLS9x26rDKg5TDepKUv4tNih7CAIfQAzw",
+    googleMapsApiKey: process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY!,
     libraries: ["places", "geometry", "routes"],
   })
 

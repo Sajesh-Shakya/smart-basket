@@ -8,8 +8,8 @@ import { createClient } from "@supabase/supabase-js"
 import { useRouter } from "next/navigation"
 import React, { useEffect, useState } from "react"
 
-const supabaseKey =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNwdXlnanp0dm9pb2VxbmJteW9yIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDk2NTY4MDAsImV4cCI6MjA2NTIzMjgwMH0.PLWpsqPBmE2utZnXo4QF8D-BdLCSFYV9aemgS2QY-2g"
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 
 type ShoppingListWithCategories = ShoppingList & {
   categories: Category[]
@@ -74,14 +74,12 @@ export default function SavedLists() {
   const [loading, setLoading] = useState(true)
   const router = useRouter()
 
-  const supabaseUrl = "https://spuygjztvoioeqnbmyor.supabase.co"
   const supabase = createClient(supabaseUrl, supabaseKey)
 
   useEffect(() => {
     const channel = supabase
       .channel("shopping-lists-channel")
       .on(
-        // @ts-expect-error supabase typings for postgres_changes are not aligned with this channel callback
         "postgres_changes",
         {
           event: "INSERT",
